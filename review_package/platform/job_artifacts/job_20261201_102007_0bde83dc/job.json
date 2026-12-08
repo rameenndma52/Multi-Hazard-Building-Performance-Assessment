@@ -1,0 +1,31 @@
+{
+  "job_id": "job_20261201_102007_0bde83dc",
+  "status": "failed",
+  "phase": "failed",
+  "progress": 80,
+  "message": "Simulation failed.",
+  "created_at": "2026-12-01T05:20:07Z",
+  "started_at": "2026-12-01T05:20:07Z",
+  "finished_at": "2026-12-01T05:20:07Z",
+  "duration_s": 0.281,
+  "analysis_model_id": "example4_frame3d_ddm",
+  "analysis_model_name": "Example 4 — 3D RC Frame (DDM benchmark)",
+  "analysis_model_kind": "benchmark",
+  "analysis_model_status": "validated",
+  "ground_motion_id": "tabas_fn_fp",
+  "ground_motion_name": "Tabas 1978 — fault normal + fault parallel (validated pair)",
+  "ifc_model_id": "ifc_5625fea1357d",
+  "ifc_model_filename": "StructuralModel.ifc",
+  "ifc_model_sha256": "4f36b0b28dbada681567eb7107616c2e259236028fc746a5ce6c851031d63fb7",
+  "error": {
+    "type": "SolverError",
+    "message": "OpenSees exited successfully but node.out was not produced.",
+    "hint": "See solver.log for the full solver output.",
+    "log_tail": "COMMAND (fixed by server): C:\\Rameen\\Multi-Hazard Building Performance Assessment\\_tools\\OpenSees3.8.0\\OpenSees3.8.0\\bin\\OpenSees.exe Example4_Frame3D_DDM.tcl\n\nCWD: C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\jobs\\job_20261201_102007_0bde83dc\n\n----------------------------------------------------------------------\n\n\n\n\n\n         OpenSees -- Open System For Earthquake Engineering Simulation\n\n                 Pacific Earthquake Engineering Research Center\n\n        Version 3.8.0 64-Bit (6e55293513192aa05c7e1205e66a5a1a1ed088c4)\n\n\n\n      (c) Copyright 1999-2016 The Regents of the University of California\n\n                              All Rights Reserved\n\n  (Copyright and Disclaimer @ http://www.berkeley.edu/OpenSees/copyright.html)\n\n\n\n\n\ncouldn't read file \"RCsection.tcl\": no such file or directory\n\n    while executing\n\n\"source RCsection.tcl\"\n\n    (file \"Example4_Frame3D_DDM.tcl\" line 109)\n",
+    "details": {}
+  },
+  "result_status": null,
+  "result_summary": null,
+  "artifacts_dir": null,
+  "can_download_results": false
+}

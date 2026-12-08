@@ -1,0 +1,13 @@
+diff --git "a/C:\\Rameen\\Multi-Hazard Building Performance Assessment\\Example4\\rcsection.tcl" "b/C:\\Rameen\\Multi-Hazard Building Performance Assessment\\01_RESULTS\\Example4\\rcsection.tcl"
+index 47e6f90..a608572 100644
+--- "a/C:\\Rameen\\Multi-Hazard Building Performance Assessment\\Example4\\rcsection.tcl"	
++++ "b/C:\\Rameen\\Multi-Hazard Building Performance Assessment\\01_RESULTS\\Example4\\rcsection.tcl"	
+@@ -61,7 +61,7 @@ proc RCsection {id h b cover coreID coverID steelID numBars barArea nfCoreY nfCo
+    set ncoreZ [expr -$coreZ]
+ 
+    # Define the fiber section
+-   section fiberSec $id {
++   section fiberSec $id -GJ 0.0 {
+ 
+ 	# Define the core patch
+ 	patch quadr $coreID $nfCoreZ $nfCoreY $ncoreY $coreZ $ncoreY $ncoreZ $coreY $ncoreZ $coreY $coreZ

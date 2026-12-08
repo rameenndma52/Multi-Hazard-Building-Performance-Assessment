@@ -1,0 +1,16 @@
+{
+  "purpose": "Confirms that the dynamic procedure used by the experimental module follows the validated Example 4 pattern. It does not compare numerical responses between the RC frame and the IFC masonry/timber aggregate.",
+  "checks": {
+    "path_time_series": true,
+    "uniform_excitation": true,
+    "newmark": true,
+    "transient_analysis": true,
+    "analyze_calls": 2,
+    "tabas_files": true,
+    "node_output": true,
+    "console_log": true,
+    "console_execution_time": true,
+    "node_output_rows": 2503
+  },
+  "passed": true
+}

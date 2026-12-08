@@ -1,0 +1,97 @@
+# MODAL ANALYSIS REPORT
+
+* 1. DOMAIN SIZE:
+# This is the size of the problem: 2 for 2D problems, 3 for 3D problems.
+3
+
+
+* 2. EIGENVALUE ANALYSIS:
+#          MODE        LAMBDA         OMEGA     FREQUENCY        PERIOD
+# ------------- ------------- ------------- ------------- -------------
+              1       306.339       17.5025       2.78562      0.358987
+              2       382.216       19.5503       3.11153      0.321385
+              3       428.115       20.6909       3.29307      0.303668
+              4        472.15        21.729       3.45828      0.289161
+              5       509.789       22.5785       3.59348      0.278282
+
+
+* 3. TOTAL MASS OF THE STRUCTURE:
+# The total masses (translational and rotational) of the structure
+# including the masses at fixed DOFs (if any).
+#            MX            MY            MZ           RMX           RMY           RMZ
+# ------------- ------------- ------------- ------------- ------------- -------------
+        6191.17       6191.17       6191.17   8.70772e+11   2.65181e+11   1.00391e+12
+
+
+* 4. TOTAL FREE MASS OF THE STRUCTURE:
+# The total masses (translational and rotational) of the structure
+# including only the masses at free DOFs.
+#            MX            MY            MZ           RMX           RMY           RMZ
+# ------------- ------------- ------------- ------------- ------------- -------------
+        6123.95       6123.95       6123.95   8.60378e+11   2.60805e+11   9.93972e+11
+
+
+* 5. CENTER OF MASS:
+# The center of mass of the structure, calculated from free masses.
+#             X             Y             Z
+# ------------- ------------- -------------
+        65384.8      -15499.3       5106.93
+
+
+* 6. MODAL PARTICIPATION FACTORS:
+# The participation factor for a certain mode 'a' in a certain direction 'i'
+# indicates how strongly displacement along (or rotation about)
+# the global axes is represented in the eigenvector of that mode.
+#          MODE            MX            MY            MZ           RMX           RMY           RMZ
+# ------------- ------------- ------------- ------------- ------------- ------------- -------------
+              1       6.64405      -12.5902       1.29103       46547.1       23046.3      -38144.9
+              2       42.2481       14.4664       1.56191      -25762.8        100764       -581184
+              3       27.1854       15.6628      0.249019      -59653.2       98616.4        388866
+              4      -18.1777       55.7192     0.0604997       -161605      -49486.6      -92815.2
+              5       34.2113      -1.86791       3.35497        -18362       67151.2        390749
+
+
+* 7. MODAL PARTICIPATION MASSES:
+# The modal participation masses for each mode.
+#          MODE            MX            MY            MZ           RMX           RMY           RMZ
+# ------------- ------------- ------------- ------------- ------------- ------------- -------------
+              1       44.1435       158.513       1.66677   2.16663e+09    5.3113e+08   1.45503e+09
+              2       1784.91       209.278       2.43956   6.63722e+08   1.01533e+10   3.37775e+11
+              3       739.049       245.324             0    3.5585e+09   9.72519e+09   1.51217e+11
+              4       330.429       3104.63             0   2.61162e+10   2.44893e+09   8.61467e+09
+              5       1170.42        3.4891       11.2558   3.37161e+08   4.50928e+09   1.52685e+11
+
+
+* 8. MODAL PARTICIPATION MASSES (cumulative):
+# The cumulative modal participation masses for each mode.
+#          MODE            MX            MY            MZ           RMX           RMY           RMZ
+# ------------- ------------- ------------- ------------- ------------- ------------- -------------
+              1       44.1435       158.513       1.66677   2.16663e+09    5.3113e+08   1.45503e+09
+              2       1829.05       367.791       4.10633   2.83035e+09   1.06845e+10    3.3923e+11
+              3        2568.1       613.115       4.16834   6.38886e+09   2.04097e+10   4.90447e+11
+              4       2898.53       3717.74         4.172    3.2505e+10   2.28586e+10   4.99061e+11
+              5       4068.94       3721.23       15.4278   3.28422e+10   2.73679e+10   6.51746e+11
+
+
+* 9. MODAL PARTICIPATION MASS RATIOS (%):
+# The modal participation mass ratios (%) for each mode.
+#          MODE            MX            MY            MZ           RMX           RMY           RMZ
+# ------------- ------------- ------------- ------------- ------------- ------------- -------------
+              1      0.720834       2.58841     0.0272173      0.251823       0.20365      0.146385
+              2       29.1463       3.41737     0.0398364     0.0771431       3.89308       33.9823
+              3       12.0682       4.00598    0.00101259      0.413598       3.72891       15.2134
+              4       5.39569       50.6965   5.97688e-05       3.03543      0.938988      0.866691
+              5       19.1121     0.0569746        0.1838     0.0391876       1.72899       15.3611
+
+
+* 10. MODAL PARTICIPATION MASS RATIOS (%) (cumulative):
+# The cumulative modal participation mass ratios (%) for each mode.
+#          MODE            MX            MY            MZ           RMX           RMY           RMZ
+# ------------- ------------- ------------- ------------- ------------- ------------- -------------
+              1      0.720834       2.58841     0.0272173      0.251823       0.20365      0.146385
+              2       29.8672       6.00578     0.0670537      0.328966       4.09673       34.1287
+              3       41.9353       10.0118     0.0680663      0.742564       7.82564       49.3421
+              4        47.331       60.7082      0.068126       3.77799       8.76463       50.2088
+              5       66.4431       60.7652      0.251926       3.81718       10.4936       65.5699
+
+

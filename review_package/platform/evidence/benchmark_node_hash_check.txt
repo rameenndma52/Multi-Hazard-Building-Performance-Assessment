@@ -1,0 +1,19 @@
+Benchmark job node.out integrity check
+======================================
+Command run from the project root:
+
+  Get-FileHash '04_WEB_APP\runs\jobs\job_20261201_102049_6aa59904\node.out',
+                '01_RESULTS\Example4\node.out' -Algorithm SHA256
+
+Output (verbatim):
+
+30B8B0DF2FC929C3DE718590C4B984E344C2A664B181FF587AD1D00DC22C6683  04_WEB_APP\runs\jobs\job_20261201_102049_6aa59904\node.out
+30B8B0DF2FC929C3DE718590C4B984E344C2A664B181FF587AD1D00DC22C6683  01_RESULTS\Example4\node.out
+
+The two files are byte-identical by SHA-256. The package copy of the validated
+Stage 1 baseline is outputs/Example4/node.out and has the same hash.
+
+The web-app job directory itself is not duplicated in this package (the package
+keeps job.json, run_inputs.json, job.log, solver.log and, where present,
+web_results.json / failure_traceback.txt). This file records the hash check so
+the "byte-identical" claim is auditable without the 576 KB output copy.

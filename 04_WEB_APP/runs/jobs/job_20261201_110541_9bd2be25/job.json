@@ -1,0 +1,53 @@
+{
+  "job_id": "job_20261201_110541_9bd2be25",
+  "status": "completed",
+  "phase": "completed",
+  "progress": 100,
+  "message": "Simulation completed.",
+  "created_at": "2026-12-01T06:05:41Z",
+  "started_at": "2026-12-01T06:05:41Z",
+  "finished_at": "2026-12-01T06:06:13Z",
+  "duration_s": 31.796,
+  "analysis_model_id": "example4_frame3d_ddm",
+  "analysis_model_name": "Example 4 — 3D RC Frame (DDM benchmark)",
+  "analysis_model_kind": "benchmark",
+  "analysis_model_status": "validated",
+  "ground_motion_id": "tabas_fn_fp",
+  "ground_motion_name": "Tabas 1978 — fault normal + fault parallel (validated pair)",
+  "ifc_model_id": null,
+  "ifc_model_filename": null,
+  "ifc_model_sha256": null,
+  "error": null,
+  "result_status": "completed",
+  "result_summary": {
+    "status": "completed",
+    "max_displacement": {
+      "value": 4.245448,
+      "unit": "mm",
+      "node": "19",
+      "time_s": 10.53
+    },
+    "peak_storey_drift": {
+      "value": 0.000534265,
+      "percent": 0.053426,
+      "storey": "1",
+      "time_s": 11.09
+    },
+    "peak_acceleration": {
+      "value": 523.93484,
+      "unit": "mm/s²",
+      "node": "19",
+      "time_s": 11.03
+    },
+    "base_reactions": {
+      "available": false,
+      "value": null,
+      "unit": null,
+      "status": "not_recorded",
+      "reason": "The validated Example 4 Tcl records nodal displacement and DDM sensitivities only. No reaction recorder is defined, so base shear and base reactions are not reported."
+    },
+    "provenance": "Independent validated Example 4 benchmark (OpenSees 3.8.0). This result is NOT generated from the uploaded IFC and is not comparable with the IFC-derived reference model."
+  },
+  "artifacts_dir": "jobs/job_20261201_110541_9bd2be25",
+  "can_download_results": true
+}

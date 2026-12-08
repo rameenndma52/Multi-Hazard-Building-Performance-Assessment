@@ -1,0 +1,108 @@
+SCALING AND GROUND-MOTION ADDENDUM - FFD / FFDE RUNS
+====================================================
+
+This file is an addendum to SCALING_AND_GROUND_MOTIONS.txt. The original file
+is left exactly as written and was not edited. It lists the DDM and IFC
+diagnostic settings, but its two "-factor" values are blank because "$g" was
+expanded by the shell when that file was generated. The actual executed
+scripts contain the literal text "-factor $g" with "set g 9.8;" earlier in the
+same file. Verified by direct read of:
+
+  inputs/executed/Example4/Example4_Frame3D_DDM.tcl   (line 3: set g 9.8;)
+  inputs/executed/Example4/Example4_Frame3D_FFD.tcl   (line 3: set g 9.8;)
+  inputs/executed/Example4/Example4_Frame3D_FFDE.tcl  (line 3: set g 9.8;)
+
+EXCITATION SHARED BY ALL THREE EXECUTED EXAMPLE 4 SCRIPTS
+---------------------------------------------------------
+  set g 9.8;
+  timeSeries Path 101 -filePath tabasFN.txt -dt 0.02 -factor $g
+  timeSeries Path 102 -filePath tabasFP.txt -dt 0.02 -factor $g
+  pattern UniformExcitation 2 1 -accel 101
+  pattern UniformExcitation 3 2 -accel 102
+  analyze 2500 0.01
+  3 static gravity steps precede the transient analysis.
+
+Ground-motion files (identical copies in all three run folders):
+  tabasfn.txt  2,650 numeric lines
+  tabasfp.txt  2,650 numeric lines
+  SHA-256 tabasfn.txt = 7690F89A02BDCA480A7A2FCDA4778B892ED890D312F185CFA6413B699E86EFE4
+  SHA-256 tabasfp.txt = 8DD83565B48B7D64E517ACD20F275F73572EAF769E010C6C574D3E1145324197
+
+No FFD or FFDE run changed the ground motion, scale factor, time step, number
+of steps, or excitation patterns. The only differences from the DDM run are
+the perturbed material parameter and the recorder file name.
+
+FFD (Example4_Frame3D_FFD.tcl) - CORE CONCRETE epsc0
+----------------------------------------------------
+Perturbation loop (line 42):
+
+  set jj 1
+  foreach ii {0.01 0.001 0.0001 0.00001} {
+    set perturb [expr $ii+1]
+    set fileName "node$jj.out"
+    ...
+  }
+
+Perturbed material (line 108):
+
+  uniaxialMaterial Concrete01 1 -34473.8 [expr -0.005*$perturb] -24131.66 -0.02
+
+Therefore the perturbed value and the finite-difference step are:
+
+  eps            epsc0 = -0.005*(1+eps)        delta = -0.005*eps
+  0.01           -0.00505                      -5.0e-05
+  0.001          -0.005005                     -5.0e-06
+  0.0001         -0.0050005                    -5.0e-07
+  0.00001        -0.00500005                   -5.0e-08
+
+Unchanged in this run: cover concrete (material 2, epsc0 = -0.002), reinforcing
+steel (material 3, E = 2.1e8), and the elastic beam section E (constant
+24,855,585.89304).
+
+Recorders (line 110): node 9 14 19, DOF 1 2 3 4 5 6, disp, 16-digit precision.
+Outputs: node1.out (eps=0.01), node2.out (0.001), node3.out (0.0001),
+node4.out (0.00001). Each has 2,503 rows.
+
+FFDE (Example4_Frame3D_FFDE.tcl) - REINFORCING STEEL E
+------------------------------------------------------
+Perturbation loop (line 42) is identical to FFD, with output names nodeE1..4.out
+(line 44: set fileName "nodeE$jj.out").
+
+Perturbed material (line 119):
+
+  uniaxialMaterial Steel01 3 248200. [expr 2.1e8*$perturb] 0.02
+
+Therefore:
+
+  eps            E = 2.1e8*(1+eps)             delta = +2.1e8*eps
+  0.01           2.121e8                       2.1e6
+  0.001          2.10021e8                     2.1e5
+  0.0001         2.100021e8                    2.1e4
+  0.00001        2.1000021e8                   2.1e3
+
+Unchanged in this run: core concrete epsc0 = -0.005, cover concrete
+epsc0 = -0.002, and the elastic beam section E (constant 24,855,585.89304 at
+line 130; used by "section Elastic 3 $E ..." at line 173). Only the Steel01
+material inside the fibre sections is perturbed.
+
+Recorders (line 110): node 9 14 19, DOF 1 2 3 4 5 6, disp, 16-digit precision.
+Outputs: nodeE1.out (eps=0.01), nodeE2.out (0.001), nodeE3.out (0.0001),
+nodeE4.out (0.00001). Each has 2,503 rows.
+
+COMPATIBILITY EDITS APPLIED TO THE FFD/FFDE COPIES
+--------------------------------------------------
+The same three OpenSees 3.8.0 syntax changes already applied to the DDM run
+were applied to the FFD and FFDE copies in 05_FFD_RESULTS/Example4/:
+
+  1. rcsection.tcl: section fiberSec $id {  ->  section fiberSec $id -GJ 0.0 {
+  2. inline gravity Series -> tagged "timeSeries Path 100" + "pattern Plain 1 100"
+  3. inline Path strings -> tagged "timeSeries Path 101/102" +
+     "UniformExcitation ... -accel 101/102"
+
+Unified diffs against the originally downloaded files:
+  inputs/diffs/Example4_Frame3D_FFD.tcl.unified.diff
+  inputs/diffs/Example4_Frame3D_FFDE.tcl.unified.diff
+  inputs/diffs/rcsection.tcl.unified.diff
+
+No other differences exist between the downloaded FFD/FFDE scripts and the
+executed copies.

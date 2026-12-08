@@ -1,0 +1,37 @@
+
+DDM versus FFD comparison for OpenSees Example 4.
+
+Compares DDM sensitivity recorders against forward finite differences
+computed from independent perturbed analyses.
+
+Data used (all raw, no smoothing):
+  DDM  : outputs/Example4/ddmCore{9,14,19}epsco.out
+         outputs/Example4/ddmSteel{9,14,19}E.out
+  base : outputs/Example4/node.out
+  FFD  : outputs/Example4/node1.out ... node4.out       (core epsc0 perturbed)
+         outputs/Example4/nodeE1.out ... nodeE4.out      (steel E perturbed)
+
+FFD parameters and steps exactly follow the supplied Tcl scripts and
+Example4_cmp.m:
+  core concrete epsc0 : epsc0 = -0.005*(1+eps),  delta = -0.005*eps
+  steel E             : E     =  2.1e8*(1+eps),  delta = +2.1e8*eps
+with eps in {0.01, 0.001, 0.0001, 0.00001}.
+
+The finite-difference estimator is
+    du/dp ~= (u(p+delta) - u_base) / delta
+using node.out (the DDM baseline run) as u_base, exactly as Example4_cmp.m does.
+Rows with recorder time < 3.0 s (the three gravity steps) are excluded,
+matching the row selection a(3:end,:) in Example4_cmp.m. The MATLAB figure
+code also subtracts 3.0 from the DDM time axis for display only; here that
+shift is applied to the plot x-axis (t - 3.0), not to the numeric alignment.
+
+Outputs:
+  results/error_table.csv
+  results/summary_by_parameter_perturbation.csv
+  results/method_and_definitions.txt
+  plots/*.svg   (pure-Python SVG; converted to PNG separately)
+
+This script deliberately does not use matplotlib: the matplotlib build in the
+project Conda environment crashes at figure draw time with a native exception
+on this machine (recorded in MANIFEST.txt). The SVG writer below has no
+external dependencies beyond NumPy.

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\04_WEB_APP\backend\app\jobs.py", line 258, in _run
+    payload = run_benchmark(run_dir, record["ground_motion_id"], progress)
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\04_WEB_APP\backend\app\solvers\benchmark.py", line 92, in run_benchmark
+    raise SolverError(
+app.solvers.runner.SolverError: OpenSees exited successfully but node.out was not produced.

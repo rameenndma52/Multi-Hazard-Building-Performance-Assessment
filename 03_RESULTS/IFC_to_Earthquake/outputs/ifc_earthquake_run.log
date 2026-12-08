@@ -1,0 +1,9 @@
+﻿{
+  "status": "completed",
+  "completed_steps": 5,
+  "requested_steps": 5,
+  "node_count": 22079,
+  "element_count": 84523,
+  "summary_path": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\03_RESULTS\\IFC_to_Earthquake\\outputs\\dynamic_summary.json"
+}
+EXIT_CODE=0

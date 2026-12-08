@@ -1,0 +1,16 @@
+Windows fatal exception: code 0xc06d007f
+
+Current thread 0x00003820 (most recent call first):
+  File "<__array_function__ internals>", line 200 in dot
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\_tools\Miniconda\envs\pyoccenv\lib\site-packages\matplotlib\transforms.py", line 2449 in get_affine
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\_tools\Miniconda\envs\pyoccenv\lib\site-packages\matplotlib\transforms.py", line 2450 in get_affine
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\_tools\Miniconda\envs\pyoccenv\lib\site-packages\matplotlib\patches.py", line 590 in draw
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\_tools\Miniconda\envs\pyoccenv\lib\site-packages\matplotlib\artist.py", line 72 in draw_wrapper
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\_tools\Miniconda\envs\pyoccenv\lib\site-packages\matplotlib\figure.py", line 3174 in draw
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\_tools\Miniconda\envs\pyoccenv\lib\site-packages\matplotlib\artist.py", line 72 in draw_wrapper
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\_tools\Miniconda\envs\pyoccenv\lib\site-packages\matplotlib\artist.py", line 95 in draw_wrapper
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\_tools\Miniconda\envs\pyoccenv\lib\site-packages\matplotlib\backends\backend_svg.py", line 1369 in print_svg
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\_tools\Miniconda\envs\pyoccenv\lib\site-packages\matplotlib\backend_bases.py", line 2232 in <lambda>
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\_tools\Miniconda\envs\pyoccenv\lib\site-packages\matplotlib\backend_bases.py", line 2366 in print_figure
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\_tools\Miniconda\envs\pyoccenv\lib\site-packages\matplotlib\figure.py", line 3378 in savefig
+  File "reproduce_savefig.py", line 19 in <module>

@@ -1,0 +1,9 @@
+Windows fatal exception: code 0xc06d007f
+
+Current thread 0x00000d40 (most recent call first):
+  File "<__array_function__ internals>", line 200 in dot
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\_tools\Miniconda\envs\pyoccenv\lib\site-packages\numpy\lib\function_base.py", line 2704 in cov
+  File "<__array_function__ internals>", line 200 in cov
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\_tools\Miniconda\envs\pyoccenv\lib\site-packages\numpy\lib\function_base.py", line 2846 in corrcoef
+  File "<__array_function__ internals>", line 200 in corrcoef
+  File "reproduce_corrcoef.py", line 16 in <module>

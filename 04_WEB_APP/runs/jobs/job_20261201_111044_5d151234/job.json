@@ -1,0 +1,53 @@
+{
+  "job_id": "job_20261201_111044_5d151234",
+  "status": "completed",
+  "phase": "completed",
+  "progress": 100,
+  "message": "Simulation completed.",
+  "created_at": "2026-12-01T06:10:44Z",
+  "started_at": "2026-12-01T06:10:44Z",
+  "finished_at": "2026-12-01T06:15:24Z",
+  "duration_s": 280.469,
+  "analysis_model_id": "ifc_verified_reference",
+  "analysis_model_name": "IFC-derived reference — masonry/timber façade",
+  "analysis_model_kind": "ifc_derived",
+  "analysis_model_status": "experimental",
+  "ground_motion_id": "ifc_diagnostic_pulse",
+  "ground_motion_name": "Diagnostic verification pulse (synthetic, not an earthquake)",
+  "ifc_model_id": "ifc_5625fea1357d",
+  "ifc_model_filename": "StructuralModel.ifc",
+  "ifc_model_sha256": "4f36b0b28dbada681567eb7107616c2e259236028fc746a5ce6c851031d63fb7",
+  "error": null,
+  "result_status": "completed",
+  "result_summary": {
+    "status": "completed",
+    "max_displacement": {
+      "value": 0.000537537,
+      "unit": "mm",
+      "node": null,
+      "time_s": null
+    },
+    "peak_storey_drift": {
+      "value": 8.6e-08,
+      "percent": 9e-06,
+      "storey": "Level 1 → Level 2",
+      "time_s": 0.1
+    },
+    "peak_acceleration": {
+      "value": 0.898941875,
+      "unit": "mm/s²",
+      "node": null,
+      "time_s": null
+    },
+    "base_reactions": {
+      "available": true,
+      "value": 2611.348743952,
+      "unit": "model force units",
+      "status": "calculated",
+      "reason": null
+    },
+    "provenance": "Experimental IFC-derived workflow from 03_RESULTS/IFC_to_Earthquake. Results are non-authoritative and are not comparable with Example 4."
+  },
+  "artifacts_dir": "jobs/job_20261201_111044_5d151234/outputs",
+  "can_download_results": true
+}

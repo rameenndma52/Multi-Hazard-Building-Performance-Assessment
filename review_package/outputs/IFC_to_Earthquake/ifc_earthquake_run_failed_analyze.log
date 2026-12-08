@@ -1,0 +1,19 @@
+﻿python.exe : WARNING insufficient args: analyze numIncr deltaT ...
+At line:6 char:1
++ & $py -u $script run --config 'C:\Rameen\Multi-Hazard Building Perfor ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING insuffi...Incr deltaT ...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Traceback (most recent call last):
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\03_RESULTS\IFC_to_Earthquake\ifc_to_earthquake.py", 
+line 975, in <module>
+    main()
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\03_RESULTS\IFC_to_Earthquake\ifc_to_earthquake.py", 
+line 955, in main
+    summary = run_workflow(args.config, args.out, args.mesh_size_max, args.nsteps)
+  File "C:\Rameen\Multi-Hazard Building Performance Assessment\03_RESULTS\IFC_to_Earthquake\ifc_to_earthquake.py", 
+line 791, in run_workflow
+    result = ops.analyze(1)
+opensees.OpenSeesError: See stderr output
+EXIT_CODE=1

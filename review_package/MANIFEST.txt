@@ -1,0 +1,389 @@
+MANIFEST - EVIDENCE PACKAGE
+===========================
+
+Project root : C:\Rameen\Multi-Hazard Building Performance Assessment
+Package root : C:\Rameen\Multi-Hazard Building Performance Assessment\review_package
+Assembled    : 2026-12-01 (package assembly), 2026-12-02 (FFD/FFDE completion and manifest)
+Prepared by  : the agent that performed the work; no external reviewer.
+
+WHAT THIS PACKAGE IS
+--------------------
+Raw evidence for four pieces of work plus one comparison:
+
+  Stage 0/1  OpenSees Example 4 DDM run, and the DDM-vs-FFD comparison.
+  Stage 2    OpenBIMtoFEM reproduction (partial: 5-mode diagnostic, not 300 modes).
+  Stage 3    IFC-to-earthquake diagnostic workflow.
+  Stage 4    Local web application (FastAPI backend, Vite/TypeScript frontend).
+  Stage 5    This package: FFD and FFDE runs, numeric comparison, manifest, claims.
+
+Every output file is a copy of a file produced by a run, not a retyped or
+smoothed version. Failed runs and failed attempts are included. No log was
+truncated or cleaned. Files created new for the package are: the comparison
+code/results/plots, the manifest and claims files, the scaling addendum, the
+job aggregation script/JSON, and the matplotlib-crash reproduction scripts and
+logs. Everything else is a verbatim copy.
+
+TWO PRE-EXISTING STATUS FILES ARE DELIBERATELY LEFT UNCHANGED
+-------------------------------------------------------------
+comparison/COMPARISON_STATUS.txt says the comparison was SKIPPED and that no
+numeric errors or plots exist. outputs/FFD_MISSING.txt says FFD recorders were
+not generated. Both statements were true when written and are now superseded:
+FFD and FFDE were executed, and the comparison was completed. The files were
+not edited or deleted, per the instruction not to tidy the package. Read them
+as an earlier timestamp, not as the final state. See section 8 for the
+superseding evidence.
+
+ENVIRONMENT AND INTERFACES
+--------------------------
+  OS             : Microsoft Windows 11 Pro, version 10.0.26300, build 26300, 64-bit
+  CPU            : 12th Gen Intel Core i7-12700KF, 12 cores
+  RAM            : 16,984,231,936 bytes (~16 GiB)
+  Shell          : PowerShell (Windows PowerShell 5.1) and cmd.exe where noted
+
+  OpenSees       : 3.8.0 64-Bit (git 6e55293513192aa05c7e1205e66a5a1a1ed088c4)
+  OpenSees path  : _tools\OpenSees3.8.0\OpenSees3.8.0\bin\OpenSees.exe
+  Tcl            : 8.6.11 (reported by [info patchlevel])
+  Interface      : command-line Tcl interpreter (`OpenSees.exe <script>.tcl`)
+  OpenSeesPy     : 3.3.0.1.1 (installed in pyoccenv; used by Stage 2/3 and the
+                   web app). Note: platform/notes/04_WEB_APP_REPORT.md says
+                   "openseespy 3.5.1.9", but the installed environment and the
+                   final requirements.txt do not pin that version; the
+                   authoritative installed version is 3.3.0.1.1.
+
+  Python (main work) : 3.8.20, conda-forge, _tools\Miniconda\envs\pyoccenv\python.exe
+  NumPy              : 1.24.4
+  Matplotlib         : 3.7.3 (crashes on draw; see section 9)
+  ifcopenshell       : 0.7.0a10 (conda-forge build; reports version 0.7.0)
+  Node               : v24.22.1
+  Chrome             : C:\Program Files\Google\Chrome\Application\chrome.exe
+  Git                : 2.56.0.windows.4 (used only for unified diffs)
+
+HOW TO READ THE COMMAND TABLES
+------------------------------
+Each row is one material command in chronological order. Columns:
+
+  #     sequence number
+  Stage stage/action identifier from 00_ACTIVITY_LOG.md
+  Command  the command as recorded. "(form)" means the activity log/report
+           records the command form rather than a byte-exact shell line.
+  Time  wall-clock duration where captured; "not recorded" otherwise.
+  Result  completed / failed / skipped, followed by the observed outcome.
+  Evidence  file in this package that shows the outcome.
+
+File reads, directory listings used only for inspection, and web page reads
+are not shell commands and are not counted here; the actions that produced
+artifacts are. Where a command was retried, every attempt is a separate row.
+"skipped" is used only where an action was deliberately not performed.
+
+============================================================
+1. STAGE 0 - DOWNLOAD INVENTORY (2026-11-25)
+============================================================
+#   Stage  Command                                                              Time          Result                                                                 Evidence
+0.1 0.1    Get-ChildItem (top-level listing)                                    <1 s          completed; Example4, Example5, OpenBIMtoFEM-main found  00_DOWNLOAD_INVENTORY.md
+0.2 0.2    Get-ChildItem -Recurse with byte sizes                               not recorded  completed; full inventory, ZIP contents matched      00_DOWNLOAD_INVENTORY.md
+0.3 0.3    where.exe OpenSees; Get-Command OpenSees; python --version            <1 s          completed; no OpenSees, python is Store alias stub     00_ACTIVITY_LOG.md A0.3
+0.4 0.4    read downloaded scripts (no execution)                                n/a           completed; model/analysis structure identified        00_DOWNLOAD_INVENTORY.md
+0.5 0.5    Invoke-WebRequest Example 4 wiki; Invoke-WebRequest Example4.zip      not recorded  completed; official ZIP also lacks Example4_Frame3D.tcl 00_ACTIVITY_LOG.md A0.5
+0.6 0.6    QGIS python + pypdf extract Docum.pdf                                not recorded  completed; one page, no pinned versions                outputs/OpenBIMtoFEM/logs/Docum_pdf_full_extract.txt
+0.7 0.7    recursive search C:\ for OpenSees.exe / conda.exe / real python      not recorded  completed; only QGIS embedded Python 3.12.14 found    00_ACTIVITY_LOG.md A0.7
+0.8 0.8    write 00_DOWNLOAD_INVENTORY.md                                       n/a           completed                                              00_DOWNLOAD_INVENTORY.md
+
+============================================================
+2. STAGE 1 - OPENSEES INSTALL AND EXAMPLE 4 DDM (2026-11-25)
+============================================================
+#    Stage  Command                                                                        Time          Result                                                                                  Evidence
+1.1  1.1    Invoke-WebRequest https://opensees.berkeley.edu/OpenSees/code/OpenSees3.8.0-x64.exe.zip; Expand-Archive   not recorded  completed; 37,546,324 bytes, SHA-256 5E37A5A9...6A4FB41                        inputs/evidence/version_probe_output.txt
+1.2  1.2    OpenSees.exe -v ; OpenSees.exe version_probe.tcl                            <1 s          completed; 3.8.0 64-bit, Tcl 8.6.11                                          inputs/evidence/version_probe_output.txt
+1.3  1.3    New-Item 01_RESULTS\Example4; Copy-Item DDM/rcsection/tabas files          <1 s          completed; originals untouched                                                       inputs/executed/Example4/
+1.4  1.4    OpenSees.exe Example4_Frame3D_DDM.tcl (unmodified copy)                       not recorded  FAILED: no torsion for 3-D fiber section; stopped at section creation                outputs/Example4/logs/Example4_DDM_console.log
+1.5  1.5    edit results-copy rcsection.tcl: add -GJ 0.0                                  n/a           completed; edit confined to results copy                                             inputs/diffs/rcsection.tcl.unified.diff
+1.6  1.6    OpenSees.exe Example4_Frame3D_DDM.tcl (run 2)                                  not recorded  FAILED: gravity TimeSeries tag not specified; expected integer but got "-time"          outputs/Example4/logs/Example4_DDM_console_run2.log
+1.7  1.7    create and run syntax_probe.tcl                                                <1 s          completed; tagged Path + Plain pattern accepted                                       inputs/executed/Example4/syntax_probe.tcl
+1.8  1.8    OpenSees.exe Example4_Frame3D_DDM.tcl (run 3)                                  not recorded  FAILED: UniformExcitation tag not specified; expected integer but got "-filePath"       outputs/Example4/logs/Example4_DDM_console_run3.log
+1.9  1.9    create and run excitation_probe.tcl                                            <1 s          completed; tagged Path + UniformExcitation accepted                                  inputs/executed/Example4/excitation_probe.tcl
+1.10 1.10   OpenSees.exe Example4_Frame3D_DDM.tcl (run 4, compatibility-fixed)             OpenSees self-report: 15 s; wall not recorded  completed; exit code 0; "Execution time: 15 seconds."        outputs/Example4/logs/Example4_DDM_console_run4.log
+1.11 1.11   list 01_RESULTS\Example4\*.out                                                  <1 s          completed; 43 .out files (node.out + 42 ddm*.out)                                      outputs/Example4/
+1.12 1.12   row/time/NaN check over all 43 files                                            not recorded  completed; 2,503 rows each, t=1..28, no NaN/Inf                                               01_EXAMPLE4_RUN_REPORT.md
+1.13 1.13   SHA-256 original vs results copies                                               <1 s          completed; originals unchanged, results hashes distinct                                  01_EXAMPLE4_RUN_REPORT.md
+1.14 1.14   fetch official wiki HTML; download official_fig1..4.png                         not recorded  completed; visual curve comparison SKIPPED (agent could not inspect images)              comparison/official_figures/
+1.15 1.15   write 01_EXAMPLE4_RUN_REPORT.md                                                  n/a           completed                                                                               01_EXAMPLE4_RUN_REPORT.md
+
+Stage 1 outcome: DDM completed; FFD/FFDE deliberately not run at that time, so
+DDM-vs-FFD comparison was not performed in Stage 1.
+
+============================================================
+3. STAGE 2 - OPENBIMTOFEM REPRODUCTION (2026-11-25 to 2026-11-30)
+============================================================
+#    Stage  Command                                                                                  Time            Result                                                                                   Evidence
+2.1  2.1    install Miniconda into _tools\Miniconda                                                      not recorded    completed; no PATH or system install                                                       _tools\Miniconda
+2.2  2.2    conda create -n pyoccenv python=3.8 -c conda-forge -y                                          not recorded    completed; Python 3.8.20                                                                   outputs/OpenBIMtoFEM/logs/
+2.3a 2.3    conda run -n pyoccenv python -m pip install lark                                              not recorded    completed; lark 1.3.1                                                                      outputs/OpenBIMtoFEM/logs/01_lark_install.log
+2.3b 2.3    conda run -n pyoccenv python -c "import lark" (verify)                                         <1 s            completed                                                                                   outputs/OpenBIMtoFEM/logs/01_lark_verify.log
+2.3c 2.3    conda run -n pyoccenv python -m pip install gmsh                                              not recorded    completed; gmsh 4.15.2                                                                     outputs/OpenBIMtoFEM/logs/02_gmsh_install.log
+2.3d 2.3    conda run -n pyoccenv python -c "import gmsh" (verify)                                         <1 s            completed                                                                                   outputs/OpenBIMtoFEM/logs/02_gmsh_verify.log
+2.3e 2.3    conda run -n pyoccenv python -m pip install openseespy                                       not recorded    completed; resolved 3.3.0.1.1                                                              outputs/OpenBIMtoFEM/logs/03_openseespy_install.log
+2.3f 2.3    conda run -n pyoccenv python -c "import openseespy.opensees" (verify)                          <1 s            FAILED initially: missing DLLs\tcl86t.dll; then DLL copy in 2.4                            outputs/OpenBIMtoFEM/logs/03_openseespy_verify.log
+2.3g 2.3    conda install -n pyoccenv -c conda-forge ifcopenshell                                        not recorded    completed (version probe); later replaced by pinned a10                                    outputs/OpenBIMtoFEM/logs/04_ifcopenshell_install.log
+2.3h 2.3    conda install -n pyoccenv -c conda-forge "ifcopenshell=0.7.0a10"                                not recorded    completed; final ifcopenshell 0.7.0a10                                                     outputs/OpenBIMtoFEM/logs/04b_ifcopenshell_a10_verify.log
+2.3i 2.3    conda run -n pyoccenv python -m pip install "git+https://github.com/jaabell/gmsh2opensees.git"  not recorded    completed; commit 1e86a00780933178b42cee9a9e3811e88c1633e9                                     outputs/OpenBIMtoFEM/logs/06_gmsh2opensees_install.log
+2.3j 2.3    conda install -n pyoccenv -c conda-forge pythonocc-core                                     not recorded    completed; 7.7.2                                                                            outputs/OpenBIMtoFEM/logs/05_pythonocc_core_install.log
+2.3k 2.3    conda install -n pyoccenv -c conda-forge matplotlib numpy                                    not recorded    completed; matplotlib 3.7.3, numpy 1.24.4                                                  outputs/OpenBIMtoFEM/logs/07_matplotlib_install.log
+2.3l 2.3    conda install -n pyoccenv -c conda-forge pyside2                                           not recorded    completed; 5.15.8                                                                           outputs/OpenBIMtoFEM/logs/08_pyside2_install.log
+2.3m 2.3    conda run -n pyoccenv python -m pip install opensees                                         not recorded    completed; 0.0.45                                                                           outputs/OpenBIMtoFEM/logs/09_opensees_install.log
+2.3n 2.3    conda run -n pyoccenv python -m pip install openseeswin                                     not recorded    FAILED: No matching distribution found for openseeswin                                     outputs/OpenBIMtoFEM/logs/10_openseeswin_install.log
+2.4  2.4    copy tcl86t.dll and tk86t.dll from Library\bin to env DLLs; ops.wipe()                      <1 s            completed; import and wipe work                                                             ../../02_OPENBIMTOFEM_REPRODUCTION_REPORT.md
+2.5  2.5    copy repository to 02_RESULTS\OpenBIMtoFEM                                                   <1 s            completed; original untouched                                                               inputs/executed/OpenBIMtoFEM/
+2.6  2.6    conda list -n pyoccenv; import check                                                       not recorded    completed; ALL_IMPORTS_OK=True                                                              outputs/OpenBIMtoFEM/logs/conda_list_pyoccenv_final.txt
+2.7  2.7    fetch Example 4 and Example 5 wiki pages                                                  not recorded    completed; Example 5 page has only a ZIP link                                              00_ACTIVITY_LOG.md A2.7
+2.8  2.8    write run_openbimtofem_headless.py (runtime-only patches)                                  n/a             completed; original files untouched                                                         inputs/executed/OpenBIMtoFEM/run_openbimtofem_headless.py
+2.9  2.9    python -u run_openbimtofem_headless.py (run 1)                                              not recorded    FAILED: TypeError, mesh_physical_groups() got multiple values for runGmsh                       outputs/OpenBIMtoFEM/logs/openbimtofem_headless_run1.log
+2.10 2.10   python -u run_openbimtofem_headless.py (run 2)                                              stopped at 10-min tool timeout  FAILED (timeout); geometry/STEP/mesh produced, no analysis report                              outputs/OpenBIMtoFEM/logs/openbimtofem_headless_run2.log
+2.11 2.11   python -u run_openbimtofem_headless.py (run 3, background)                                    ~? interrupted                   FAILED (interrupted by shutdown); no EXIT_CODE, no ReportFinal.txt                          outputs/OpenBIMtoFEM/logs/openbimtofem_headless_run3.log
+2.12 2.12   write verify_openbimtofem_outputs.py; update report                                       n/a             completed                                                                                   inputs/executed/OpenBIMtoFEM/verify_openbimtofem_outputs.py
+2.13 2.18   resume checks: process list, file listing, log tail                                       <1 s            completed; no Python process; ReportFinal.txt absent                                       00_ACTIVITY_LOG.md A2.18
+2.14 2.19   python -u run_openbimtofem_headless.py (run 4, background)                                    not recorded    FAILED: EXIT_CODE=1, KeyError 'Fix' in gmsh2opensees                                     outputs/OpenBIMtoFEM/logs/openbimtofem_headless_run4.log
+2.15 2.22   boundary-orientation diagnostic                                                             not recorded    completed; oriented=False 0 matches, oriented=True 72 matches                         outputs/OpenBIMtoFEM/logs/fix_boundaries_diagnostic.log
+2.16 2.23   python -u run_openbimtofem_headless.py (run 5, full 300 modes)                               ~6 h 45 min then stopped  FAILED/STOPPED: eigen(300) produced no result; user chose reduced diagnostic; EXIT_CODE=-1  outputs/OpenBIMtoFEM/logs/openbimtofem_headless_run5.log
+2.17 2.27   Stop-Process -Force (PID 11380)                                                           <1 s            completed; process gone                                                                    00_ACTIVITY_LOG.md A2.27
+2.18 2.28   OPENBIMTOFEM_NMODES=5; python -u run_openbimtofem_headless.py (diagnostic 1)                  not recorded    FAILED (incomplete): server restart cancelled job; no EXIT_CODE                             outputs/OpenBIMtoFEM/logs/openbimtofem_reduced_modes_5.log
+2.19 2.31   powershell -NoProfile -ExecutionPolicy Bypass -File run_reduced_diagnostic_wrapper.ps1 (run2) not recorded    FAILED (incomplete): detached process did not survive; no EXIT_CODE                         outputs/OpenBIMtoFEM/logs/openbimtofem_reduced_modes_5_run2.log
+2.20 2.33   schtasks run OpenBIMtoFEM_Reduced5_Diagnostic (run3)                                        not recorded    FAILED: wrapper swallowed native stderr; exited 1 before writing EXIT_CODE                  outputs/OpenBIMtoFEM/logs/openbimtofem_reduced_modes_5_run3.log
+2.21 2.34   schtasks run OpenBIMtoFEM_Reduced5_Diagnostic (run4, quoted path)                            not recorded    FAILED: EXIT_CODE=2, driver path split at spaces                                             outputs/OpenBIMtoFEM/logs/openbimtofem_reduced_modes_5_run4.log
+2.22 2.35   schtasks run OpenBIMtoFEM_Reduced5_Diagnostic (run5)                                        10:56:45-12:45:16 = 1 h 48 min 31 s  completed; EXIT_CODE=0, 5 modes, ReportFinal_reduced5.txt          outputs/OpenBIMtoFEM/logs/openbimtofem_reduced_modes_5_run5.log
+2.23 2.37   python verify_openbimtofem_outputs.py                                                    <1 s            completed; passed; 5 modes, 0 tracebacks                                                      outputs/OpenBIMtoFEM/logs/ (verifier output)
+2.24 2.38   write/finalize 02_OPENBIMTOFEM_REPRODUCTION_REPORT.md                                    n/a             completed; partial reproduction explicitly stated                                                02_OPENBIMTOFEM_REPRODUCTION_REPORT.md
+
+Stage 2 outcome: PARTIAL reproduction. Geometry, STEP export, mesh, linear
+static analysis and a 5-mode eigenvalue diagnostic completed. The original
+300-mode modal extraction did NOT complete and is not claimed.
+
+============================================================
+4. STAGE 3 - IFC-TO-EARTHQUAKE DIAGNOSTIC (2026-11-30)
+============================================================
+#    Stage  Command                                                                     Time          Result                                                                                  Evidence
+3.1  3.1    create 03_RESULTS\IFC_to_Earthquake package (4 source files + README)         n/a           completed                                                                               inputs/executed/IFC_to_Earthquake/
+3.2  3.2    python -m py_compile ifc_to_earthquake.py; run audit                        not recorded  completed; exit 0; 8 material groups; 651 structured elements                               outputs/IFC_to_Earthquake/audit_console.log
+3.3  3.3    python ifc_to_earthquake.py validate-example4                               not recorded  completed; all procedure checks passed; 2,503 node.out rows                             platform/ifc_workflow/validation/example4_procedure_validation.json
+3.4  3.4    python -u ifc_to_earthquake.py run --config experimental_config.json (run 1)  not recorded  FAILED: OSError, IFC path resolved to 03_RESULTS\02_RESULTS                              platform/notes/00_ACTIVITY_LOG.md Action 3.5 (log overwritten by next run)
+3.5  3.5    fix resolve_input_path(); config paths ../../02_RESULTS/...                 n/a           completed                                                                               inputs/executed/IFC_to_Earthquake/experimental_config.json
+3.6  3.7    python -u ifc_to_earthquake.py run (run 2)                                   not recorded  FAILED: EXIT_CODE=-1073741819 (0xC0000005) after PathSeries path-with-spaces warning       outputs/IFC_to_Earthquake/ifc_earthquake_run_failed_path.log
+3.7  3.8    copy ground motion to space-free temp path; remove ops.setTime(); fix CSVs   n/a           completed                                                                               outputs/IFC_to_Earthquake/dynamic_summary.json
+3.8  3.9    python -u ifc_to_earthquake.py run (run 3)                                   not recorded  FAILED: EXIT_CODE=1; ops.analyze(1) "insufficient args"                                  outputs/IFC_to_Earthquake/ifc_earthquake_run_failed_analyze.log
+3.9  3.11   change to ops.analyze(1, dt)                                                  n/a           completed                                                                               inputs/executed/IFC_to_Earthquake/ifc_to_earthquake.py
+3.10 3.12   compact element/node/GlobalId mapping tables                                   n/a           completed                                                                               outputs/IFC_to_Earthquake/*.csv
+3.11 3.13   python -u ifc_to_earthquake.py run (run 4)                                   not recorded  completed (EXIT_CODE=0) but verifier FAILED: five recorder files missing                       outputs/IFC_to_Earthquake/verify_outputs_console_pre_recorder_fix.log
+3.12 3.15   write recorders to space-free temp dir; copy back after ops.wipe()             n/a           completed                                                                               inputs/executed/IFC_to_Earthquake/ifc_to_earthquake.py
+3.13 3.16   python -u ifc_to_earthquake.py run (run 5)                                   not recorded  completed; recorders copied, but element stress/strain files were time-only                 outputs/IFC_to_Earthquake/verify_outputs_console_pre_element_response_fix.log
+3.14 3.18   change recorder responses stress/strain -> stresses/strains                    n/a           completed                                                                               inputs/executed/IFC_to_Earthquake/ifc_to_earthquake.py
+3.15 3.19   python -u ifc_to_earthquake.py run (run 6)                                   not recorded  completed; EXIT_CODE=0; 5/5 steps; recorder files finite                                  outputs/IFC_to_Earthquake/ifc_earthquake_run.log
+3.16 3.20   python verify_ifc_earthquake_outputs.py                                     <1 s          completed; passed:true, VERIFY_EXIT=0                                                            outputs/IFC_to_Earthquake/verify_outputs_console.log
+3.17 3.21   write 03_IFC_TO_EARTHQUAKE_TEST_REPORT.md                                     n/a           completed                                                                               03_IFC_TO_EARTHQUAKE_TEST_REPORT.md
+
+Stage 3 outcome: diagnostic procedure verified. The excitation is a synthetic
+six-sample pulse, with no damping and 5 steps. The results are NOT engineering
+demand estimates and are not comparable with Example 4.
+
+============================================================
+5. STAGE 4 - WEB APPLICATION (2026-12-01)
+============================================================
+#    Stage  Command                                                                             Time          Result                                                                                  Evidence
+4.1  4.1    write backend (FastAPI app, config, solvers, jobs, results, storage)                   n/a           completed                                                                               platform/backend/
+4.2  4.2    write frontend (Vite + TypeScript + That Open Engine + Three.js)                       n/a           completed                                                                               inputs/executed/WebApp/frontend/
+4.3  4.2    copy web-ifc.wasm and web-ifc-mt.wasm to frontend/public/wasm                           <1 s          completed                                                                               04_WEB_APP_REPORT.md
+4.4  4.3    cd 04_WEB_APP\backend; python -m pip install -r requirements.txt                         not recorded  completed; pinned versions installed                                                    platform/backend/requirements.txt
+4.5  4.3    python -m uvicorn app.main:app --host 127.0.0.1 --port 8000                              background    completed; server served 200s                                                           platform/evidence/ndma_cdp_report.json
+4.6  4.3    GET /api/health, /api/analysis-models, /api/ground-motions, /api/ifc/models, /api/jobs <1 s each       completed; 200                                                                    platform/evidence/ndma_cdp_report.json
+4.7  4.3    POST benchmark job (job_20261201_102049_6aa59904)                                      31.656 s      completed; node.out byte-identical to Stage 1                                             platform/job_artifacts/job_20261201_102049_6aa59904/
+4.8  4.3    POST IFC-derived job (job_20261201_102146_1cbad152)                                    294.359 s     completed; 17 artifacts                                                                  platform/job_artifacts/job_20261201_102146_1cbad152/
+4.9  4.4    npm.cmd install (in 04_WEB_APP\frontend)                                                not recorded  completed                                                                                inputs/executed/WebApp/frontend/package.json
+4.10 4.4    npm.cmd run build                                                                       not recorded  completed; dist/ produced                                                                platform/evidence/ndma_build.log
+4.11 4.4    node %TEMP%\ndma_cdp_test.mjs (Chrome DevTools Protocol end-to-end test)                  not recorded  completed; all UI checks passed                                                          platform/evidence/ndma_cdp_report.json
+4.12 4.5    benchmark job through UI (job_20261201_105655_0f4a4276)                                24.953 s      completed                                                                                platform/job_artifacts/job_20261201_105655_0f4a4276/
+4.13 4.6    write 04_WEB_APP_REPORT.md                                                             n/a           completed                                                                                04_WEB_APP_REPORT.md
+
+All eight web-app jobs, including the one failure, are listed in section 6.
+The first job failed because the backend copied the Tcl script without
+rcsection.tcl and the script sourced "RCsection.tcl" (case-sensitive on this
+filesystem). That failure is preserved in job_20261201_102007_0bde83dc.
+
+============================================================
+6. WEB-APP JOB RESULTS (raw job.json durations)
+============================================================
+Job ID                             Model                    Ground motion          Status     Duration
+job_20261201_102007_0bde83dc       example4_frame3d_ddm     tabas_fn_fp            failed     0.281 s
+job_20261201_102049_6aa59904       example4_frame3d_ddm     tabas_fn_fp            completed  31.656 s
+job_20261201_102146_1cbad152       ifc_verified_reference   ifc_diagnostic_pulse   completed  294.359 s
+job_20261201_104702_1e8f11c0       example4_frame3d_ddm     tabas_fn_fp            completed  24.766 s
+job_20261201_105439_85a14bfe       example4_frame3d_ddm     tabas_fn_fp            completed  26.578 s
+job_20261201_105655_0f4a4276       example4_frame3d_ddm     tabas_fn_fp            completed  24.953 s
+job_20261201_110541_9bd2be25       example4_frame3d_ddm     tabas_fn_fp            completed  31.796 s
+job_20261201_111044_5d151234       ifc_verified_reference   ifc_diagnostic_pulse   completed  280.469 s
+
+The failed job's error, verbatim:
+  "OpenSees exited successfully but node.out was not produced."
+  log_tail: couldn't read file "RCsection.tcl": no such file or directory
+            while executing "source RCsection.tcl" (line 109)
+
+SEE: platform/job_results_all.json (raw job.json, run_inputs, web_results,
+failure_traceback for every job), platform/job_artifacts/ (verbatim copies).
+
+============================================================
+7. STAGE 5 - FFD / FFDE RUNS AND DDM-vs-FFD COMPARISON (2026-12-01/02)
+============================================================
+#    Stage  Command                                                                        Time      Result                                                                                   Evidence
+5.1  5.1    copy FFD, FFDE, rcsection, tabas files to 05_FFD_RESULTS\Example4               <1 s      completed                                                                                inputs/executed/Example4/
+5.2  5.2    apply three OpenSees 3.8.0 syntax fixes to FFD and FFDE copies                   n/a       completed; same fixes as DDM                                                            inputs/diffs/Example4_Frame3D_FFD.tcl.unified.diff
+5.3  5.3    git diff --no-index original vs executed (FFD, FFDE)                              <1 s      completed; unified diffs generated                                                       inputs/diffs/
+5.4  5.4    OpenSees.exe Example4_Frame3D_FFD.tcl (in 05_FFD_RESULTS\Example4)                16.18 s   completed; exit 0, node1-4.out, 2,503 rows each, four gravity markers                     outputs/Example4/logs/Example4_FFD_console.log
+5.5  5.5    OpenSees.exe Example4_Frame3D_FFDE.tcl                                            15.88 s   completed; exit 0, nodeE1-4.out, 2,503 rows each, four gravity markers                    outputs/Example4/logs/Example4_FFDE_console.log
+5.6  5.6    copy FFD/FFDE outputs, logs, executed scripts into package                        <1 s      completed                                                                                outputs/Example4/, inputs/executed/Example4/
+5.7  5.7    python compare_ddm_ffd.py (first version, matplotlib + np.corrcoef)                 not recorded  FAILED: native crash 0xC06D007F, exit -1066598273; no outputs                             comparison/matplotlib_crash/README.txt
+5.8  5.7    python -m py_compile compare_ddm_ffd.py                                            <1 s      completed; syntax OK (crash was native, not Python)                                       comparison/matplotlib_crash/README.txt
+5.9  5.7    python -c "print('hello')" and minimal matplotlib savefig test                      <1 s      completed / FAILED: hello OK; savefig crashed 0xC06D007F                                comparison/matplotlib_crash/reproduce_savefig.stderr.log
+5.10 5.7    MPLCONFIGDIR=fresh temp; retry matplotlib savefig                                  <1 s      FAILED: same native crash                                                               comparison/matplotlib_crash/README.txt
+5.11 5.7    retry with svg/pdf/png formats                                                        <1 s      FAILED: same native crash for every format                                             comparison/matplotlib_crash/README.txt
+5.12 5.7    rewrite compare to pure-Python SVG, but still np.corrcoef                            not recorded  FAILED: native crash in np.corrcoef -> cov -> dot                                        comparison/matplotlib_crash/reproduce_corrcoef.stderr.log
+5.13 5.7    replace np.corrcoef with sum-based Pearson correlation                              n/a       completed; crash avoided                                                                comparison/compare_ddm_ffd.py
+5.14 5.8    python compare_ddm_ffd.py (final)                                                   not recorded  completed; exit 0, 144-row error table, 8-row summary, 16 SVGs                              comparison/results/
+5.15 5.8    add DOF1 / DOF1-2 summary columns and rerun                                         not recorded  completed; summary now separates all-DOF from DOF1                                                 comparison/results/summary_by_parameter_perturbation.csv
+5.16 5.9    Chrome headless single SVG -> PNG (manual check)                                    ~2 s      completed; 95,562-byte PNG                                                               comparison/plots/core_concrete_epsc0_node9_dof1.png
+5.17 5.9    Chrome headless batch with one shared --user-data-dir                               not recorded  PARTIAL: 1 of 16 present; 15 MISSING due to profile lock                                             comparison/matplotlib_crash/README.txt
+5.18 5.9    Chrome headless batch, fresh --user-data-dir per file                               not recorded  completed; all 16 PNGs written                                                           comparison/plots/
+5.19 5.10   write method_and_definitions.txt                                                     n/a       completed                                                                                comparison/results/method_and_definitions.txt
+5.20 5.11   New-Item platform\ifc_workflow; Copy-Item IFC workflow source/config/pulse/verifier    <1 s      completed; byte-identical copies                                                          platform/ifc_workflow/
+5.21 5.11   python build_job_results_all.py                                                      <1 s      completed; 8 jobs aggregated                                                              platform/job_results_all.json
+5.22 5.11   python -X faulthandler reproduce_savefig.py; reproduce_corrcoef.py                    <1 s each FAILED as expected, exit -1066598273, raw logs captured                                    comparison/matplotlib_crash/
+5.23 5.11   Get-FileHash benchmark job node.out vs 01_RESULTS node.out                            <1 s      completed; identical SHA-256 30B8B0DF...C6683                                          platform/evidence/benchmark_node_hash_check.txt
+5.24 5.11   write MANIFEST.txt, CLAIMS.md, scaling addendum, crash README                         n/a       completed                                                                                MANIFEST.txt, CLAIMS.md, inputs/SCALING_AND_GROUND_MOTIONS_ADDENDUM.txt
+
+FFD and FFDE outputs are part of outputs/Example4/. Each has 2,503 rows.
+FFD parameter: core concrete epsc0 = -0.005*(1+eps), delta = -0.005*eps.
+FFDE parameter: steel E = 2.1e8*(1+eps), delta = +2.1e8*eps.
+eps in {0.01, 0.001, 0.0001, 0.00001}; nodes 9/14/19; DOFs 1-6.
+Estimator: (u_perturbed - u_base)/delta with u_base = node.out, rows t >= 3.0,
+matching Example4_cmp.m. See inputs/SCALING_AND_GROUND_MOTIONS_ADDENDUM.txt.
+
+============================================================
+8. SUPERSEDING COMPARISON EVIDENCE
+============================================================
+Headline DOF-1 relative L2 errors (maximum over nodes 9/14/19):
+
+  core concrete epsc0, eps=0.01      : 2.859%    (2.859e-02)
+  core concrete epsc0, eps=0.001     : 0.490%    (4.897e-03)
+  core concrete epsc0, eps=0.0001    : 0.0812%   (8.121e-04)
+  core concrete epsc0, eps=0.00001   : 0.00940%  (9.395e-05)
+
+  steel E, eps=0.01                  : 19.00%    (1.900e-01)
+  steel E, eps=0.001                 : 2.60%     (2.600e-02)
+  steel E, eps=0.0001                : 0.783%    (7.832e-03)
+  steel E, eps=0.00001               : 0.167%    (1.668e-03)
+
+All-DOF maxima are larger and are dominated by rotational DOF 6, whose DDM
+peak is near zero; they are reported alongside the DOF-1 columns, not instead
+of them. Full numbers: comparison/results/error_table.csv (144 rows) and
+comparison/results/summary_by_parameter_perturbation.csv (8 rows).
+
+The two stale status files were NOT changed:
+  comparison/COMPARISON_STATUS.txt  (says SKIPPED)   - superseded by this section
+  outputs/FFD_MISSING.txt           (says absent)    - superseded by section 7
+
+============================================================
+9. KNOWN TOOL FAILURE: MATPLOTLIB / BLAS NATIVE CRASH
+============================================================
+On this machine the project Python environment dies with a Windows native
+exception at NumPy dot:
+  exit code -1066598273 (0xC06D007F), "Windows fatal exception: code 0xc06d007f"
+Both np.corrcoef and matplotlib's figure draw reach numpy.dot and crash.
+Minimal reproductions and raw logs:
+  comparison/matplotlib_crash/reproduce_savefig.py   + .stdout/.stderr.log
+  comparison/matplotlib_crash/reproduce_corrcoef.py  + .stdout/.stderr.log
+  comparison/matplotlib_crash/README.txt
+Consequence: plots are pure-Python SVG rasterized by headless Chrome; the
+correlation column is computed from sums. Numeric CSVs are unaffected.
+
+============================================================
+10. PACKAGE INVENTORY (as assembled)
+============================================================
+Directory                     Files    Bytes
+inputs/                       81       7,723,803
+outputs/                      132      93,317,859
+comparison/                   53       3,541,489
+platform/                     83       10,279,310
+
+Key file hashes (SHA-256):
+  outputs/Example4/node.out                                   30B8B0DF2FC929C3DE718590C4B984E344C2A664B181FF587AD1D00DC22C6683
+  outputs/Example4/node1.out                                  5D2AA80FDA57E74CC943B2FE0606CD5F4A381ABB96650A637930896FC4566756
+  outputs/Example4/nodeE1.out                                 F31C76E5F8F7FB05EFBE4BF25E7A8D3C247F63559AEC83C1922104831209EBFD
+  comparison/results/error_table.csv                          41130960CF8DAD864233301AC0A0FEBE129CC588B1AC4CB288275D3FFDB239A9
+  comparison/results/summary_by_parameter_perturbation.csv    CD63E26825D04113058891C7574857E3F3852C6EBE960DAE466CD28CECA2F5F5
+  platform/IFC/StructuralModel.ifc                            4F36B0B28DBADA681567EB7107616C2E259236028FC746A5CE6C851031D63FB7
+
+Source-to-package integrity checks performed during assembly:
+  - DDM script, rcsection.tcl, syntax/excitation probes, tabas files, node.out:
+    7/7 byte-identical to 01_RESULTS/Example4.
+  - 43/43 DDM output files: byte-identical hashes to 01_RESULTS/Example4.
+  - FFD/FFDE scripts: byte-identical to 05_FFD_RESULTS; diffs vs download
+    are limited to the three documented syntax edits.
+  - Original downloaded files: unchanged (hashes match Example4/ and
+    02_RESULTS/OpenBIMtoFEM/StructuralModel.ifc hash above).
+  - Web-app backend: package copies match 04_WEB_APP/backend source files
+    (compiled __pycache__ files are not included).
+  - IFC workflow: 4 code/config files byte-identical to 03_RESULTS copies.
+
+============================================================
+11. PACKAGE CONTENTS BY DIRECTORY
+============================================================
+MANIFEST.txt                     this file
+CLAIMS.md                        every verified/validated/matches statement + evidence
+inputs/
+  original_downloaded/           untouched Example4 and OpenBIMtoFEM downloads
+  executed/                      scripts exactly as executed (DDM, FFD, FFDE, probes,
+                                 IFC workflow, OpenBIMtoFEM, web app)
+  diffs/                         unified diffs: DDM, FFD, FFDE, rcsection
+  evidence/version_probe_output.txt
+  SCALING_AND_GROUND_MOTIONS.txt (original, with blank -factor due to shell expansion)
+  SCALING_AND_GROUND_MOTIONS_ADDENDUM.txt (FFD/FFDE parameters and literal $g)
+outputs/
+  Example4/                      node.out, 42 ddm*.out, node1-4.out, nodeE1-4.out,
+                                 and all DDM/FFD/FFDE console logs
+  IFC_to_Earthquake/             all diagnostic run outputs and failed-run logs
+  OpenBIMtoFEM/                  Facade.step, model.msh, ReportFinal*.txt, all logs
+  FFD_MISSING.txt                stale pre-FFD statement (left unchanged)
+comparison/
+  compare_ddm_ffd.py             final comparison code (no matplotlib)
+  results/                       error_table.csv, summary, method
+  plots/                         16 SVG + 16 PNG
+  matplotlib_crash/              reproducible crash scripts + raw logs
+  COMPARISON_STATUS.txt          stale pre-comparison statement (left unchanged)
+  ffd_scripts/                   original downloaded FFD scripts
+  official_figures/              official wiki figures (not used numerically)
+  Example4_cmp.m                 original MATLAB comparison code
+platform/
+  backend/                       web-app backend source
+  ifc_workflow/                  IFC-to-earthquake source, config, pulse, verifier,
+                                 validation JSON/log
+  IFC/                           StructuralModel.ifc and uploaded copy + metadata
+  job_artifacts/                 all 8 raw job directories including the failure
+  job_results_all.json           all job artifacts in one JSON
+  evidence/                      CDP report, build log, screenshots
+  notes/                         copies of the five stage documents, download
+                                 inventory, activity log, and two READMEs
+
+============================================================
+12. DELIBERATE NON-CLAIMS
+============================================================
+- Example 4 DDM is not an IFC-derived analysis. It is an independent benchmark.
+- FFD/FFDE agreement is finite-difference approximation quality, not proof that
+  DDM is correct to the last digit. The 1% step shows percent-level (steel:
+  19%) trajectory differences; convergence with step size is the meaningful
+  result.
+- The OpenBIMtoFEM reproduction is PARTIAL: 300 modes were never extracted.
+- IFC-to-earthquake output is a 5-step synthetic-pulse diagnostic, not an
+  earthquake demand and not design-acceptable.
+- The web app's IFC-derived reference is enabled only for the byte-identical
+  verified IFC; it is diagnostic and non-authoritative.
+- Official wiki figures were downloaded but never used for curve-by-curve
+  comparison.
+- No claim is made about the original missing Example4_Frame3D.tcl.
+- No claim is made that the DDM and FFD scripts are identical to the download;
+  the four unified diffs are the complete list of differences.

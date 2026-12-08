@@ -1,0 +1,6 @@
+2026-12-01T05:20:07Z  Job created: model=example4_frame3d_ddm ground_motion=tabas_fn_fp ifc=ifc_5625fea1357d
+2026-12-01T05:20:07Z  [preparing 2%] Validating job inputs.
+2026-12-01T05:20:07Z  [preparing 5%] Copying the validated benchmark into an isolated run directory.
+2026-12-01T05:20:07Z  [executing 15%] Starting OpenSees 3.8.0 (validated benchmark).
+2026-12-01T05:20:07Z  [processing 80%] OpenSees finished; parsing recorded response.
+2026-12-01T05:20:07Z  FAILED: SolverError: OpenSees exited successfully but node.out was not produced.

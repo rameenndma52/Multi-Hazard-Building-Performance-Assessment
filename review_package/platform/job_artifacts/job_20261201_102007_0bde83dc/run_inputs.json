@@ -1,0 +1,21 @@
+{
+  "source_directory": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\01_RESULTS\\Example4",
+  "tcl": {
+    "filename": "Example4_Frame3D_DDM.tcl",
+    "sha256": "112f1db848b99728ecf87a0502bd7df812115cb90e202e1dcb7f49c51527ddab",
+    "bytes": 28492
+  },
+  "ground_motions": {
+    "FN": {
+      "filename": "tabasfn.txt",
+      "sha256": "7690f89a02bdca480a7a2fcda4778b892ed890d312f185cfa6413b699e86efe4",
+      "bytes": 35450
+    },
+    "FP": {
+      "filename": "tabasfp.txt",
+      "sha256": "8dd83565b48b7d64e517acd20f275f73572eaf769e010c6c574d3e1145324197",
+      "bytes": 35450
+    }
+  },
+  "note": "Copied unmodified. The web app does not edit the validated Tcl or the records."
+}

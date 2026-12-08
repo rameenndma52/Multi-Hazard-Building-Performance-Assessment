@@ -1,0 +1,96 @@
+{
+  "method_note": "Experimental workflow. Material-group-level IFC mapping only. No reinforcement, section, connection or damping properties are inferred.",
+  "ifc_file": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\uploads\\ifc_5625fea1357d\\model.ifc",
+  "ifc_element_count": 1194,
+  "skipped_opening_count": 543,
+  "structured_element_count": 651,
+  "missing_global_id_count": 0,
+  "missing_material_count": 0,
+  "no_representation_count": 10,
+  "class_counts": {
+    "IfcWall": 154,
+    "IfcDoor": 74,
+    "IfcWindow": 23,
+    "IfcFooting": 56,
+    "IfcBeam": 284,
+    "IfcColumn": 19,
+    "IfcSlab": 41
+  },
+  "storeys": {
+    "Level 1": 0.0,
+    "Level 2": 4000.0000000000005,
+    "Level 3": 8000.000000000001,
+    "Level 4": 11000.0,
+    "Level 5": 12200.0
+  },
+  "materials": [
+    {
+      "MaterialName": "StructuralMasonry4",
+      "YoungModulus": 899999999.9999999,
+      "MassDensity": 1400.0,
+      "PoissonRatio": 0.2
+    },
+    {
+      "MaterialName": "StructuralMasonry5",
+      "YoungModulus": 1199999999.9999998,
+      "MassDensity": 1500.0,
+      "PoissonRatio": 0.2
+    },
+    {
+      "MaterialName": "StructuralMasonry6",
+      "YoungModulus": 399999999.99999994,
+      "MassDensity": 1800.0,
+      "PoissonRatio": 0.2
+    },
+    {
+      "MaterialName": "Stone",
+      "YoungModulus": 1259999999.9999998,
+      "MassDensity": 255000.0,
+      "PoissonRatio": 0.2
+    },
+    {
+      "MaterialName": "MasonryFooting",
+      "YoungModulus": 899999999.9999999,
+      "MassDensity": 1400.0,
+      "PoissonRatio": 0.2
+    },
+    {
+      "MaterialName": "StructuralTimber",
+      "YoungModulus": 8099999999.999999,
+      "MassDensity": 700.0,
+      "PoissonRatio": 0.2
+    },
+    {
+      "MaterialName": "TimberBoard",
+      "YoungModulus": 999999999.9999999,
+      "MassDensity": 5600.0,
+      "PoissonRatio": 0.2
+    },
+    {
+      "MaterialName": "ConcreteRoof",
+      "YoungModulus": 29999999999.999996,
+      "MassDensity": 2100.0,
+      "PoissonRatio": 0.2
+    }
+  ],
+  "unusual_density_flags": [
+    {
+      "MaterialName": "Stone",
+      "MassDensity_kg_m3": 255000.0
+    },
+    {
+      "MaterialName": "TimberBoard",
+      "MassDensity_kg_m3": 5600.0
+    }
+  ],
+  "missing_engineering_data": [
+    "reinforcement geometry and constitutive behaviour",
+    "beam/column section properties and fibre sections",
+    "connection and joint stiffness",
+    "diaphragm definition",
+    "damping model and damping ratios",
+    "explicit floor mass representation",
+    "verification that doors/windows should be structural solids"
+  ],
+  "step_label_limitation": "The supplied STEP writer labels solids by material name, not by IFc GlobalId. Analytical elements can therefore be mapped to material groups and candidate GlobalIds, but not one-to-one to a single IFC element without regenerating the STEP file with GlobalId labels."
+}

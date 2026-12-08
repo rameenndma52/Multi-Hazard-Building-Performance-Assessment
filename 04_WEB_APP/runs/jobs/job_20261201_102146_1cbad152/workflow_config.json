@@ -1,0 +1,42 @@
+{
+  "ifc_file": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\uploads\\ifc_5625fea1357d\\model.ifc",
+  "step_file": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\02_RESULTS\\OpenBIMtoFEM\\Facade.step",
+  "ground_motion_file": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\03_RESULTS\\IFC_to_Earthquake\\test_acceleration_mm_s2.txt",
+  "ground_motion_units": "mm/s^2",
+  "ground_motion_dt_s": 0.02,
+  "ground_motion_factor": 1.0,
+  "excitation_direction": 1,
+  "nsteps": 5,
+  "time_step_s": 0.02,
+  "damping": {
+    "model": "none",
+    "note": "No damping ratio is available from the IFC. This is an undamped numerical procedure test, not an engineering damping assumption."
+  },
+  "solver": "UmfPack",
+  "constraints": "Plain",
+  "numberer": "Plain",
+  "algorithm": "Linear",
+  "test": {
+    "type": "NormDispIncr",
+    "tolerance": 1e-06,
+    "max_iterations": 50
+  },
+  "newmark": {
+    "gamma": 0.5,
+    "beta": 0.25
+  },
+  "recorders": {
+    "node_count": 20,
+    "element_count": 20,
+    "reaction_node_count": 20
+  },
+  "mesh": {
+    "mesh_size_max": 2500.0,
+    "note": "Diagnostic mesh size only; a numerical setting, not a change to IFC engineering properties."
+  },
+  "diagnostic_notes": [
+    "Synthetic acceleration input is a numerical verification pulse, not a recorded earthquake.",
+    "Results from this configuration must not be used as engineering demand estimates.",
+    "Damping is explicitly disabled because no damping property exists in the IFC."
+  ]
+}

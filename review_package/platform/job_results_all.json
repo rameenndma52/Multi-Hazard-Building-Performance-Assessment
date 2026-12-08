@@ -1,0 +1,1704 @@
+{
+  "source": "platform/job_artifacts/*/  (raw web-app run artifacts, copied verbatim)",
+  "note": "One entry per job directory. 'job' is the verbatim job.json. Failed jobs are included. No values are recomputed.",
+  "job_count": 8,
+  "jobs": [
+    {
+      "job_id": "job_20261201_102007_0bde83dc",
+      "job": {
+        "job_id": "job_20261201_102007_0bde83dc",
+        "status": "failed",
+        "phase": "failed",
+        "progress": 80,
+        "message": "Simulation failed.",
+        "created_at": "2026-12-01T05:20:07Z",
+        "started_at": "2026-12-01T05:20:07Z",
+        "finished_at": "2026-12-01T05:20:07Z",
+        "duration_s": 0.281,
+        "analysis_model_id": "example4_frame3d_ddm",
+        "analysis_model_name": "Example 4 — 3D RC Frame (DDM benchmark)",
+        "analysis_model_kind": "benchmark",
+        "analysis_model_status": "validated",
+        "ground_motion_id": "tabas_fn_fp",
+        "ground_motion_name": "Tabas 1978 — fault normal + fault parallel (validated pair)",
+        "ifc_model_id": "ifc_5625fea1357d",
+        "ifc_model_filename": "StructuralModel.ifc",
+        "ifc_model_sha256": "4f36b0b28dbada681567eb7107616c2e259236028fc746a5ce6c851031d63fb7",
+        "error": {
+          "type": "SolverError",
+          "message": "OpenSees exited successfully but node.out was not produced.",
+          "hint": "See solver.log for the full solver output.",
+          "log_tail": "COMMAND (fixed by server): C:\\Rameen\\Multi-Hazard Building Performance Assessment\\_tools\\OpenSees3.8.0\\OpenSees3.8.0\\bin\\OpenSees.exe Example4_Frame3D_DDM.tcl\n\nCWD: C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\jobs\\job_20261201_102007_0bde83dc\n\n----------------------------------------------------------------------\n\n\n\n\n\n         OpenSees -- Open System For Earthquake Engineering Simulation\n\n                 Pacific Earthquake Engineering Research Center\n\n        Version 3.8.0 64-Bit (6e55293513192aa05c7e1205e66a5a1a1ed088c4)\n\n\n\n      (c) Copyright 1999-2016 The Regents of the University of California\n\n                              All Rights Reserved\n\n  (Copyright and Disclaimer @ http://www.berkeley.edu/OpenSees/copyright.html)\n\n\n\n\n\ncouldn't read file \"RCsection.tcl\": no such file or directory\n\n    while executing\n\n\"source RCsection.tcl\"\n\n    (file \"Example4_Frame3D_DDM.tcl\" line 109)\n",
+          "details": {}
+        },
+        "result_status": null,
+        "result_summary": null,
+        "artifacts_dir": null,
+        "can_download_results": false
+      },
+      "files_present": [
+        "failure_traceback.txt",
+        "job.json",
+        "job.log",
+        "run_inputs.json",
+        "solver.log"
+      ],
+      "run_inputs": {
+        "source_directory": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\01_RESULTS\\Example4",
+        "tcl": {
+          "filename": "Example4_Frame3D_DDM.tcl",
+          "sha256": "112f1db848b99728ecf87a0502bd7df812115cb90e202e1dcb7f49c51527ddab",
+          "bytes": 28492
+        },
+        "ground_motions": {
+          "FN": {
+            "filename": "tabasfn.txt",
+            "sha256": "7690f89a02bdca480a7a2fcda4778b892ed890d312f185cfa6413b699e86efe4",
+            "bytes": 35450
+          },
+          "FP": {
+            "filename": "tabasfp.txt",
+            "sha256": "8dd83565b48b7d64e517acd20f275f73572eaf769e010c6c574d3e1145324197",
+            "bytes": 35450
+          }
+        },
+        "note": "Copied unmodified. The web app does not edit the validated Tcl or the records."
+      },
+      "failure_traceback": "Traceback (most recent call last):\n  File \"C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\backend\\app\\jobs.py\", line 258, in _run\n    payload = run_benchmark(run_dir, record[\"ground_motion_id\"], progress)\n  File \"C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\backend\\app\\solvers\\benchmark.py\", line 92, in run_benchmark\n    raise SolverError(\napp.solvers.runner.SolverError: OpenSees exited successfully but node.out was not produced.\n"
+    },
+    {
+      "job_id": "job_20261201_102049_6aa59904",
+      "job": {
+        "job_id": "job_20261201_102049_6aa59904",
+        "status": "completed",
+        "phase": "completed",
+        "progress": 100,
+        "message": "Simulation completed.",
+        "created_at": "2026-12-01T05:20:49Z",
+        "started_at": "2026-12-01T05:20:49Z",
+        "finished_at": "2026-12-01T05:21:20Z",
+        "duration_s": 31.656,
+        "analysis_model_id": "example4_frame3d_ddm",
+        "analysis_model_name": "Example 4 — 3D RC Frame (DDM benchmark)",
+        "analysis_model_kind": "benchmark",
+        "analysis_model_status": "validated",
+        "ground_motion_id": "tabas_fn_fp",
+        "ground_motion_name": "Tabas 1978 — fault normal + fault parallel (validated pair)",
+        "ifc_model_id": "ifc_5625fea1357d",
+        "ifc_model_filename": "StructuralModel.ifc",
+        "ifc_model_sha256": "4f36b0b28dbada681567eb7107616c2e259236028fc746a5ce6c851031d63fb7",
+        "error": null,
+        "result_status": "completed",
+        "result_summary": {
+          "status": "completed",
+          "max_displacement": {
+            "value": 4.245448,
+            "unit": "mm",
+            "node": "19",
+            "time_s": 10.53
+          },
+          "peak_storey_drift": {
+            "value": 0.000534265,
+            "percent": 0.053426,
+            "storey": "1",
+            "time_s": 11.09
+          },
+          "peak_acceleration": {
+            "value": 523.93484,
+            "unit": "mm/s²",
+            "node": "19",
+            "time_s": 11.03
+          },
+          "base_reactions": {
+            "available": false,
+            "value": null,
+            "unit": null,
+            "status": "not_recorded",
+            "reason": "The validated Example 4 Tcl records nodal displacement and DDM sensitivities only. No reaction recorder is defined, so base shear and base reactions are not reported."
+          },
+          "provenance": "Independent validated Example 4 benchmark (OpenSees 3.8.0). This result is NOT generated from the uploaded IFC and is not comparable with the IFC-derived reference model."
+        },
+        "artifacts_dir": "jobs/job_20261201_102049_6aa59904",
+        "can_download_results": true
+      },
+      "files_present": [
+        "job.json",
+        "job.log",
+        "run_inputs.json",
+        "solver.log"
+      ],
+      "run_inputs": {
+        "source_directory": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\01_RESULTS\\Example4",
+        "tcl": {
+          "filename": "Example4_Frame3D_DDM.tcl",
+          "sha256": "112f1db848b99728ecf87a0502bd7df812115cb90e202e1dcb7f49c51527ddab",
+          "bytes": 28492
+        },
+        "ground_motions": {
+          "FN": {
+            "filename": "tabasfn.txt",
+            "sha256": "7690f89a02bdca480a7a2fcda4778b892ed890d312f185cfa6413b699e86efe4",
+            "bytes": 35450
+          },
+          "FP": {
+            "filename": "tabasfp.txt",
+            "sha256": "8dd83565b48b7d64e517acd20f275f73572eaf769e010c6c574d3e1145324197",
+            "bytes": 35450
+          }
+        },
+        "auxiliary_files": {
+          "rcsection.tcl": {
+            "sha256": "683869e6e07ddcc1f56952d21bdbe168416cd00229dc47e93b4f55c105671906",
+            "bytes": 3829
+          }
+        },
+        "note": "Copied unmodified. The web app does not edit the validated Tcl or the records."
+      }
+    },
+    {
+      "job_id": "job_20261201_102146_1cbad152",
+      "job": {
+        "job_id": "job_20261201_102146_1cbad152",
+        "status": "completed",
+        "phase": "completed",
+        "progress": 100,
+        "message": "Simulation completed.",
+        "created_at": "2026-12-01T05:21:46Z",
+        "started_at": "2026-12-01T05:21:46Z",
+        "finished_at": "2026-12-01T05:26:40Z",
+        "duration_s": 294.359,
+        "analysis_model_id": "ifc_verified_reference",
+        "analysis_model_name": "IFC-derived reference — masonry/timber façade",
+        "analysis_model_kind": "ifc_derived",
+        "analysis_model_status": "experimental",
+        "ground_motion_id": "ifc_diagnostic_pulse",
+        "ground_motion_name": "Diagnostic verification pulse (synthetic, not an earthquake)",
+        "ifc_model_id": "ifc_5625fea1357d",
+        "ifc_model_filename": "StructuralModel.ifc",
+        "ifc_model_sha256": "4f36b0b28dbada681567eb7107616c2e259236028fc746a5ce6c851031d63fb7",
+        "error": null,
+        "result_status": "completed",
+        "result_summary": {
+          "status": "completed",
+          "max_displacement": {
+            "value": 0.000537537,
+            "unit": "mm",
+            "node": null,
+            "time_s": null
+          },
+          "peak_storey_drift": {
+            "value": 8.6e-08,
+            "percent": 9e-06,
+            "storey": "Level 1 → Level 2",
+            "time_s": 0.1
+          },
+          "peak_acceleration": {
+            "value": 0.898941875,
+            "unit": "mm/s²",
+            "node": null,
+            "time_s": null
+          },
+          "base_reactions": {
+            "available": true,
+            "value": 2611.348743952,
+            "unit": "model force units",
+            "status": "calculated",
+            "reason": null
+          },
+          "provenance": "Experimental IFC-derived workflow from 03_RESULTS/IFC_to_Earthquake. Results are non-authoritative and are not comparable with Example 4."
+        },
+        "artifacts_dir": "jobs/job_20261201_102146_1cbad152/outputs",
+        "can_download_results": true
+      },
+      "files_present": [
+        "job.json",
+        "job.log",
+        "outputs_web_results.json",
+        "run_inputs.json",
+        "solver.log",
+        "web_results.json",
+        "workflow_config.json"
+      ],
+      "run_inputs": {
+        "model_id": "ifc_5625fea1357d",
+        "model_sha256": "4f36b0b28dbada681567eb7107616c2e259236028fc746a5ce6c851031d63fb7",
+        "verified_reference_match": true,
+        "ground_motion_id": "ifc_diagnostic_pulse",
+        "workflow_script": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\03_RESULTS\\IFC_to_Earthquake\\ifc_to_earthquake.py",
+        "step_file": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\02_RESULTS\\OpenBIMtoFEM\\Facade.step",
+        "conversion": {
+          "available": true,
+          "reason": "The uploaded IFC matches the verified reference byte-for-byte. The verified STEP geometry and material-group mapping will be used.",
+          "verified_reference_match": true,
+          "step_file": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\02_RESULTS\\OpenBIMtoFEM\\Facade.step",
+          "mapping_level": "material-group-level",
+          "element_level_mapping": false
+        },
+        "note": "The verified workflow config is generated by the server; no user code is executed."
+      },
+      "web_results": {
+        "status": "completed",
+        "finished_at": "2026-12-01T05:26:40Z",
+        "analysis": "linear_elastic_dynamic_time_history",
+        "provenance": "Experimental IFC-derived workflow from 03_RESULTS/IFC_to_Earthquake. Results are non-authoritative and are not comparable with Example 4.",
+        "inputs": {
+          "analysis_model_id": "ifc_verified_reference",
+          "ground_motion_id": "ifc_diagnostic_pulse",
+          "time_step_s": 0.02,
+          "nsteps": 5,
+          "duration_s": 0.3,
+          "static_steps_excluded": 0,
+          "native_units": "mm, s, model force units",
+          "display_units": {
+            "displacement": "mm",
+            "acceleration": "mm/s²",
+            "storey_drift": "ratio and %",
+            "base_shear": "model force units"
+          },
+          "ground_motion": {
+            "id": "ifc_diagnostic_pulse",
+            "name": "Diagnostic verification pulse (synthetic, not an earthquake)",
+            "kind": "synthetic_diagnostic",
+            "file": "test_acceleration_mm_s2.txt",
+            "dt_s": 0.02,
+            "scale_factor": 1.0,
+            "amplitude_units": "mm/s²",
+            "nrows": 6,
+            "enabled": true,
+            "validated_with": [
+              "ifc_verified_reference"
+            ],
+            "notes": [
+              "Six-sample pulse: 0, +1, 0, -1, 0, 0 mm/s².",
+              "This checks the numerical procedure only; it is not engineering demand data."
+            ]
+          },
+          "mesh": {
+            "mesh_size_max": 2500.0,
+            "node_count": 22079,
+            "fix_surface_count": 72
+          },
+          "model": {
+            "element_count": 84523,
+            "node_count": 22079,
+            "fixed_node_count": 468
+          }
+        },
+        "metrics": {
+          "max_displacement": {
+            "available": true,
+            "value": 0.000537537,
+            "unit": "mm",
+            "source": "maximum among 20 recorded nodes; not a global model maximum"
+          },
+          "peak_storey_drift": {
+            "available": true,
+            "value": 8.6e-08,
+            "unit": "ratio",
+            "percent": 9e-06,
+            "storey": "Level 1 → Level 2",
+            "time_s": 0.1,
+            "source": "geometric z-binning estimate from the verified workflow"
+          },
+          "peak_acceleration": {
+            "available": true,
+            "value": 0.898941875,
+            "unit": "mm/s²",
+            "source": "maximum among 20 recorded nodes; not a global model maximum"
+          },
+          "base_reactions": {
+            "available": true,
+            "status": "calculated",
+            "value": 2611.348743952,
+            "unit": "model force units",
+            "source": "sum of recorded base reactions over 20 reaction nodes"
+          }
+        },
+        "convergence": {
+          "requested_steps": 5,
+          "completed_steps": 5,
+          "failures": []
+        },
+        "time_histories": {
+          "displacement": {
+            "time_s": [
+              0.02,
+              0.04,
+              0.06,
+              0.08,
+              0.1
+            ],
+            "value": [
+              0.0,
+              1.813e-06,
+              9.7147e-05,
+              0.000338096,
+              0.000537537
+            ]
+          },
+          "acceleration": {
+            "time_s": [
+              0.02,
+              0.04,
+              0.06,
+              0.08,
+              0.1
+            ],
+            "value": [
+              0.0,
+              0.018132721,
+              0.898941875,
+              0.619841931,
+              0.594273193
+            ]
+          },
+          "base_shear": {
+            "time_s": [
+              0.02,
+              0.04,
+              0.06,
+              0.08,
+              0.1
+            ],
+            "value": [
+              0.0,
+              21.220561056,
+              1101.867011058,
+              2134.142238115,
+              2611.348743952
+            ]
+          },
+          "storey_drift": [
+            {
+              "pair": "Level 1 → Level 2",
+              "value": [
+                0.0,
+                -3.13e-10,
+                -1.6744e-08,
+                -5.7464e-08,
+                -8.5924e-08
+              ]
+            },
+            {
+              "pair": "Level 2 → Level 3",
+              "value": [
+                0.0,
+                -7.1e-11,
+                -4.024e-09,
+                -2.4173e-08,
+                -6.4419e-08
+              ]
+            },
+            {
+              "pair": "Level 3 → Level 4",
+              "value": [
+                0.0,
+                -1.3e-11,
+                -7.6e-10,
+                -6.823e-09,
+                -2.771e-08
+              ]
+            },
+            {
+              "pair": "Level 4 → Level 5",
+              "value": [
+                0.0,
+                -1e-11,
+                -5.78e-10,
+                -5.025e-09,
+                -2.0247e-08
+              ]
+            }
+          ],
+          "storey_drift_time_s": [
+            0.02,
+            0.04,
+            0.06,
+            0.08,
+            0.1
+          ]
+        },
+        "assumptions": [
+          "The verified IFC-to-earthquake module is executed unchanged in a controlled subprocess.",
+          "Damping is taken from the verified configuration; it is 'none' because the IFC has no damping property.",
+          "The ground motion is the synthetic diagnostic pulse, not an earthquake record.",
+          "The mesh size (2500 mm) is a numerical setting, not an engineering property.",
+          "Material properties come from the verified conversion of the reference IFC; no property is invented by the web app."
+        ],
+        "missing_data": [
+          "Damping ratio/model: not defined in the IFC.",
+          "Ground motion: the IFC has none; the diagnostic pulse is supplied explicitly.",
+          "Reinforcement, member sections, connections and diaphragm data: unavailable from the IFC.",
+          "Element-level IFC-to-result mapping: unverified (material-group-level only).",
+          "Design-code acceptance criteria: not defined.",
+          "Soil-structure interaction and foundation flexibility: not defined."
+        ],
+        "limitations": [
+          "IFC-derived dynamic results are not comparable with Example 4.",
+          "The model uses linear-elastic FourNodeTetrahedron solids only.",
+          "No reinforcement, section, connection, diaphragm or damping properties were inferred from IFC.",
+          "Mapping is material-group-level because the supplied STEP labels use material names.",
+          "Damping setting is taken from the configuration, not from the IFC.",
+          "Five steps and a synthetic pulse check the numerical procedure only.",
+          "Displacement and acceleration are sampled at 20 nodes, not the full 22,079-node mesh.",
+          "Base shear is in the model's force units; the unit system is not fully documented in the IFC."
+        ],
+        "mapping": {
+          "level": "material-group-level",
+          "element_level_verified": false,
+          "note": "Element-level result colouring is disabled because mapping is material-group-level."
+        },
+        "artifacts": [
+          {
+            "name": "base_reaction.out",
+            "size_bytes": 2305,
+            "kind": "out"
+          },
+          {
+            "name": "base_shear_time_history.csv",
+            "size_bytes": 135,
+            "kind": "csv"
+          },
+          {
+            "name": "dynamic_summary.json",
+            "size_bytes": 8215,
+            "kind": "json"
+          },
+          {
+            "name": "element_strain.out",
+            "size_bytes": 6238,
+            "kind": "out"
+          },
+          {
+            "name": "element_stress.out",
+            "size_bytes": 6240,
+            "kind": "out"
+          },
+          {
+            "name": "element_to_ifc_map.csv",
+            "size_bytes": 2392510,
+            "kind": "csv"
+          },
+          {
+            "name": "ifc_audit.json",
+            "size_bytes": 2973,
+            "kind": "json"
+          },
+          {
+            "name": "ifc_elements.csv",
+            "size_bytes": 94313,
+            "kind": "csv"
+          },
+          {
+            "name": "ifc_global_id_candidates.csv",
+            "size_bytes": 15197,
+            "kind": "csv"
+          },
+          {
+            "name": "ifc_materials.csv",
+            "size_bytes": 457,
+            "kind": "csv"
+          },
+          {
+            "name": "max_acceleration_time_history.csv",
+            "size_bytes": 140,
+            "kind": "csv"
+          },
+          {
+            "name": "max_displacement_time_history.csv",
+            "size_bytes": 152,
+            "kind": "csv"
+          },
+          {
+            "name": "node_acceleration.out",
+            "size_bytes": 2772,
+            "kind": "out"
+          },
+          {
+            "name": "node_displacement.out",
+            "size_bytes": 3167,
+            "kind": "out"
+          },
+          {
+            "name": "node_to_ifc_material_map.csv",
+            "size_bytes": 875875,
+            "kind": "csv"
+          },
+          {
+            "name": "storey_drift_estimate.csv",
+            "size_bytes": 2114,
+            "kind": "csv"
+          },
+          {
+            "name": "web_results.csv",
+            "size_bytes": 269,
+            "kind": "csv"
+          }
+        ],
+        "artifact_files": {
+          "results_json": "web_results.json",
+          "results_csv": "web_results.csv",
+          "summary_json": "dynamic_summary.json",
+          "base_shear_csv": "base_shear_time_history.csv",
+          "storey_drift_csv": "storey_drift_estimate.csv"
+        },
+        "solver_process": {
+          "returncode": 0,
+          "duration_s": 294.328,
+          "timed_out": false,
+          "log": "solver.log"
+        },
+        "non_finite_values": []
+      },
+      "outputs_web_results": {
+        "status": "completed",
+        "finished_at": "2026-12-01T05:26:40Z",
+        "analysis": "linear_elastic_dynamic_time_history",
+        "provenance": "Experimental IFC-derived workflow from 03_RESULTS/IFC_to_Earthquake. Results are non-authoritative and are not comparable with Example 4.",
+        "inputs": {
+          "analysis_model_id": "ifc_verified_reference",
+          "ground_motion_id": "ifc_diagnostic_pulse",
+          "time_step_s": 0.02,
+          "nsteps": 5,
+          "duration_s": 0.3,
+          "static_steps_excluded": 0,
+          "native_units": "mm, s, model force units",
+          "display_units": {
+            "displacement": "mm",
+            "acceleration": "mm/s²",
+            "storey_drift": "ratio and %",
+            "base_shear": "model force units"
+          },
+          "ground_motion": {
+            "id": "ifc_diagnostic_pulse",
+            "name": "Diagnostic verification pulse (synthetic, not an earthquake)",
+            "kind": "synthetic_diagnostic",
+            "file": "test_acceleration_mm_s2.txt",
+            "dt_s": 0.02,
+            "scale_factor": 1.0,
+            "amplitude_units": "mm/s²",
+            "nrows": 6,
+            "enabled": true,
+            "validated_with": [
+              "ifc_verified_reference"
+            ],
+            "notes": [
+              "Six-sample pulse: 0, +1, 0, -1, 0, 0 mm/s².",
+              "This checks the numerical procedure only; it is not engineering demand data."
+            ]
+          },
+          "mesh": {
+            "mesh_size_max": 2500.0,
+            "node_count": 22079,
+            "fix_surface_count": 72
+          },
+          "model": {
+            "element_count": 84523,
+            "node_count": 22079,
+            "fixed_node_count": 468
+          }
+        },
+        "metrics": {
+          "max_displacement": {
+            "available": true,
+            "value": 0.000537537,
+            "unit": "mm",
+            "source": "maximum among 20 recorded nodes; not a global model maximum"
+          },
+          "peak_storey_drift": {
+            "available": true,
+            "value": 8.6e-08,
+            "unit": "ratio",
+            "percent": 9e-06,
+            "storey": "Level 1 → Level 2",
+            "time_s": 0.1,
+            "source": "geometric z-binning estimate from the verified workflow"
+          },
+          "peak_acceleration": {
+            "available": true,
+            "value": 0.898941875,
+            "unit": "mm/s²",
+            "source": "maximum among 20 recorded nodes; not a global model maximum"
+          },
+          "base_reactions": {
+            "available": true,
+            "status": "calculated",
+            "value": 2611.348743952,
+            "unit": "model force units",
+            "source": "sum of recorded base reactions over 20 reaction nodes"
+          }
+        },
+        "convergence": {
+          "requested_steps": 5,
+          "completed_steps": 5,
+          "failures": []
+        },
+        "time_histories": {
+          "displacement": {
+            "time_s": [
+              0.02,
+              0.04,
+              0.06,
+              0.08,
+              0.1
+            ],
+            "value": [
+              0.0,
+              1.813e-06,
+              9.7147e-05,
+              0.000338096,
+              0.000537537
+            ]
+          },
+          "acceleration": {
+            "time_s": [
+              0.02,
+              0.04,
+              0.06,
+              0.08,
+              0.1
+            ],
+            "value": [
+              0.0,
+              0.018132721,
+              0.898941875,
+              0.619841931,
+              0.594273193
+            ]
+          },
+          "base_shear": {
+            "time_s": [
+              0.02,
+              0.04,
+              0.06,
+              0.08,
+              0.1
+            ],
+            "value": [
+              0.0,
+              21.220561056,
+              1101.867011058,
+              2134.142238115,
+              2611.348743952
+            ]
+          },
+          "storey_drift": [
+            {
+              "pair": "Level 1 → Level 2",
+              "value": [
+                0.0,
+                -3.13e-10,
+                -1.6744e-08,
+                -5.7464e-08,
+                -8.5924e-08
+              ]
+            },
+            {
+              "pair": "Level 2 → Level 3",
+              "value": [
+                0.0,
+                -7.1e-11,
+                -4.024e-09,
+                -2.4173e-08,
+                -6.4419e-08
+              ]
+            },
+            {
+              "pair": "Level 3 → Level 4",
+              "value": [
+                0.0,
+                -1.3e-11,
+                -7.6e-10,
+                -6.823e-09,
+                -2.771e-08
+              ]
+            },
+            {
+              "pair": "Level 4 → Level 5",
+              "value": [
+                0.0,
+                -1e-11,
+                -5.78e-10,
+                -5.025e-09,
+                -2.0247e-08
+              ]
+            }
+          ],
+          "storey_drift_time_s": [
+            0.02,
+            0.04,
+            0.06,
+            0.08,
+            0.1
+          ]
+        },
+        "assumptions": [
+          "The verified IFC-to-earthquake module is executed unchanged in a controlled subprocess.",
+          "Damping is taken from the verified configuration; it is 'none' because the IFC has no damping property.",
+          "The ground motion is the synthetic diagnostic pulse, not an earthquake record.",
+          "The mesh size (2500 mm) is a numerical setting, not an engineering property.",
+          "Material properties come from the verified conversion of the reference IFC; no property is invented by the web app."
+        ],
+        "missing_data": [
+          "Damping ratio/model: not defined in the IFC.",
+          "Ground motion: the IFC has none; the diagnostic pulse is supplied explicitly.",
+          "Reinforcement, member sections, connections and diaphragm data: unavailable from the IFC.",
+          "Element-level IFC-to-result mapping: unverified (material-group-level only).",
+          "Design-code acceptance criteria: not defined.",
+          "Soil-structure interaction and foundation flexibility: not defined."
+        ],
+        "limitations": [
+          "IFC-derived dynamic results are not comparable with Example 4.",
+          "The model uses linear-elastic FourNodeTetrahedron solids only.",
+          "No reinforcement, section, connection, diaphragm or damping properties were inferred from IFC.",
+          "Mapping is material-group-level because the supplied STEP labels use material names.",
+          "Damping setting is taken from the configuration, not from the IFC.",
+          "Five steps and a synthetic pulse check the numerical procedure only.",
+          "Displacement and acceleration are sampled at 20 nodes, not the full 22,079-node mesh.",
+          "Base shear is in the model's force units; the unit system is not fully documented in the IFC."
+        ],
+        "mapping": {
+          "level": "material-group-level",
+          "element_level_verified": false,
+          "note": "Element-level result colouring is disabled because mapping is material-group-level."
+        },
+        "artifacts": [
+          {
+            "name": "base_reaction.out",
+            "size_bytes": 2305,
+            "kind": "out"
+          },
+          {
+            "name": "base_shear_time_history.csv",
+            "size_bytes": 135,
+            "kind": "csv"
+          },
+          {
+            "name": "dynamic_summary.json",
+            "size_bytes": 8215,
+            "kind": "json"
+          },
+          {
+            "name": "element_strain.out",
+            "size_bytes": 6238,
+            "kind": "out"
+          },
+          {
+            "name": "element_stress.out",
+            "size_bytes": 6240,
+            "kind": "out"
+          },
+          {
+            "name": "element_to_ifc_map.csv",
+            "size_bytes": 2392510,
+            "kind": "csv"
+          },
+          {
+            "name": "ifc_audit.json",
+            "size_bytes": 2973,
+            "kind": "json"
+          },
+          {
+            "name": "ifc_elements.csv",
+            "size_bytes": 94313,
+            "kind": "csv"
+          },
+          {
+            "name": "ifc_global_id_candidates.csv",
+            "size_bytes": 15197,
+            "kind": "csv"
+          },
+          {
+            "name": "ifc_materials.csv",
+            "size_bytes": 457,
+            "kind": "csv"
+          },
+          {
+            "name": "max_acceleration_time_history.csv",
+            "size_bytes": 140,
+            "kind": "csv"
+          },
+          {
+            "name": "max_displacement_time_history.csv",
+            "size_bytes": 152,
+            "kind": "csv"
+          },
+          {
+            "name": "node_acceleration.out",
+            "size_bytes": 2772,
+            "kind": "out"
+          },
+          {
+            "name": "node_displacement.out",
+            "size_bytes": 3167,
+            "kind": "out"
+          },
+          {
+            "name": "node_to_ifc_material_map.csv",
+            "size_bytes": 875875,
+            "kind": "csv"
+          },
+          {
+            "name": "storey_drift_estimate.csv",
+            "size_bytes": 2114,
+            "kind": "csv"
+          },
+          {
+            "name": "web_results.csv",
+            "size_bytes": 269,
+            "kind": "csv"
+          }
+        ],
+        "artifact_files": {
+          "results_json": "web_results.json",
+          "results_csv": "web_results.csv",
+          "summary_json": "dynamic_summary.json",
+          "base_shear_csv": "base_shear_time_history.csv",
+          "storey_drift_csv": "storey_drift_estimate.csv"
+        },
+        "solver_process": {
+          "returncode": 0,
+          "duration_s": 294.328,
+          "timed_out": false,
+          "log": "solver.log"
+        },
+        "non_finite_values": []
+      },
+      "workflow_config": {
+        "ifc_file": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\uploads\\ifc_5625fea1357d\\model.ifc",
+        "step_file": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\02_RESULTS\\OpenBIMtoFEM\\Facade.step",
+        "ground_motion_file": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\03_RESULTS\\IFC_to_Earthquake\\test_acceleration_mm_s2.txt",
+        "ground_motion_units": "mm/s^2",
+        "ground_motion_dt_s": 0.02,
+        "ground_motion_factor": 1.0,
+        "excitation_direction": 1,
+        "nsteps": 5,
+        "time_step_s": 0.02,
+        "damping": {
+          "model": "none",
+          "note": "No damping ratio is available from the IFC. This is an undamped numerical procedure test, not an engineering damping assumption."
+        },
+        "solver": "UmfPack",
+        "constraints": "Plain",
+        "numberer": "Plain",
+        "algorithm": "Linear",
+        "test": {
+          "type": "NormDispIncr",
+          "tolerance": 1e-06,
+          "max_iterations": 50
+        },
+        "newmark": {
+          "gamma": 0.5,
+          "beta": 0.25
+        },
+        "recorders": {
+          "node_count": 20,
+          "element_count": 20,
+          "reaction_node_count": 20
+        },
+        "mesh": {
+          "mesh_size_max": 2500.0,
+          "note": "Diagnostic mesh size only; a numerical setting, not a change to IFC engineering properties."
+        },
+        "diagnostic_notes": [
+          "Synthetic acceleration input is a numerical verification pulse, not a recorded earthquake.",
+          "Results from this configuration must not be used as engineering demand estimates.",
+          "Damping is explicitly disabled because no damping property exists in the IFC."
+        ]
+      }
+    },
+    {
+      "job_id": "job_20261201_104702_1e8f11c0",
+      "job": {
+        "job_id": "job_20261201_104702_1e8f11c0",
+        "status": "completed",
+        "phase": "completed",
+        "progress": 100,
+        "message": "Simulation completed.",
+        "created_at": "2026-12-01T05:47:02Z",
+        "started_at": "2026-12-01T05:47:02Z",
+        "finished_at": "2026-12-01T05:47:27Z",
+        "duration_s": 24.766,
+        "analysis_model_id": "example4_frame3d_ddm",
+        "analysis_model_name": "Example 4 — 3D RC Frame (DDM benchmark)",
+        "analysis_model_kind": "benchmark",
+        "analysis_model_status": "validated",
+        "ground_motion_id": "tabas_fn_fp",
+        "ground_motion_name": "Tabas 1978 — fault normal + fault parallel (validated pair)",
+        "ifc_model_id": null,
+        "ifc_model_filename": null,
+        "ifc_model_sha256": null,
+        "error": null,
+        "result_status": "completed",
+        "result_summary": {
+          "status": "completed",
+          "max_displacement": {
+            "value": 4.245448,
+            "unit": "mm",
+            "node": "19",
+            "time_s": 10.53
+          },
+          "peak_storey_drift": {
+            "value": 0.000534265,
+            "percent": 0.053426,
+            "storey": "1",
+            "time_s": 11.09
+          },
+          "peak_acceleration": {
+            "value": 523.93484,
+            "unit": "mm/s²",
+            "node": "19",
+            "time_s": 11.03
+          },
+          "base_reactions": {
+            "available": false,
+            "value": null,
+            "unit": null,
+            "status": "not_recorded",
+            "reason": "The validated Example 4 Tcl records nodal displacement and DDM sensitivities only. No reaction recorder is defined, so base shear and base reactions are not reported."
+          },
+          "provenance": "Independent validated Example 4 benchmark (OpenSees 3.8.0). This result is NOT generated from the uploaded IFC and is not comparable with the IFC-derived reference model."
+        },
+        "artifacts_dir": "jobs/job_20261201_104702_1e8f11c0",
+        "can_download_results": true
+      },
+      "files_present": [
+        "job.json",
+        "job.log",
+        "run_inputs.json",
+        "solver.log"
+      ],
+      "run_inputs": {
+        "source_directory": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\01_RESULTS\\Example4",
+        "tcl": {
+          "filename": "Example4_Frame3D_DDM.tcl",
+          "sha256": "112f1db848b99728ecf87a0502bd7df812115cb90e202e1dcb7f49c51527ddab",
+          "bytes": 28492
+        },
+        "ground_motions": {
+          "FN": {
+            "filename": "tabasfn.txt",
+            "sha256": "7690f89a02bdca480a7a2fcda4778b892ed890d312f185cfa6413b699e86efe4",
+            "bytes": 35450
+          },
+          "FP": {
+            "filename": "tabasfp.txt",
+            "sha256": "8dd83565b48b7d64e517acd20f275f73572eaf769e010c6c574d3e1145324197",
+            "bytes": 35450
+          }
+        },
+        "auxiliary_files": {
+          "rcsection.tcl": {
+            "sha256": "683869e6e07ddcc1f56952d21bdbe168416cd00229dc47e93b4f55c105671906",
+            "bytes": 3829
+          }
+        },
+        "note": "Copied unmodified. The web app does not edit the validated Tcl or the records."
+      }
+    },
+    {
+      "job_id": "job_20261201_105439_85a14bfe",
+      "job": {
+        "job_id": "job_20261201_105439_85a14bfe",
+        "status": "completed",
+        "phase": "completed",
+        "progress": 100,
+        "message": "Simulation completed.",
+        "created_at": "2026-12-01T05:54:39Z",
+        "started_at": "2026-12-01T05:54:39Z",
+        "finished_at": "2026-12-01T05:55:05Z",
+        "duration_s": 26.578,
+        "analysis_model_id": "example4_frame3d_ddm",
+        "analysis_model_name": "Example 4 — 3D RC Frame (DDM benchmark)",
+        "analysis_model_kind": "benchmark",
+        "analysis_model_status": "validated",
+        "ground_motion_id": "tabas_fn_fp",
+        "ground_motion_name": "Tabas 1978 — fault normal + fault parallel (validated pair)",
+        "ifc_model_id": null,
+        "ifc_model_filename": null,
+        "ifc_model_sha256": null,
+        "error": null,
+        "result_status": "completed",
+        "result_summary": {
+          "status": "completed",
+          "max_displacement": {
+            "value": 4.245448,
+            "unit": "mm",
+            "node": "19",
+            "time_s": 10.53
+          },
+          "peak_storey_drift": {
+            "value": 0.000534265,
+            "percent": 0.053426,
+            "storey": "1",
+            "time_s": 11.09
+          },
+          "peak_acceleration": {
+            "value": 523.93484,
+            "unit": "mm/s²",
+            "node": "19",
+            "time_s": 11.03
+          },
+          "base_reactions": {
+            "available": false,
+            "value": null,
+            "unit": null,
+            "status": "not_recorded",
+            "reason": "The validated Example 4 Tcl records nodal displacement and DDM sensitivities only. No reaction recorder is defined, so base shear and base reactions are not reported."
+          },
+          "provenance": "Independent validated Example 4 benchmark (OpenSees 3.8.0). This result is NOT generated from the uploaded IFC and is not comparable with the IFC-derived reference model."
+        },
+        "artifacts_dir": "jobs/job_20261201_105439_85a14bfe",
+        "can_download_results": true
+      },
+      "files_present": [
+        "job.json",
+        "job.log",
+        "run_inputs.json",
+        "solver.log"
+      ],
+      "run_inputs": {
+        "source_directory": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\01_RESULTS\\Example4",
+        "tcl": {
+          "filename": "Example4_Frame3D_DDM.tcl",
+          "sha256": "112f1db848b99728ecf87a0502bd7df812115cb90e202e1dcb7f49c51527ddab",
+          "bytes": 28492
+        },
+        "ground_motions": {
+          "FN": {
+            "filename": "tabasfn.txt",
+            "sha256": "7690f89a02bdca480a7a2fcda4778b892ed890d312f185cfa6413b699e86efe4",
+            "bytes": 35450
+          },
+          "FP": {
+            "filename": "tabasfp.txt",
+            "sha256": "8dd83565b48b7d64e517acd20f275f73572eaf769e010c6c574d3e1145324197",
+            "bytes": 35450
+          }
+        },
+        "auxiliary_files": {
+          "rcsection.tcl": {
+            "sha256": "683869e6e07ddcc1f56952d21bdbe168416cd00229dc47e93b4f55c105671906",
+            "bytes": 3829
+          }
+        },
+        "note": "Copied unmodified. The web app does not edit the validated Tcl or the records."
+      }
+    },
+    {
+      "job_id": "job_20261201_105655_0f4a4276",
+      "job": {
+        "job_id": "job_20261201_105655_0f4a4276",
+        "status": "completed",
+        "phase": "completed",
+        "progress": 100,
+        "message": "Simulation completed.",
+        "created_at": "2026-12-01T05:56:55Z",
+        "started_at": "2026-12-01T05:56:55Z",
+        "finished_at": "2026-12-01T05:57:20Z",
+        "duration_s": 24.953,
+        "analysis_model_id": "example4_frame3d_ddm",
+        "analysis_model_name": "Example 4 — 3D RC Frame (DDM benchmark)",
+        "analysis_model_kind": "benchmark",
+        "analysis_model_status": "validated",
+        "ground_motion_id": "tabas_fn_fp",
+        "ground_motion_name": "Tabas 1978 — fault normal + fault parallel (validated pair)",
+        "ifc_model_id": null,
+        "ifc_model_filename": null,
+        "ifc_model_sha256": null,
+        "error": null,
+        "result_status": "completed",
+        "result_summary": {
+          "status": "completed",
+          "max_displacement": {
+            "value": 4.245448,
+            "unit": "mm",
+            "node": "19",
+            "time_s": 10.53
+          },
+          "peak_storey_drift": {
+            "value": 0.000534265,
+            "percent": 0.053426,
+            "storey": "1",
+            "time_s": 11.09
+          },
+          "peak_acceleration": {
+            "value": 523.93484,
+            "unit": "mm/s²",
+            "node": "19",
+            "time_s": 11.03
+          },
+          "base_reactions": {
+            "available": false,
+            "value": null,
+            "unit": null,
+            "status": "not_recorded",
+            "reason": "The validated Example 4 Tcl records nodal displacement and DDM sensitivities only. No reaction recorder is defined, so base shear and base reactions are not reported."
+          },
+          "provenance": "Independent validated Example 4 benchmark (OpenSees 3.8.0). This result is NOT generated from the uploaded IFC and is not comparable with the IFC-derived reference model."
+        },
+        "artifacts_dir": "jobs/job_20261201_105655_0f4a4276",
+        "can_download_results": true
+      },
+      "files_present": [
+        "job.json",
+        "job.log",
+        "run_inputs.json",
+        "solver.log"
+      ],
+      "run_inputs": {
+        "source_directory": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\01_RESULTS\\Example4",
+        "tcl": {
+          "filename": "Example4_Frame3D_DDM.tcl",
+          "sha256": "112f1db848b99728ecf87a0502bd7df812115cb90e202e1dcb7f49c51527ddab",
+          "bytes": 28492
+        },
+        "ground_motions": {
+          "FN": {
+            "filename": "tabasfn.txt",
+            "sha256": "7690f89a02bdca480a7a2fcda4778b892ed890d312f185cfa6413b699e86efe4",
+            "bytes": 35450
+          },
+          "FP": {
+            "filename": "tabasfp.txt",
+            "sha256": "8dd83565b48b7d64e517acd20f275f73572eaf769e010c6c574d3e1145324197",
+            "bytes": 35450
+          }
+        },
+        "auxiliary_files": {
+          "rcsection.tcl": {
+            "sha256": "683869e6e07ddcc1f56952d21bdbe168416cd00229dc47e93b4f55c105671906",
+            "bytes": 3829
+          }
+        },
+        "note": "Copied unmodified. The web app does not edit the validated Tcl or the records."
+      }
+    },
+    {
+      "job_id": "job_20261201_110541_9bd2be25",
+      "job": {
+        "job_id": "job_20261201_110541_9bd2be25",
+        "status": "completed",
+        "phase": "completed",
+        "progress": 100,
+        "message": "Simulation completed.",
+        "created_at": "2026-12-01T06:05:41Z",
+        "started_at": "2026-12-01T06:05:41Z",
+        "finished_at": "2026-12-01T06:06:13Z",
+        "duration_s": 31.796,
+        "analysis_model_id": "example4_frame3d_ddm",
+        "analysis_model_name": "Example 4 — 3D RC Frame (DDM benchmark)",
+        "analysis_model_kind": "benchmark",
+        "analysis_model_status": "validated",
+        "ground_motion_id": "tabas_fn_fp",
+        "ground_motion_name": "Tabas 1978 — fault normal + fault parallel (validated pair)",
+        "ifc_model_id": null,
+        "ifc_model_filename": null,
+        "ifc_model_sha256": null,
+        "error": null,
+        "result_status": "completed",
+        "result_summary": {
+          "status": "completed",
+          "max_displacement": {
+            "value": 4.245448,
+            "unit": "mm",
+            "node": "19",
+            "time_s": 10.53
+          },
+          "peak_storey_drift": {
+            "value": 0.000534265,
+            "percent": 0.053426,
+            "storey": "1",
+            "time_s": 11.09
+          },
+          "peak_acceleration": {
+            "value": 523.93484,
+            "unit": "mm/s²",
+            "node": "19",
+            "time_s": 11.03
+          },
+          "base_reactions": {
+            "available": false,
+            "value": null,
+            "unit": null,
+            "status": "not_recorded",
+            "reason": "The validated Example 4 Tcl records nodal displacement and DDM sensitivities only. No reaction recorder is defined, so base shear and base reactions are not reported."
+          },
+          "provenance": "Independent validated Example 4 benchmark (OpenSees 3.8.0). This result is NOT generated from the uploaded IFC and is not comparable with the IFC-derived reference model."
+        },
+        "artifacts_dir": "jobs/job_20261201_110541_9bd2be25",
+        "can_download_results": true
+      },
+      "files_present": [
+        "job.json",
+        "job.log",
+        "run_inputs.json",
+        "solver.log"
+      ],
+      "run_inputs": {
+        "source_directory": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\01_RESULTS\\Example4",
+        "tcl": {
+          "filename": "Example4_Frame3D_DDM.tcl",
+          "sha256": "112f1db848b99728ecf87a0502bd7df812115cb90e202e1dcb7f49c51527ddab",
+          "bytes": 28492
+        },
+        "ground_motions": {
+          "FN": {
+            "filename": "tabasfn.txt",
+            "sha256": "7690f89a02bdca480a7a2fcda4778b892ed890d312f185cfa6413b699e86efe4",
+            "bytes": 35450
+          },
+          "FP": {
+            "filename": "tabasfp.txt",
+            "sha256": "8dd83565b48b7d64e517acd20f275f73572eaf769e010c6c574d3e1145324197",
+            "bytes": 35450
+          }
+        },
+        "auxiliary_files": {
+          "rcsection.tcl": {
+            "sha256": "683869e6e07ddcc1f56952d21bdbe168416cd00229dc47e93b4f55c105671906",
+            "bytes": 3829
+          }
+        },
+        "note": "Copied unmodified. The web app does not edit the validated Tcl or the records."
+      }
+    },
+    {
+      "job_id": "job_20261201_111044_5d151234",
+      "job": {
+        "job_id": "job_20261201_111044_5d151234",
+        "status": "completed",
+        "phase": "completed",
+        "progress": 100,
+        "message": "Simulation completed.",
+        "created_at": "2026-12-01T06:10:44Z",
+        "started_at": "2026-12-01T06:10:44Z",
+        "finished_at": "2026-12-01T06:15:24Z",
+        "duration_s": 280.469,
+        "analysis_model_id": "ifc_verified_reference",
+        "analysis_model_name": "IFC-derived reference — masonry/timber façade",
+        "analysis_model_kind": "ifc_derived",
+        "analysis_model_status": "experimental",
+        "ground_motion_id": "ifc_diagnostic_pulse",
+        "ground_motion_name": "Diagnostic verification pulse (synthetic, not an earthquake)",
+        "ifc_model_id": "ifc_5625fea1357d",
+        "ifc_model_filename": "StructuralModel.ifc",
+        "ifc_model_sha256": "4f36b0b28dbada681567eb7107616c2e259236028fc746a5ce6c851031d63fb7",
+        "error": null,
+        "result_status": "completed",
+        "result_summary": {
+          "status": "completed",
+          "max_displacement": {
+            "value": 0.000537537,
+            "unit": "mm",
+            "node": null,
+            "time_s": null
+          },
+          "peak_storey_drift": {
+            "value": 8.6e-08,
+            "percent": 9e-06,
+            "storey": "Level 1 → Level 2",
+            "time_s": 0.1
+          },
+          "peak_acceleration": {
+            "value": 0.898941875,
+            "unit": "mm/s²",
+            "node": null,
+            "time_s": null
+          },
+          "base_reactions": {
+            "available": true,
+            "value": 2611.348743952,
+            "unit": "model force units",
+            "status": "calculated",
+            "reason": null
+          },
+          "provenance": "Experimental IFC-derived workflow from 03_RESULTS/IFC_to_Earthquake. Results are non-authoritative and are not comparable with Example 4."
+        },
+        "artifacts_dir": "jobs/job_20261201_111044_5d151234/outputs",
+        "can_download_results": true
+      },
+      "files_present": [
+        "job.json",
+        "job.log",
+        "run_inputs.json",
+        "solver.log",
+        "web_results.json",
+        "workflow_config.json"
+      ],
+      "run_inputs": {
+        "model_id": "ifc_5625fea1357d",
+        "model_sha256": "4f36b0b28dbada681567eb7107616c2e259236028fc746a5ce6c851031d63fb7",
+        "verified_reference_match": true,
+        "ground_motion_id": "ifc_diagnostic_pulse",
+        "workflow_script": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\03_RESULTS\\IFC_to_Earthquake\\ifc_to_earthquake.py",
+        "step_file": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\02_RESULTS\\OpenBIMtoFEM\\Facade.step",
+        "conversion": {
+          "available": true,
+          "reason": "The uploaded IFC matches the verified reference byte-for-byte. The verified STEP geometry and material-group mapping will be used.",
+          "verified_reference_match": true,
+          "step_file": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\02_RESULTS\\OpenBIMtoFEM\\Facade.step",
+          "mapping_level": "material-group-level",
+          "element_level_mapping": false
+        },
+        "note": "The verified workflow config is generated by the server; no user code is executed."
+      },
+      "web_results": {
+        "status": "completed",
+        "finished_at": "2026-12-01T06:15:24Z",
+        "analysis": "linear_elastic_dynamic_time_history",
+        "provenance": "Experimental IFC-derived workflow from 03_RESULTS/IFC_to_Earthquake. Results are non-authoritative and are not comparable with Example 4.",
+        "inputs": {
+          "analysis_model_id": "ifc_verified_reference",
+          "ground_motion_id": "ifc_diagnostic_pulse",
+          "time_step_s": 0.02,
+          "nsteps": 5,
+          "duration_s": 0.3,
+          "static_steps_excluded": 0,
+          "native_units": "mm, s, model force units",
+          "display_units": {
+            "displacement": "mm",
+            "acceleration": "mm/s²",
+            "storey_drift": "ratio and %",
+            "base_shear": "model force units"
+          },
+          "ground_motion": {
+            "id": "ifc_diagnostic_pulse",
+            "name": "Diagnostic verification pulse (synthetic, not an earthquake)",
+            "kind": "synthetic_diagnostic",
+            "file": "test_acceleration_mm_s2.txt",
+            "dt_s": 0.02,
+            "scale_factor": 1.0,
+            "amplitude_units": "mm/s²",
+            "nrows": 6,
+            "enabled": true,
+            "validated_with": [
+              "ifc_verified_reference"
+            ],
+            "notes": [
+              "Six-sample pulse: 0, +1, 0, -1, 0, 0 mm/s².",
+              "This checks the numerical procedure only; it is not engineering demand data."
+            ]
+          },
+          "mesh": {
+            "mesh_size_max": 2500.0,
+            "node_count": 22079,
+            "fix_surface_count": 72
+          },
+          "model": {
+            "element_count": 84523,
+            "node_count": 22079,
+            "fixed_node_count": 468
+          }
+        },
+        "metrics": {
+          "max_displacement": {
+            "available": true,
+            "value": 0.000537537,
+            "unit": "mm",
+            "source": "maximum among 20 recorded nodes; not a global model maximum"
+          },
+          "peak_storey_drift": {
+            "available": true,
+            "value": 8.6e-08,
+            "unit": "ratio",
+            "percent": 9e-06,
+            "storey": "Level 1 → Level 2",
+            "time_s": 0.1,
+            "source": "geometric z-binning estimate from the verified workflow"
+          },
+          "peak_acceleration": {
+            "available": true,
+            "value": 0.898941875,
+            "unit": "mm/s²",
+            "source": "maximum among 20 recorded nodes; not a global model maximum"
+          },
+          "base_reactions": {
+            "available": true,
+            "status": "calculated",
+            "value": 2611.348743952,
+            "unit": "model force units",
+            "source": "sum of recorded base reactions over 20 reaction nodes"
+          }
+        },
+        "convergence": {
+          "requested_steps": 5,
+          "completed_steps": 5,
+          "failures": []
+        },
+        "time_histories": {
+          "displacement": {
+            "time_s": [
+              0.02,
+              0.04,
+              0.06,
+              0.08,
+              0.1
+            ],
+            "value": [
+              0.0,
+              1.813e-06,
+              9.7147e-05,
+              0.000338096,
+              0.000537537
+            ]
+          },
+          "acceleration": {
+            "time_s": [
+              0.02,
+              0.04,
+              0.06,
+              0.08,
+              0.1
+            ],
+            "value": [
+              0.0,
+              0.018132721,
+              0.898941875,
+              0.619841931,
+              0.594273193
+            ]
+          },
+          "base_shear": {
+            "time_s": [
+              0.02,
+              0.04,
+              0.06,
+              0.08,
+              0.1
+            ],
+            "value": [
+              0.0,
+              21.220561056,
+              1101.867011058,
+              2134.142238115,
+              2611.348743952
+            ]
+          },
+          "storey_drift": [
+            {
+              "pair": "Level 1 → Level 2",
+              "value": [
+                0.0,
+                -3.13e-10,
+                -1.6744e-08,
+                -5.7464e-08,
+                -8.5924e-08
+              ]
+            },
+            {
+              "pair": "Level 2 → Level 3",
+              "value": [
+                0.0,
+                -7.1e-11,
+                -4.024e-09,
+                -2.4173e-08,
+                -6.4419e-08
+              ]
+            },
+            {
+              "pair": "Level 3 → Level 4",
+              "value": [
+                0.0,
+                -1.3e-11,
+                -7.6e-10,
+                -6.823e-09,
+                -2.771e-08
+              ]
+            },
+            {
+              "pair": "Level 4 → Level 5",
+              "value": [
+                0.0,
+                -1e-11,
+                -5.78e-10,
+                -5.025e-09,
+                -2.0247e-08
+              ]
+            }
+          ],
+          "storey_drift_time_s": [
+            0.02,
+            0.04,
+            0.06,
+            0.08,
+            0.1
+          ]
+        },
+        "assumptions": [
+          "The verified IFC-to-earthquake module is executed unchanged in a controlled subprocess.",
+          "Damping is taken from the verified configuration; it is 'none' because the IFC has no damping property.",
+          "The ground motion is the synthetic diagnostic pulse, not an earthquake record.",
+          "The mesh size (2500 mm) is a numerical setting, not an engineering property.",
+          "Material properties come from the verified conversion of the reference IFC; no property is invented by the web app."
+        ],
+        "missing_data": [
+          "Damping ratio/model: not defined in the IFC.",
+          "Ground motion: the IFC has none; the diagnostic pulse is supplied explicitly.",
+          "Reinforcement, member sections, connections and diaphragm data: unavailable from the IFC.",
+          "Element-level IFC-to-result mapping: unverified (material-group-level only).",
+          "Design-code acceptance criteria: not defined.",
+          "Soil-structure interaction and foundation flexibility: not defined."
+        ],
+        "limitations": [
+          "IFC-derived dynamic results are not comparable with Example 4.",
+          "The model uses linear-elastic FourNodeTetrahedron solids only.",
+          "No reinforcement, section, connection, diaphragm or damping properties were inferred from IFC.",
+          "Mapping is material-group-level because the supplied STEP labels use material names.",
+          "Damping setting is taken from the configuration, not from the IFC.",
+          "Five steps and a synthetic pulse check the numerical procedure only.",
+          "Displacement and acceleration are sampled at 20 nodes, not the full 22,079-node mesh.",
+          "Base shear is in the model's force units; the unit system is not fully documented in the IFC."
+        ],
+        "mapping": {
+          "level": "material-group-level",
+          "element_level_verified": false,
+          "note": "Element-level result colouring is disabled because mapping is material-group-level."
+        },
+        "artifacts": [
+          {
+            "name": "base_reaction.out",
+            "size_bytes": 2305,
+            "kind": "out"
+          },
+          {
+            "name": "base_shear_time_history.csv",
+            "size_bytes": 135,
+            "kind": "csv"
+          },
+          {
+            "name": "dynamic_summary.json",
+            "size_bytes": 8215,
+            "kind": "json"
+          },
+          {
+            "name": "element_strain.out",
+            "size_bytes": 6238,
+            "kind": "out"
+          },
+          {
+            "name": "element_stress.out",
+            "size_bytes": 6240,
+            "kind": "out"
+          },
+          {
+            "name": "element_to_ifc_map.csv",
+            "size_bytes": 2392510,
+            "kind": "csv"
+          },
+          {
+            "name": "ifc_audit.json",
+            "size_bytes": 2973,
+            "kind": "json"
+          },
+          {
+            "name": "ifc_elements.csv",
+            "size_bytes": 94313,
+            "kind": "csv"
+          },
+          {
+            "name": "ifc_global_id_candidates.csv",
+            "size_bytes": 15197,
+            "kind": "csv"
+          },
+          {
+            "name": "ifc_materials.csv",
+            "size_bytes": 457,
+            "kind": "csv"
+          },
+          {
+            "name": "max_acceleration_time_history.csv",
+            "size_bytes": 140,
+            "kind": "csv"
+          },
+          {
+            "name": "max_displacement_time_history.csv",
+            "size_bytes": 152,
+            "kind": "csv"
+          },
+          {
+            "name": "node_acceleration.out",
+            "size_bytes": 2772,
+            "kind": "out"
+          },
+          {
+            "name": "node_displacement.out",
+            "size_bytes": 3167,
+            "kind": "out"
+          },
+          {
+            "name": "node_to_ifc_material_map.csv",
+            "size_bytes": 875875,
+            "kind": "csv"
+          },
+          {
+            "name": "storey_drift_estimate.csv",
+            "size_bytes": 2114,
+            "kind": "csv"
+          },
+          {
+            "name": "web_results.csv",
+            "size_bytes": 269,
+            "kind": "csv"
+          }
+        ],
+        "artifact_files": {
+          "results_json": "web_results.json",
+          "results_csv": "web_results.csv",
+          "summary_json": "dynamic_summary.json",
+          "base_shear_csv": "base_shear_time_history.csv",
+          "storey_drift_csv": "storey_drift_estimate.csv"
+        },
+        "solver_process": {
+          "returncode": 0,
+          "duration_s": 280.437,
+          "timed_out": false,
+          "log": "solver.log"
+        },
+        "non_finite_values": []
+      },
+      "workflow_config": {
+        "ifc_file": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\uploads\\ifc_5625fea1357d\\model.ifc",
+        "step_file": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\02_RESULTS\\OpenBIMtoFEM\\Facade.step",
+        "ground_motion_file": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\03_RESULTS\\IFC_to_Earthquake\\test_acceleration_mm_s2.txt",
+        "ground_motion_units": "mm/s^2",
+        "ground_motion_dt_s": 0.02,
+        "ground_motion_factor": 1.0,
+        "excitation_direction": 1,
+        "nsteps": 5,
+        "time_step_s": 0.02,
+        "damping": {
+          "model": "none",
+          "note": "No damping ratio is available from the IFC. This is an undamped numerical procedure test, not an engineering damping assumption."
+        },
+        "solver": "UmfPack",
+        "constraints": "Plain",
+        "numberer": "Plain",
+        "algorithm": "Linear",
+        "test": {
+          "type": "NormDispIncr",
+          "tolerance": 1e-06,
+          "max_iterations": 50
+        },
+        "newmark": {
+          "gamma": 0.5,
+          "beta": 0.25
+        },
+        "recorders": {
+          "node_count": 20,
+          "element_count": 20,
+          "reaction_node_count": 20
+        },
+        "mesh": {
+          "mesh_size_max": 2500.0,
+          "note": "Diagnostic mesh size only; a numerical setting, not a change to IFC engineering properties."
+        },
+        "diagnostic_notes": [
+          "Synthetic acceleration input is a numerical verification pulse, not a recorded earthquake.",
+          "Results from this configuration must not be used as engineering demand estimates.",
+          "Damping is explicitly disabled because no damping property exists in the IFC."
+        ]
+      }
+    }
+  ]
+}

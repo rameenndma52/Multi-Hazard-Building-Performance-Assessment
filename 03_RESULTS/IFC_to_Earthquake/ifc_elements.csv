@@ -1,0 +1,652 @@
+GlobalId,IfcClass,Name,ObjectType,MaterialName,MaterialInmeshableGroup,Storey,StoreyElevation_mm,HasRepresentation
+0cneyOu3fFBv9VTmum2iWA,IfcWall,Basic Wall:StructuralMasonry4_50:313937,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+0cneyOu3fFBv9VTmum2iYY,IfcWall,Basic Wall:StructuralMasonry4_50:314105,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+0cneyOu3fFBv9VTmum2idO,IfcWall,Basic Wall:StructuralMasonry4_50:314243,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+0cneyOu3fFBv9VTmum2i$m,IfcWall,Basic Wall:StructuralMasonry4_50:314795,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+0cneyOu3fFBv9VTmum2ipG,IfcWall,Basic Wall:StructuralMasonry4_50:315019,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+0cneyOu3fFBv9VTmum2iow,IfcWall,Basic Wall:StructuralMasonry4_50:315105,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+0cneyOu3fFBv9VTmum2ir3,IfcWall,Basic Wall:StructuralMasonry4_60:315160,Basic Wall:StructuralMasonry4_60,StructuralMasonry4,True,Level 1,0.0,True
+0cneyOu3fFBv9VTmum2isd,IfcWall,Basic Wall:StructuralMasonry4_50:315388,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+0cneyOu3fFBv9VTmum2jA3,IfcWall,Basic Wall:StructuralMasonry4_50:315608,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+0cneyOu3fFBv9VTmum2jF3,IfcWall,Basic Wall:StructuralMasonry4_50:315800,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+0cneyOu3fFBv9VTmum2jE0,IfcWall,Basic Wall:StructuralMasonry4_50:315867,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+0cneyOu3fFBv9VTmum2j1K,IfcWall,Basic Wall:StructuralMasonry5_40:315919,Basic Wall:StructuralMasonry5_40,StructuralMasonry5,True,Level 1,0.0,True
+0cneyOu3fFBv9VTmum2j3J,IfcWall,Basic Wall:StructuralMasonry4_50:316040,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+0cneyOu3fFBv9VTmum2j5h,IfcWall,Basic Wall:StructuralMasonry4_50:316208,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+0cneyOu3fFBv9VTmum2j6F,IfcWall,Basic Wall:StructuralMasonry4_50:316372,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+346txwheP0t8j_di_OzLdu,IfcWall,Basic Wall:StructuralMasonry4_50:316452,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+346txwheP0t8j_di_OzLZ5,IfcWall,Basic Wall:StructuralMasonry4_50:316697,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+346txwheP0t8j_di_OzLXm,IfcWall,Basic Wall:StructuralMasonry5_70:316844,Basic Wall:StructuralMasonry5_70,StructuralMasonry5,True,Level 1,0.0,True
+346txwheP0t8j_di_OzLfr,IfcWall,Basic Wall:StructuralMasonry4_50:317353,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+346txwheP0t8j_di_OzLND,IfcWall,Basic Wall:StructuralMasonry5_70:317457,Basic Wall:StructuralMasonry5_70,StructuralMasonry5,True,Level 1,0.0,True
+346txwheP0t8j_di_OzLMr,IfcWall,Basic Wall:StructuralMasonry4_50:317545,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+346txwheP0t8j_di_OzLK5,IfcWall,Basic Wall:StructuralMasonry4_60:317657,Basic Wall:StructuralMasonry4_60,StructuralMasonry4,True,Level 1,0.0,True
+346txwheP0t8j_di_OzLI4,IfcWall,Basic Wall:StructuralMasonry4_50:317784,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+346txwheP0t8j_di_OzLHo,IfcWall,Basic Wall:StructuralMasonry4_50:317870,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+346txwheP0t8j_di_OzL9D,IfcWall,Basic Wall:StructuralMasonry5_40:319377,Basic Wall:StructuralMasonry5_40,StructuralMasonry5,True,Level 1,0.0,True
+2iX_Hq02f0xvDZWZGDCMV0,IfcWall,Basic Wall:StructuralMasonry6_20:324200,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 1,0.0,True
+2iX_Hq02f0xvDZWZGDCMTa,IfcWall,Basic Wall:StructuralMasonry6_20:324300,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 1,0.0,True
+2iX_Hq02f0xvDZWZGDCMTG,IfcWall,Basic Wall:StructuralMasonry6_20:324344,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 1,0.0,True
+2iX_Hq02f0xvDZWZGDCMRl,IfcWall,Basic Wall:StructuralMasonry6_20:324423,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 1,0.0,True
+2iX_Hq02f0xvDZWZGDCMP3,IfcWall,Basic Wall:StructuralMasonry6_20:324587,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 1,0.0,True
+1lXApNJp5FRwOual0jmZB9,IfcDoor,empty arch:StoneArch:351525,empty arch:StoneArch,Stone,True,Level 1,0.0,True
+1lXApNJp5FRwOual0jmZB0,IfcDoor,empty arch:StoneArch:351532,empty arch:StoneArch,Stone,True,Level 1,0.0,True
+1lXApNJp5FRwOual0jmZAq,IfcDoor,empty arch:StoneArch:351576,empty arch:StoneArch,Stone,True,Level 1,0.0,True
+1lXApNJp5FRwOual0jmZAK,IfcDoor,empty arch:StoneArch:351608,empty arch:StoneArch,Stone,True,Level 1,0.0,True
+1hyBiYVnrBYBB5mnZfpYy7,IfcDoor,empty door:StoneDoor:353877,empty door:StoneDoor,Stone,True,Level 1,0.0,True
+1hyBiYVnrBYBB5mnZfpY$_,IfcWindow,empty window:StoneWindow:353964,empty window:StoneWindow,Stone,True,Level 1,0.0,True
+1hyBiYVnrBYBB5mnZfpYuB,IfcWindow,empty window:StoneWindow:354137,empty window:StoneWindow,Stone,True,Level 1,0.0,True
+29vIp_y4vAgArJXK5JMd7Y,IfcDoor,empty arch:StoneArch:354483,empty arch:StoneArch,Stone,True,Level 1,0.0,True
+29vIp_y4vAgArJXK5JMd6k,IfcDoor,empty arch:StoneArch:354559,empty arch:StoneArch,Stone,True,Level 1,0.0,True
+29vIp_y4vAgArJXK5JMd34,IfcDoor,empty arch:StoneArch:354709,empty arch:StoneArch,Stone,True,Level 1,0.0,True
+29vIp_y4vAgArJXK5JMdDh,IfcDoor,empty arch:StoneArch:354874,empty arch:StoneArch,Stone,True,Level 1,0.0,True
+29vIp_y4vAgArJXK5JMdC_,IfcDoor,empty arch:StoneArch:354927,empty arch:StoneArch,Stone,True,Level 1,0.0,True
+29vIp_y4vAgArJXK5JMdFq,IfcDoor,empty arch:StoneArch:354981,empty arch:StoneArch,Stone,True,Level 1,0.0,True
+29vIp_y4vAgArJXK5JMdES,IfcDoor,empty arch:StoneArch:355021,empty arch:StoneArch,Stone,True,Level 1,0.0,True
+29vIp_y4vAgArJXK5JMd9I,IfcWindow,empty window:StoneWindow:355075,empty window:StoneWindow,Stone,True,Level 1,0.0,True
+29vIp_y4vAgArJXK5JMdLY,IfcWindow,empty window:StoneWindow:355379,empty window:StoneWindow,Stone,True,Level 1,0.0,True
+29vIp_y4vAgArJXK5JMdND,IfcWindow,empty window:StoneWindow:355484,empty window:StoneWindow,Stone,True,Level 2,4000.0000000000005,True
+29vIp_y4vAgArJXK5JMdNp,IfcWindow,empty window:StoneWindow:355490,empty window:StoneWindow,Stone,True,Level 1,0.0,True
+29vIp_y4vAgArJXK5JMdGO,IfcDoor,empty door:StoneDoor:355657,empty door:StoneDoor,Stone,True,Level 1,0.0,True
+29vIp_y4vAgArJXK5JMdJa,IfcDoor,empty arch:StoneArch:355765,empty arch:StoneArch,Stone,True,Level 1,0.0,True
+29vIp_y4vAgArJXK5JMdIl,IfcDoor,empty arch:StoneArch:355838,empty arch:StoneArch,Stone,True,Level 1,0.0,True
+0c9XrSCgj1NQdKiSCtKQD1,IfcDoor,empty door:StoneDoor:373713,empty door:StoneDoor,Stone,True,Level 1,0.0,True
+0c9XrSCgj1NQdKiSCtKQIS,IfcDoor,empty door:StoneDoor:373772,empty door:StoneDoor,Stone,True,Level 1,0.0,True
+0c9XrSCgj1NQdKiSCtKQIk,IfcDoor,empty door:StoneDoor:373822,empty door:StoneDoor,Stone,True,Level 1,0.0,True
+0c9XrSCgj1NQdKiSCtKQJn,IfcDoor,empty door:StoneDoor:373857,empty door:StoneDoor,Stone,True,Level 1,0.0,True
+0c9XrSCgj1NQdKiSCtKQGF,IfcWindow,empty window:StoneWindow:373919,empty window:StoneWindow,Stone,True,Level 1,0.0,True
+0c9XrSCgj1NQdKiSCtKQKR,IfcWindow,empty window:StoneWindow:374155,empty window:StoneWindow,Stone,True,Level 1,0.0,True
+0c9XrSCgj1NQdKiSCtKQRm,IfcDoor,empty door:StoneDoor:374368,empty door:StoneDoor,Stone,True,Level 1,0.0,True
+2WtfnTF6L6EAnZXb7ltV$l,IfcDoor,inside doors:inside doors:374588,inside doors:inside doors,<Unnamed>,False,Level 1,0.0,False
+2WtfnTF6L6EAnZXb7ltVz4,IfcDoor,inside doors:inside doors:374679,inside doors:inside doors,<Unnamed>,False,Level 1,0.0,False
+2WtfnTF6L6EAnZXb7ltVyC,IfcDoor,inside doors:inside doors:374751,inside doors:inside doors,<Unnamed>,False,Level 1,0.0,False
+2WtfnTF6L6EAnZXb7ltV3O,IfcDoor,inside doors:inside doors:374795,inside doors:inside doors,<Unnamed>,False,Level 1,0.0,False
+2WtfnTF6L6EAnZXb7ltV2O,IfcDoor,inside doors:inside doors:374859,inside doors:inside doors,<Unnamed>,False,Level 1,0.0,False
+2WtfnTF6L6EAnZXb7ltV1B,IfcDoor,empty door:StoneDoor:374936,empty door:StoneDoor,Stone,True,Level 1,0.0,True
+2WtfnTF6L6EAnZXb7ltV0C,IfcDoor,empty door:StoneDoor:375007,empty door:StoneDoor,Stone,True,Level 1,0.0,True
+2WtfnTF6L6EAnZXb7ltV7I,IfcDoor,empty door:StoneDoor:375041,empty door:StoneDoor,Stone,True,Level 1,0.0,True
+2WtfnTF6L6EAnZXb7ltV6r,IfcDoor,empty door:StoneDoor:375142,empty door:StoneDoor,Stone,True,Level 1,0.0,True
+3P6qVxdBv3F9PHEKrfGY5I,IfcWall,Basic Wall:StructuralMasonry4_50:377787,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY5L,IfcWall,Basic Wall:StructuralMasonry4_50:377788,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY5K,IfcWall,Basic Wall:StructuralMasonry4_50:377789,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY5M,IfcWall,Basic Wall:StructuralMasonry4_50:377791,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4f,IfcWall,Basic Wall:StructuralMasonry4_60:377792,Basic Wall:StructuralMasonry4_60,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4h,IfcWall,Basic Wall:StructuralMasonry4_50:377794,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4g,IfcWall,Basic Wall:StructuralMasonry4_50:377795,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4j,IfcWall,Basic Wall:StructuralMasonry4_50:377796,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4i,IfcWall,Basic Wall:StructuralMasonry4_50:377797,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4l,IfcWall,Basic Wall:StructuralMasonry5_40:377798,Basic Wall:StructuralMasonry5_40,StructuralMasonry5,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4k,IfcWall,Basic Wall:StructuralMasonry4_50:377799,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4X,IfcWall,Basic Wall:StructuralMasonry4_50:377800,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4W,IfcWall,Basic Wall:StructuralMasonry4_50:377801,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4Z,IfcWall,Basic Wall:StructuralMasonry4_50:377802,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4Y,IfcWall,Basic Wall:StructuralMasonry4_50:377803,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4b,IfcWall,Basic Wall:StructuralMasonry4_50:377804,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4u,IfcWall,Basic Wall:StructuralMasonry4_50:377809,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4x,IfcWall,Basic Wall:StructuralMasonry5_70:377810,Basic Wall:StructuralMasonry5_70,StructuralMasonry5,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4w,IfcWall,Basic Wall:StructuralMasonry4_50:377811,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4y,IfcWall,Basic Wall:StructuralMasonry4_50:377813,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4$,IfcWall,Basic Wall:StructuralMasonry4_50:377814,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY49,IfcWall,Basic Wall:StructuralMasonry5_40:377824,Basic Wall:StructuralMasonry5_40,StructuralMasonry5,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGY4M,IfcWall,Basic Wall:StructuralMasonry6_20:377855,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYRf,IfcWall,Basic Wall:StructuralMasonry6_20:377856,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYRh,IfcWall,Basic Wall:StructuralMasonry6_20:377858,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYQk,IfcDoor,empty door:StoneDoor:377927,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYQZ,IfcDoor,empty door:StoneDoor:377930,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYQY,IfcDoor,empty door:StoneDoor:377931,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYQb,IfcDoor,empty door:StoneDoor:377932,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYQc,IfcDoor,empty door:StoneDoor:377935,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYQv,IfcDoor,empty door:StoneDoor:377936,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYQy,IfcDoor,empty door:StoneDoor:377941,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYQ_,IfcDoor,empty door:StoneDoor:377943,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYPn,IfcDoor,empty door:StoneDoor:378008,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYPm,IfcDoor,empty door:StoneDoor:378009,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYPp,IfcDoor,empty door:StoneDoor:378010,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYPr,IfcDoor,empty door:StoneDoor:378012,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYP9,IfcWindow,empty window:StoneWindow:378016,empty window:StoneWindow,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYP8,IfcWindow,empty window:StoneWindow:378017,empty window:StoneWindow,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYPD,IfcDoor,empty door:StoneDoor:378020,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYPE,IfcDoor,inside doors:inside doors:378023,inside doors:inside doors,<Unnamed>,False,Level 2,4000.0000000000005,False
+3P6qVxdBv3F9PHEKrfGYP0,IfcDoor,inside doors:inside doors:378025,inside doors:inside doors,<Unnamed>,False,Level 2,4000.0000000000005,False
+3P6qVxdBv3F9PHEKrfGYP3,IfcDoor,inside doors:inside doors:378026,inside doors:inside doors,<Unnamed>,False,Level 2,4000.0000000000005,False
+3P6qVxdBv3F9PHEKrfGYP5,IfcDoor,empty door:StoneDoor:378028,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYP4,IfcDoor,empty door:StoneDoor:378029,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYP7,IfcDoor,empty door:StoneDoor:378030,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+3P6qVxdBv3F9PHEKrfGYP6,IfcDoor,empty door:StoneDoor:378031,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+2Mpehf0YPBg9hv0Y$Zk8wc,IfcWall,Basic Wall:StructuralMasonry5_70:403866,Basic Wall:StructuralMasonry5_70,StructuralMasonry5,True,Level 2,4000.0000000000005,True
+2Mpehf0YPBg9hv0Y$Zk8wd,IfcDoor,empty door:StoneDoor:403867,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+2Mpehf0YPBg9hv0Y$Zk8wW,IfcDoor,empty door:StoneDoor:403868,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+2Mpehf0YPBg9hv0Y$Zk8wX,IfcDoor,empty door:StoneDoor:403869,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+2Mpehf0YPBg9hv0Y$Zk8wY,IfcDoor,empty door:StoneDoor:403870,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+0hx0uf56zDNvL$RnwXkk1P,IfcWall,Basic Wall:StructuralMasonry6_20:543771,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 3,8000.000000000001,True
+0hx0uf56zDNvL$RnwXkk1U,IfcWall,Basic Wall:StructuralMasonry4_50:543772,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+0hx0uf56zDNvL$RnwXkk1V,IfcWall,Basic Wall:StructuralMasonry4_50:543773,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+0hx0uf56zDNvL$RnwXkk1S,IfcWall,Basic Wall:StructuralMasonry4_50:543774,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+0hx0uf56zDNvL$RnwXkk1Y,IfcWall,Basic Wall:StructuralMasonry6_20:543776,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 3,8000.000000000001,True
+0hx0uf56zDNvL$RnwXkk1b,IfcDoor,empty door:StoneDoor:543783,empty door:StoneDoor,Stone,True,Level 3,8000.000000000001,True
+0hx0uf56zDNvL$RnwXkk1g,IfcDoor,empty door:StoneDoor:543784,empty door:StoneDoor,Stone,True,Level 3,8000.000000000001,True
+0hx0uf56zDNvL$RnwXkk1k,IfcDoor,empty door:StoneDoor:543788,empty door:StoneDoor,Stone,True,Level 3,8000.000000000001,True
+0hx0uf56zDNvL$RnwXkk1l,IfcDoor,empty door:StoneDoor:543789,empty door:StoneDoor,Stone,True,Level 3,8000.000000000001,True
+0hx0uf56zDNvL$RnwXkk1j,IfcWall,Basic Wall:StructuralMasonry5_70:543791,Basic Wall:StructuralMasonry5_70,StructuralMasonry5,True,Level 3,8000.000000000001,True
+0hx0uf56zDNvL$RnwXkk1p,IfcDoor,empty door:StoneDoor:543793,empty door:StoneDoor,Stone,True,Level 3,8000.000000000001,True
+0hx0uf56zDNvL$RnwXkk58,IfcWall,Basic Wall:StructuralMasonry6_20:544010,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 3,8000.000000000001,True
+0hx0uf56zDNvL$RnwXkk4t,IfcWall,Basic Wall:StructuralMasonry6_20:544117,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 2,4000.0000000000005,True
+0hx0uf56zDNvL$RnwXkk7c,IfcWall,Basic Wall:StructuralMasonry6_20:544164,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 1,0.0,True
+0hx0uf56zDNvL$RnwXklpA,IfcWall,Basic Wall:StructuralMasonry4_50:544904,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+10RUY6IuD5CuBJM9e7jwZy,IfcWall,Basic Wall:StructuralMasonry4_50:545224,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+10RUY6IuD5CuBJM9e7jwly,IfcWall,Basic Wall:StructuralMasonry4_50:545480,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+10RUY6IuD5CuBJM9e7jweC,IfcWall,Basic Wall:StructuralMasonry4_50:545592,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+10RUY6IuD5CuBJM9e7jwhG,IfcWall,Basic Wall:StructuralMasonry4_50:545764,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+10RUY6IuD5CuBJM9e7jw_j,IfcWall,Basic Wall:StructuralMasonry4_50:546457,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+10RUY6IuD5CuBJM9e7jw$h,IfcWall,Basic Wall:StructuralMasonry4_50:546527,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+1FS1S2TfX1B975RCSan5RQ,IfcWall,Basic Wall:StructuralMasonry4_50:548908,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+1FS1S2TfX1B975RCSan5Pe,IfcWall,Basic Wall:StructuralMasonry4_50:549022,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+1FS1S2TfX1B975RCSan5GX,IfcWall,Basic Wall:StructuralMasonry4_50:549591,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+2LF2wOkkP3phGcxJYGjM5W,IfcWall,Basic Wall:StructuralMasonry4_50:550447,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+2LF2wOkkP3phGcxJYGjNOc,IfcWall,Basic Wall:StructuralMasonry4_50:553321,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+0$UXlppdT9YACtFHzblrnT,IfcWall,Basic Wall:StructuralMasonry4_50:553557,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+0$UXlppdT9YACtFHzblrpt,IfcWall,Basic Wall:StructuralMasonry4_50:553727,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+0n3XYmhzv4TxgTBhF6_$xx,IfcWall,Basic Wall:StructuralMasonry4_50:554508,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3PTdlObHr0SQW0nJbGe1OB,IfcWall,Basic Wall:StructuralMasonry4_50:554727,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3PTdlObHr0SQW0nJbGe1Tj,IfcWall,Basic Wall:StructuralMasonry4_50:554881,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+3PTdlObHr0SQW0nJbGe1XR,IfcWall,Basic Wall:StructuralMasonry4_50:555191,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+3PTdlObHr0SQW0nJbGe1cj,IfcWall,Basic Wall:StructuralMasonry4_50:555329,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+3PTdlObHr0SQW0nJbGe1ck,IfcWall,Basic Wall:StructuralMasonry4_50:555330,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+3PTdlObHr0SQW0nJbGe1cl,IfcWall,Basic Wall:StructuralMasonry4_50:555331,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+3PTdlObHr0SQW0nJbGe1cg,IfcDoor,empty door:StoneDoor:555334,empty door:StoneDoor,Stone,True,Level 3,8000.000000000001,True
+3PTdlObHr0SQW0nJbGe1ch,IfcDoor,empty door:StoneDoor:555335,empty door:StoneDoor,Stone,True,Level 3,8000.000000000001,True
+3PTdlObHr0SQW0nJbGe1cb,IfcWall,Basic Wall:StructuralMasonry4_50:555337,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+3PTdlObHr0SQW0nJbGe1cc,IfcWall,Basic Wall:StructuralMasonry4_50:555338,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+3PTdlObHr0SQW0nJbGe1ay,IfcWall,Basic Wall:StructuralMasonry4_50:555472,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+3PTdlObHr0SQW0nJbGe1eG,IfcWall,Basic Wall:StructuralMasonry6_20:555772,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 2,4000.0000000000005,True
+3PTdlObHr0SQW0nJbGe1eH,IfcDoor,inside doors:inside doors:555773,inside doors:inside doors,<Unnamed>,False,Level 2,4000.0000000000005,False
+3PTdlObHr0SQW0nJbGeEMS,IfcWall,Basic Wall:StructuralMasonry6_20:558448,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 3,8000.000000000001,True
+3PTdlObHr0SQW0nJbGeEMT,IfcDoor,inside doors:inside doors:558449,inside doors:inside doors,<Unnamed>,False,Level 3,8000.000000000001,False
+3PTdlObHr0SQW0nJbGeEL4,IfcWall,Basic Wall:StructuralMasonry6_20:558504,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 4,11000.0,True
+3PTdlObHr0SQW0nJbGeEKa,IfcWall,Basic Wall:StructuralMasonry6_20:558536,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 4,11000.0,True
+3PTdlObHr0SQW0nJbGeERx,IfcWall,Basic Wall:StructuralMasonry6_20:558615,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 4,11000.0,True
+3PTdlObHr0SQW0nJbGeEPb,IfcWall,Basic Wall:StructuralMasonry6_20:558729,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 4,11000.0,True
+3PTdlObHr0SQW0nJbGeEOP,IfcDoor,empty door:StoneDoor:558837,empty door:StoneDoor,Stone,True,Level 4,11000.0,True
+0rFJrjVMHC9AwgY$B8KSpQ,IfcWall,Basic Wall:StructuralMasonry5_40:560123,Basic Wall:StructuralMasonry5_40,StructuralMasonry5,True,Level 1,0.0,True
+0rFJrjVMHC9AwgY$B8KSeY,IfcWall,Basic Wall:StructuralMasonry5_40:560387,Basic Wall:StructuralMasonry5_40,StructuralMasonry5,True,Level 2,4000.0000000000005,True
+0rFJrjVMHC9AwgY$B8KSbk,IfcWall,Basic Wall:StructuralMasonry5_40:560719,Basic Wall:StructuralMasonry5_40,StructuralMasonry5,True,Level 3,8000.000000000001,True
+0rFJrjVMHC9AwgY$B8KT8R,IfcWall,Basic Wall:StructuralMasonry4_50:562490,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+0rFJrjVMHC9AwgY$B8KTn6,IfcWall,Basic Wall:StructuralMasonry4_50:564071,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+0G8AWPnk14ZAoKaImYBcLX,IfcWall,Basic Wall:StructuralMasonry6_20:566283,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 4,11000.0,True
+0G8AWPnk14ZAoKaImYBcMS,IfcWall,Basic Wall:StructuralMasonry6_20:566518,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 4,11000.0,True
+0G8AWPnk14ZAoKaImYBcJv,IfcWall,Basic Wall:StructuralMasonry6_20:566675,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 4,11000.0,True
+0G8AWPnk14ZAoKaImYBcWi,IfcWall,Basic Wall:StructuralMasonry4_50:567622,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+0G8AWPnk14ZAoKaImYBcrT,IfcWall,Basic Wall:StructuralMasonry6_20:568375,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 4,11000.0,True
+2nAVpmsjPCN8GdHrkEaNIh,IfcWindow,empty window:StoneWindow:569800,empty window:StoneWindow,Stone,True,Level 3,8000.000000000001,True
+35WBJC5yz3yePxEwcY_qOv,IfcWindow,empty window:StoneWindow:570072,empty window:StoneWindow,Stone,True,Level 4,11000.0,True
+2BO05SMpvCtQnHjspo4W2n,IfcWindow,empty window:StoneWindow:570204,empty window:StoneWindow,Stone,True,Level 3,8000.000000000001,True
+2BO05SMpvCtQnHjspo4WKe,IfcWall,Basic Wall:StructuralMasonry4_50:571077,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+0uMX0lz9X4XR8NJRO816Qd,IfcDoor,empty door:StoneDoor:571163,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+0uMX0lz9X4XR8NJRO816Xs,IfcWindow,empty window:StoneWindow:571850,empty window:StoneWindow,Stone,True,Level 1,0.0,True
+0uMX0lz9X4XR8NJRO816Xt,IfcDoor,empty door:StoneDoor:571851,empty door:StoneDoor,Stone,True,Level 1,0.0,True
+0uMX0lz9X4XR8NJRO816k8,IfcDoor,empty door:StoneDoor:571956,empty door:StoneDoor,Stone,True,Level 1,0.0,True
+1M5qqL6bP06x_r6q3ftxNH,IfcWall,Basic Wall:StructuralMasonry4_60:575274,Basic Wall:StructuralMasonry4_60,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+1M5qqL6bP06x_r6q3ftxgZ,IfcWall,Basic Wall:StructuralMasonry4_50:575576,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+1M5qqL6bP06x_r6q3ftxiU,IfcWindow,empty window:StoneWindow:575973,empty window:StoneWindow,Stone,True,Level 2,4000.0000000000005,True
+3JxhgGljD519SOz1dDcwIf,IfcDoor,empty door:StoneDoor:576296,empty door:StoneDoor,Stone,True,Level 1,0.0,True
+0FVmpPtFT3EvLrTUMUFoeC,IfcWall,Basic Wall:StructuralMasonry6_20:576627,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 3,8000.000000000001,True
+0FVmpPtFT3EvLrTUMUFohN,IfcWall,Basic Wall:StructuralMasonry6_20:576680,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 3,8000.000000000001,True
+0FVmpPtFT3EvLrTUMUFoW4,IfcWall,Basic Wall:StructuralMasonry6_20:577147,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 3,8000.000000000001,True
+0FVmpPtFT3EvLrTUMUFpP2,IfcWall,Basic Wall:StructuralMasonry6_20:577597,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 3,8000.000000000001,True
+0FVmpPtFT3EvLrTUMUFpzZ,IfcWall,Basic Wall:StructuralMasonry6_20:579868,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 3,8000.000000000001,True
+0FVmpPtFT3EvLrTUMUFpyE,IfcWall,Basic Wall:StructuralMasonry6_20:579953,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 3,8000.000000000001,True
+0FVmpPtFT3EvLrTUMUFpne,IfcWall,Basic Wall:StructuralMasonry6_20:580119,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 3,8000.000000000001,True
+0FVmpPtFT3EvLrTUMUFpmJ,IfcWall,Basic Wall:StructuralMasonry6_20:580204,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 3,8000.000000000001,True
+0FVmpPtFT3EvLrTUMUFpl2,IfcWall,Basic Wall:StructuralMasonry6_20:581053,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 3,8000.000000000001,True
+0FVmpPtFT3EvLrTUMUFpXa,IfcWall,Basic Wall:StructuralMasonry6_20:581147,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 3,8000.000000000001,True
+1o89W9AjrD9vM1Quh$uBB0,IfcWindow,empty window:StoneWindow:581387,empty window:StoneWindow,Stone,True,Level 3,8000.000000000001,True
+1o89W9AjrD9vM1Quh$uBB5,IfcWindow,empty window:StoneWindow:581390,empty window:StoneWindow,Stone,True,Level 3,8000.000000000001,True
+1o89W9AjrD9vM1Quh$u8oM,IfcDoor,empty door:StoneDoor:581981,empty door:StoneDoor,Stone,True,Level 3,8000.000000000001,True
+3IoRqCyFP4hhKhvZyElsFk,IfcWindow,empty window arch:StoneWindowArch:596370,empty window arch:StoneWindowArch,Stone,True,Level 1,0.0,True
+0xmFOMm8z1C8WuWvzvW55U,IfcWall,Basic Wall:StructuralMasonry5_70:598115,Basic Wall:StructuralMasonry5_70,StructuralMasonry5,True,Level 2,4000.0000000000005,True
+0xmFOMm8z1C8WuWvzvW56A,IfcWall,Basic Wall:StructuralMasonry4_50:598199,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+0xmFOMm8z1C8WuWvzvW59m,IfcWall,Basic Wall:StructuralMasonry4_50:598861,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+02wOJQ5rf4aP8tIRXMG7Rv,IfcWindow,empty window:StoneWindow:599297,empty window:StoneWindow,Stone,True,Level 2,4000.0000000000005,True
+02wOJQ5rf4aP8tIRXMG7My,IfcWindow,empty window:StoneWindow:599620,empty window:StoneWindow,Stone,True,Level 1,0.0,True
+02wOJQ5rf4aP8tIRXMG7I5,IfcDoor,empty door:StoneDoor:599933,empty door:StoneDoor,Stone,True,Level 2,4000.0000000000005,True
+02wOJQ5rf4aP8tIRXMG7GA,IfcDoor,empty door:StoneDoor:600050,empty door:StoneDoor,Stone,True,Level 3,8000.000000000001,True
+2j4ftWDnLB6BT67Gogcg63,IfcDoor,empty door:StoneDoor:600105,empty door:StoneDoor,Stone,True,Level 3,8000.000000000001,True
+2fNRotFQjF2eL0Gbrc1erj,IfcWindow,empty window:StoneWindow:600124,empty window:StoneWindow,Stone,True,Level 3,8000.000000000001,True
+3Q5exPL5nAoumwdM9a75Kv,IfcDoor,empty arch:StoneArch:600547,empty arch:StoneArch,Stone,True,Level 1,0.0,True
+3Q5exPL5nAoumwdM9a75O9,IfcWall,Basic Wall:StructuralMasonry4_50:600787,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+3Q5exPL5nAoumwdM9a75Uz,IfcDoor,empty door:StoneDoor:600935,empty door:StoneDoor,Stone,True,Level 1,0.0,True
+3Q5exPL5nAoumwdM9a75Ae,IfcWindow,empty window:StoneWindow:601714,empty window:StoneWindow,Stone,True,Level 1,0.0,True
+3Q5exPL5nAoumwdM9a75Ew,IfcWindow,empty window:StoneWindow:601952,empty window:StoneWindow,Stone,True,Level 2,4000.0000000000005,True
+3931LB3qv0zeXe4WmJmz8a,IfcWall,Basic Wall:StructuralMasonry4_50:602063,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+0rcbtbQWb4jeBHiJarJNsE,IfcWall,Basic Wall:StructuralMasonry4_60:607125,Basic Wall:StructuralMasonry4_60,StructuralMasonry4,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNRk,IfcFooting,Wall Foundation:MasonryFooting:608501,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNSP,IfcFooting,Wall Foundation:MasonryFooting:608514,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNSG,IfcFooting,Wall Foundation:MasonryFooting:608523,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNSF,IfcFooting,Wall Foundation:MasonryFooting:608532,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNS6,IfcFooting,Wall Foundation:MasonryFooting:608541,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNSz,IfcFooting,Wall Foundation:MasonryFooting:608550,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNSq,IfcFooting,Wall Foundation:MasonryFooting:608559,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNSd,IfcFooting,Wall Foundation:MasonryFooting:608572,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNTI,IfcFooting,Wall Foundation:MasonryFooting:608585,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNT9,IfcFooting,Wall Foundation:MasonryFooting:608594,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNT4,IfcFooting,Wall Foundation:MasonryFooting:608607,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNTp,IfcFooting,Wall Foundation:MasonryFooting:608616,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNTk,IfcFooting,Wall Foundation:MasonryFooting:608629,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNUP,IfcFooting,Wall Foundation:MasonryFooting:608642,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNUK,IfcFooting,Wall Foundation:MasonryFooting:608655,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNU3,IfcFooting,Wall Foundation:MasonryFooting:608664,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNUn,IfcFooting,Wall Foundation:MasonryFooting:608682,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNUi,IfcFooting,Wall Foundation:MasonryFooting:608695,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNUd,IfcFooting,Wall Foundation:MasonryFooting:608700,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNVI,IfcFooting,Wall Foundation:MasonryFooting:608713,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNVD,IfcFooting,Wall Foundation:MasonryFooting:608726,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNV4,IfcFooting,Wall Foundation:MasonryFooting:608735,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNVt,IfcFooting,Wall Foundation:MasonryFooting:608748,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNVk,IfcFooting,Wall Foundation:MasonryFooting:608757,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNGP,IfcFooting,Wall Foundation:MasonryFooting:608770,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNGG,IfcFooting,Wall Foundation:MasonryFooting:608779,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNGF,IfcFooting,Wall Foundation:MasonryFooting:608788,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNGw,IfcFooting,Wall Foundation:MasonryFooting:608801,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0rcbtbQWb4jeBHiJarJNGr,IfcFooting,Wall Foundation:MasonryFooting:608814,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+3aUlNOTwrFYfO9hAmMpoFV,IfcBeam,TimberBeam:StructuralTimber:610010,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3aUlNOTwrFYfO9hAmMppqf,IfcBeam,TimberBeam:StructuralTimber:610348,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3aUlNOTwrFYfO9hAmMppqp,IfcBeam,TimberBeam:StructuralTimber:610358,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3aUlNOTwrFYfO9hAmMppr1,IfcBeam,TimberBeam:StructuralTimber:610372,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3aUlNOTwrFYfO9hAmMpprB,IfcBeam,TimberBeam:StructuralTimber:610382,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3aUlNOTwrFYfO9hAmMpprJ,IfcBeam,TimberBeam:StructuralTimber:610390,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3aUlNOTwrFYfO9hAmMpprb,IfcBeam,TimberBeam:StructuralTimber:610400,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3aUlNOTwrFYfO9hAmMppaS,IfcBeam,TimberBeam:StructuralTimber:611353,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3aUlNOTwrFYfO9hAmMppan,IfcBeam,TimberBeam:StructuralTimber:611380,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3aUlNOTwrFYfO9hAmMppc1,IfcBeam,TimberBeam:StructuralTimber:611460,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3aUlNOTwrFYfO9hAmMppcv,IfcBeam,TimberBeam:StructuralTimber:611516,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3aUlNOTwrFYfO9hAmMppMR,IfcBeam,TimberBeam:StructuralTimber:612510,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3aUlNOTwrFYfO9hAmMppNI,IfcBeam,TimberBeam:StructuralTimber:612567,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3aUlNOTwrFYfO9hAmMppGB,IfcBeam,TimberBeam:StructuralTimber:612622,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3aUlNOTwrFYfO9hAmMppGv,IfcBeam,TimberBeam:StructuralTimber:612668,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+37IY10Szb8iBSIFe1_ao72,IfcBeam,TimberBeam:StructuralTimber:613629,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3mz$RE$XH22hqTgjWWf3dm,IfcBeam,TimberBeam:StructuralTimber:614607,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3mz$RE$XH22hqTgjWWf3da,IfcBeam,TimberBeam:StructuralTimber:614619,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3mz$RE$XH22hqTgjWWf3dK,IfcBeam,TimberBeam:StructuralTimber:614635,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3mz$RE$XH22hqTgjWWf3d7,IfcBeam,TimberBeam:StructuralTimber:614648,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3mz$RE$XH22hqTgjWWf3Wz,IfcBeam,TimberBeam:StructuralTimber:614658,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0h0okJphv7PuAyFbUx6LlP,IfcWall,Basic Wall:StructuralMasonry4_50:623269,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+0h0okJphv7PuAyFbUx6LlQ,IfcFooting,Wall Foundation:MasonryFooting:623270,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0h0okJphv7PuAyFbUx6LlA,IfcWall,Basic Wall:StructuralMasonry4_50:623286,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+0h0okJphv7PuAyFbUx6LlB,IfcFooting,Wall Foundation:MasonryFooting:623287,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0h0okJphv7PuAyFbUx6Lfp,IfcWall,Basic Wall:StructuralMasonry5_50:623375,Basic Wall:StructuralMasonry5_50,StructuralMasonry5,True,Level 1,0.0,True
+0h0okJphv7PuAyFbUx6Lfi,IfcFooting,Wall Foundation:MasonryFooting:623376,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0h0okJphv7PuAyFbUx6LgN,IfcWall,Basic Wall:StructuralMasonry4_50:623595,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+0h0okJphv7PuAyFbUx6LgG,IfcFooting,Wall Foundation:MasonryFooting:623596,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0h0okJphv7PuAyFbUx6Lst,IfcWall,Basic Wall:StructuralMasonry4_50:623819,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+0h0okJphv7PuAyFbUx6Lsm,IfcFooting,Wall Foundation:MasonryFooting:623820,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0h0okJphv7PuAyFbUx6Lps,IfcWall,Basic Wall:StructuralMasonry5_50:624010,Basic Wall:StructuralMasonry5_50,StructuralMasonry5,True,Level 2,4000.0000000000005,True
+0h0okJphv7PuAyFbUx6Lon,IfcWall,Basic Wall:StructuralMasonry4_50:624077,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+0h0okJphv7PuAyFbUx6LzW,IfcWall,Basic Wall:StructuralMasonry4_50:624156,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+0h0okJphv7PuAyFbUx6Ly8,IfcWall,Basic Wall:StructuralMasonry5_50:624244,Basic Wall:StructuralMasonry5_50,StructuralMasonry5,True,Level 2,4000.0000000000005,True
+0h0okJphv7PuAyFbUx6Lxm,IfcWall,Basic Wall:StructuralMasonry4_50:624524,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 3,8000.000000000001,True
+3BqsdIW6b439sIA2fyPewc,IfcWall,Basic Wall:StructuralMasonry4_50:633290,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+3BqsdIW6b439sIA2fyPewd,IfcFooting,Wall Foundation:MasonryFooting:633291,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+3YQkv_tRz4jQDXu9iW_UL7,IfcFooting,Wall Foundation:MasonryFooting:633751,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+3YQkv_tRz4jQDXu9iW_ULq,IfcFooting,Wall Foundation:MasonryFooting:633764,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+3YQkv_tRz4jQDXu9iW_ULX,IfcFooting,Wall Foundation:MasonryFooting:633777,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+3YQkv_tRz4jQDXu9iW_UK3,IfcFooting,Wall Foundation:MasonryFooting:633811,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+3YQkv_tRz4jQDXu9iW_UBH,IfcFooting,Wall Foundation:MasonryFooting:633857,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+3YQkv_tRz4jQDXu9iW_UBU,IfcFooting,Wall Foundation:MasonryFooting:633870,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+3YQkv_tRz4jQDXu9iW_UB7,IfcFooting,Wall Foundation:MasonryFooting:633879,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+005zNlrXLENwWXieJgn$Kn,IfcWall,Basic Wall:StructuralMasonry4_50:634444,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+005zNlrXLENwWXieJgn$N1,IfcWall,Basic Wall:StructuralMasonry4_50:634556,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+005zNlrXLENwWXieJgn$N0,IfcFooting,Wall Foundation:MasonryFooting:634557,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+005zNlrXLENwWXieJgn$GA,IfcWall,Basic Wall:StructuralMasonry4_50:634743,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 2,4000.0000000000005,True
+005zNlrXLENwWXieJgn_l0,IfcWall,Basic Wall:StructuralMasonry4_50:635069,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+005zNlrXLENwWXieJgn_l3,IfcFooting,Wall Foundation:MasonryFooting:635070,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+005zNlrXLENwWXieJgn_f9,IfcWall,Basic Wall:StructuralMasonry4_50:635188,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+005zNlrXLENwWXieJgn_f8,IfcFooting,Wall Foundation:MasonryFooting:635189,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+005zNlrXLENwWXieJgn_f2,IfcWall,Basic Wall:StructuralMasonry4_50:635199,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+005zNlrXLENwWXieJgn_ez,IfcFooting,Wall Foundation:MasonryFooting:635200,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+005zNlrXLENwWXieJgn_bU,IfcWall,Basic Wall:StructuralMasonry4_50:635427,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+005zNlrXLENwWXieJgn_bP,IfcFooting,Wall Foundation:MasonryFooting:635428,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+005zNlrXLENwWXieJgn_bL,IfcWall,Basic Wall:StructuralMasonry4_50:635432,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+005zNlrXLENwWXieJgn_bK,IfcFooting,Wall Foundation:MasonryFooting:635433,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+005zNlrXLENwWXieJgn_aU,IfcWall,Basic Wall:StructuralMasonry4_50:635491,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+005zNlrXLENwWXieJgn_aP,IfcFooting,Wall Foundation:MasonryFooting:635492,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+005zNlrXLENwWXieJgn_yM,IfcBeam,TimberBeam:StructuralTimber:636011,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+14Hg5ZPi1EdB7g22dbnd9_,IfcBeam,TimberBeam:StructuralTimber:637193,TimberBeam:StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+14Hg5ZPi1EdB7g22dbndUR,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:638188,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+0n5nDnb0f3Cu87R4whyBUM,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:639044,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+0n5nDnb0f3Cu87R4whyBUU,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:639052,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+0n5nDnb0f3Cu87R4whyBU6,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:639060,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+0n5nDnb0f3Cu87R4whyBUE,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:639068,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+0n5nDnb0f3Cu87R4whyBUs,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:639076,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+0n5nDnb0f3Cu87R4whyBU_,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:639084,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+1hDLpYUL549uW6GlM1v8qu,IfcBeam,TimberBeam:StructuralTimber:639354,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v8sf,IfcBeam,TimberBeam:StructuralTimber:639467,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v8zH,IfcBeam,TimberBeam:StructuralTimber:639763,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v8zP,IfcBeam,TimberBeam:StructuralTimber:639771,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v8_i,IfcBeam,TimberBeam:StructuralTimber:639982,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v8_q,IfcBeam,TimberBeam:StructuralTimber:639990,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v8Yd,IfcBeam,TimberBeam:StructuralTimber:640229,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v8an,IfcBeam,TimberBeam:StructuralTimber:640371,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v8dZ,IfcBeam,TimberBeam:StructuralTimber:640417,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v8c5,IfcBeam,TimberBeam:StructuralTimber:640455,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v8ce,IfcBeam,TimberBeam:StructuralTimber:640490,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v8fK,IfcBeam,TimberBeam:StructuralTimber:640534,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v8hg,IfcBeam,TimberBeam:StructuralTimber:640680,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v8Iq,IfcBeam,TimberBeam:StructuralTimber:641270,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v8L2,IfcBeam,TimberBeam:StructuralTimber:641280,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v8LA,IfcBeam,TimberBeam:StructuralTimber:641288,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v8LC,IfcBeam,TimberBeam:StructuralTimber:641294,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v8Vr,IfcBeam,TimberBeam:StructuralTimber:641975,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v85q,IfcBeam,TimberBeam:StructuralTimber:642358,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v84N,IfcBeam,TimberBeam:StructuralTimber:642389,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v84i,IfcBeam,TimberBeam:StructuralTimber:642414,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v875,IfcBeam,TimberBeam:StructuralTimber:642439,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v87Y,IfcBeam,TimberBeam:StructuralTimber:642464,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1hDLpYUL549uW6GlM1v865,IfcBeam,TimberBeam:StructuralTimber:642503,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+33zMbHYFr5tgVpO2i188VB,IfcBeam,TimberBeam:StructuralTimber:642812,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+33zMbHYFr5tgVpO2i188On,IfcBeam,TimberBeam:StructuralTimber:642822,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+33zMbHYFr5tgVpO2i188Od,IfcBeam,TimberBeam:StructuralTimber:642832,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+33zMbHYFr5tgVpO2i188Ol,IfcBeam,TimberBeam:StructuralTimber:642840,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3E_PTuJ9j9ivcV7fJ6bYAn,IfcBeam,TimberBeam:StructuralTimber:643608,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3E_PTuJ9j9ivcV7fJ6bYBc,IfcBeam,TimberBeam:StructuralTimber:643663,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3E_PTuJ9j9ivcV7fJ6bY8k,IfcBeam,TimberBeam:StructuralTimber:643719,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3E_PTuJ9j9ivcV7fJ6bY8Q,IfcBeam,TimberBeam:StructuralTimber:643763,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+2HlEpVus5Bs9_mGHxLe$4Q,IfcBeam,TimberBeam:StructuralTimber:643920,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+2HlEpVus5Bs9_mGHxLe$4q,IfcBeam,TimberBeam:StructuralTimber:643966,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+2HlEpVus5Bs9_mGHxLe$7I,IfcBeam,TimberBeam:StructuralTimber:643992,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+2HlEpVus5Bs9_mGHxLe$6F,IfcBeam,TimberBeam:StructuralTimber:644037,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+2HlEpVus5Bs9_mGHxLe$6k,IfcBeam,TimberBeam:StructuralTimber:644068,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+2HlEpVus5Bs9_mGHxLe$PQ,IfcBeam,TimberBeam:StructuralTimber:644112,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+2HlEpVus5Bs9_mGHxLe$Pc,IfcBeam,TimberBeam:StructuralTimber:644140,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+2HlEpVus5Bs9_mGHxLe$Of,IfcBeam,TimberBeam:StructuralTimber:644195,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+2HlEpVus5Bs9_mGHxLe$R5,IfcBeam,TimberBeam:StructuralTimber:644239,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+2HlEpVus5Bs9_mGHxLe$Sm,IfcBeam,TimberBeam:StructuralTimber:644474,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3r23ZJjZrA7RbQaaHCPNka,IfcBeam,TimberBeam:StructuralTimber18x12:645221,TimberBeam:StructuralTimber18x12,StructuralTimber,True,Level 2,4000.0000000000005,True
+0XnccACXX6efAm4i7syqTv,IfcBeam,TimberBeam:StructuralTimber:645505,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0XnccACXX6efAm4i7syqSo,IfcBeam,TimberBeam:StructuralTimber:645578,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0XnccACXX6efAm4i7syqJc,IfcBeam,TimberBeam:StructuralTimber:645662,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0XnccACXX6efAm4i7syqII,IfcBeam,TimberBeam:StructuralTimber:645738,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0XnccACXX6efAm4i7syqGu,IfcBeam,TimberBeam:StructuralTimber:645824,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0XnccACXX6efAm4i7syqG9,IfcBeam,TimberBeam:StructuralTimber:645873,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0XnccACXX6efAm4i7syqNE,IfcBeam,TimberBeam:StructuralTimber:645942,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0XnccACXX6efAm4i7syqMZ,IfcBeam,TimberBeam:StructuralTimber:645979,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+12LyY6pyT2xvZq$GgAgBIQ,IfcBeam,TimberBeam:StructuralTimber:646794,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+12LyY6pyT2xvZq$GgAgBI5,IfcBeam,TimberBeam:StructuralTimber:646805,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+12LyY6pyT2xvZq$GgAgBIm,IfcBeam,TimberBeam:StructuralTimber:646816,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+12LyY6pyT2xvZq$GgAgBIv,IfcBeam,TimberBeam:StructuralTimber:646825,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+12LyY6pyT2xvZq$GgAgBIa,IfcBeam,TimberBeam:StructuralTimber:646836,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+12LyY6pyT2xvZq$GgAgBIl,IfcBeam,TimberBeam:StructuralTimber:646847,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBeaa,IfcBeam,TimberBeam:StructuralTimber:647091,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBhR8,IfcBeam,TimberBeam:StructuralTimber:647263,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBhOy,IfcBeam,TimberBeam:StructuralTimber:647339,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBhPw,IfcBeam,TimberBeam:StructuralTimber:647405,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBhUp,IfcBeam,TimberBeam:StructuralTimber:647460,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBhVm,IfcBeam,TimberBeam:StructuralTimber:647527,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBhM8,IfcBeam,TimberBeam:StructuralTimber:647967,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBhN6,IfcBeam,TimberBeam:StructuralTimber:648017,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBhKB,IfcBeam,TimberBeam:StructuralTimber:648092,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBhLw,IfcBeam,TimberBeam:StructuralTimber:648173,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBhAr,IfcBeam,TimberBeam:StructuralTimber:648226,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBh8a,IfcBeam,TimberBeam:StructuralTimber:648371,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBh9D,IfcBeam,TimberBeam:StructuralTimber:648410,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBh9h,IfcBeam,TimberBeam:StructuralTimber:648444,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBhE8,IfcBeam,TimberBeam:StructuralTimber:648479,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBhFV,IfcBeam,TimberBeam:StructuralTimber:648520,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBhC3,IfcBeam,TimberBeam:StructuralTimber:648596,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3gwgU3off7zP9STzWdBhCe,IfcBeam,TimberBeam:StructuralTimber:648639,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+2fylnDlzf2xuicDiQ4ypEJ,IfcWall,Basic Wall:StructuralMasonry5_70:648859,Basic Wall:StructuralMasonry5_70,StructuralMasonry5,True,Level 1,0.0,True
+2fylnDlzf2xuicDiQ4ypEK,IfcFooting,Wall Foundation:MasonryFooting:648860,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+2fylnDlzf2xuicDiQ4yp86,IfcWall,Basic Wall:StructuralMasonry5_70:648974,Basic Wall:StructuralMasonry5_70,StructuralMasonry5,True,Level 1,0.0,True
+2fylnDlzf2xuicDiQ4yp87,IfcFooting,Wall Foundation:MasonryFooting:648975,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+3O0bm81dnF9vk3odHHsc32,IfcBeam,TimberBeam:StructuralTimber:649848,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3O0bm81dnF9vk3odHHsc09,IfcBeam,TimberBeam:StructuralTimber:649907,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3O0bm81dnF9vk3odHHsc6W,IfcBeam,TimberBeam:StructuralTimber:650010,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3O0bm81dnF9vk3odHHsc7i,IfcBeam,TimberBeam:StructuralTimber:650070,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3O0bm81dnF9vk3odHHsc4G,IfcBeam,TimberBeam:StructuralTimber:650154,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+08VOG_Dq9DOBDJ7IX8mcDJ,IfcBeam,TimberBeam:StructuralTimber:651137,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+08VOG_Dq9DOBDJ7IX8mcCG,IfcBeam,TimberBeam:StructuralTimber:651202,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+08VOG_Dq9DOBDJ7IX8mdpK,IfcBeam,TimberBeam:StructuralTimber:651270,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+08VOG_Dq9DOBDJ7IX8mdtZ,IfcBeam,TimberBeam:StructuralTimber:651569,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+08VOG_Dq9DOBDJ7IX8mdx2,IfcBeam,TimberBeam:StructuralTimber:651792,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+08VOG_Dq9DOBDJ7IX8mdxA,IfcBeam,TimberBeam:StructuralTimber:651800,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+08VOG_Dq9DOBDJ7IX8mdxo,IfcBeam,TimberBeam:StructuralTimber:651808,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+08VOG_Dq9DOBDJ7IX8mdxu,IfcBeam,TimberBeam:StructuralTimber:651818,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+08VOG_Dq9DOBDJ7IX8mdxW,IfcBeam,TimberBeam:StructuralTimber:651826,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+08VOG_Dq9DOBDJ7IX8mdxe,IfcBeam,TimberBeam:StructuralTimber:651834,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+15hfDl0ODAcwlWCayjVZLo,IfcBeam,TimberBeam:StructuralTimber:653407,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+15hfDl0ODAcwlWCayjVZGj,IfcBeam,TimberBeam:StructuralTimber:653568,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+15hfDl0ODAcwlWCayjVZGg,IfcBeam,TimberBeam:StructuralTimber:653575,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+15hfDl0ODAcwlWCayjVZGZ,IfcBeam,TimberBeam:StructuralTimber:653582,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+15hfDl0ODAcwlWCayjVZGu,IfcBeam,TimberBeam:StructuralTimber:653589,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+15hfDl0ODAcwlWCayjVZGn,IfcBeam,TimberBeam:StructuralTimber:653596,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+15hfDl0ODAcwlWCayjVZGE,IfcBeam,TimberBeam:StructuralTimber:653603,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+15hfDl0ODAcwlWCayjVZG7,IfcBeam,TimberBeam:StructuralTimber:653610,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1$MBytUCz8dO06Nzm5nHPe,IfcBeam,TimberBeam:StructuralTimber:653682,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+1B$4Ec2Ob34PczOo9l9A0B,IfcBeam,TimberBeam:StructuralTimber:654867,TimberBeam:StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+15LFXlfjzDOf9qdJyfN7eL,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:655655,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+15LFXlfjzDOf9qdJyfN7e1,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:655667,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+15LFXlfjzDOf9qdJyfN7eF,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:655677,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+15LFXlfjzDOf9qdJyfN7fx,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:655689,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+15LFXlfjzDOf9qdJyfN7fd,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:655701,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+15LFXlfjzDOf9qdJyfN7fJ,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:655713,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+0KSBS4wHzEXRfbOpcFClAP,IfcBeam,TimberBeam:StructuralTimber:655898,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0KSBS4wHzEXRfbOpcFClBm,IfcBeam,TimberBeam:StructuralTimber:655987,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0KSBS4wHzEXRfbOpcFCl8d,IfcBeam,TimberBeam:StructuralTimber:656036,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0KSBS4wHzEXRfbOpcFCl9G,IfcBeam,TimberBeam:StructuralTimber:656083,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0KSBS4wHzEXRfbOpcFClEk,IfcBeam,TimberBeam:StructuralTimber:656173,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+3LmGCvFzTFuAD6ChPOL7yi,IfcWall,Basic Wall:StructuralMasonry4_50:656718,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+3LmGCvFzTFuAD6ChPOL7yj,IfcFooting,Wall Foundation:MasonryFooting:656719,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+3LmGCvFzTFuAD6ChPOL7q0,IfcBeam,TimberBeam:StructuralTimber:657250,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3LmGCvFzTFuAD6ChPOL7tu,IfcBeam,TimberBeam:StructuralTimber:657306,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3LmGCvFzTFuAD6ChPOL7sb,IfcBeam,TimberBeam:StructuralTimber:657351,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3LmGCvFzTFuAD6ChPOL7OZ,IfcBeam,TimberBeam:StructuralTimber:658497,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3LmGCvFzTFuAD6ChPOL7Hq,IfcBeam,TimberBeam:StructuralTimber:658966,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+0qe_IwAdb02v$DYe4g1y6g,IfcBeam,TimberBeam:StructuralTimber:659550,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+0qe_IwAdb02v$DYe4g1y5t,IfcBeam,TimberBeam:StructuralTimber:659587,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+0qe_IwAdb02v$DYe4g1yDw,IfcBeam,TimberBeam:StructuralTimber:660110,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+0qe_IwAdb02v$DYe4g1yDY,IfcBeam,TimberBeam:StructuralTimber:660118,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+1o3dOGwCTA7Bg_anyfzeAL,IfcWall,Basic Wall:StructuralMasonry4_50:665667,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+1o3dOGwCTA7Bg_anyfzeAI,IfcFooting,Wall Foundation:MasonryFooting:665668,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+1o3dOGwCTA7Bg_anyfze34,IfcWall,Basic Wall:StructuralMasonry4_50:666130,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+1o3dOGwCTA7Bg_anyfze35,IfcFooting,Wall Foundation:MasonryFooting:666131,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+1o3dOGwCTA7Bg_anyfze5e,IfcWall,Basic Wall:StructuralMasonry4_50:666558,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+1o3dOGwCTA7Bg_anyfze5f,IfcFooting,Wall Foundation:MasonryFooting:666559,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0ZGNSRqwf8VfxICy8qcVRJ,IfcBeam,TimberBeam:StructuralTimber:666927,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0ZGNSRqwf8VfxICy8qcVMI,IfcBeam,TimberBeam:StructuralTimber:667246,TimberBeam:StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+0ZGNSRqwf8VfxICy8qcVK7,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:667387,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+0ZGNSRqwf8VfxICy8qcUlL,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:667689,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+0ZGNSRqwf8VfxICy8qcUj2,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:667838,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+0ZGNSRqwf8VfxICy8qcUgt,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:667979,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+0ZGNSRqwf8VfxICy8qcUdy,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:668160,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+0ZGNSRqwf8VfxICy8qcUcX,IfcColumn,UC-Universal Columns-Column:Column_StructuralTimber:668253,UC-Universal Columns-Column:Column_StructuralTimber,StructuralTimber,True,Level 1,0.0,True
+0ZGNSRqwf8VfxICy8qcUrA,IfcBeam,TimberBeam:StructuralTimber:669366,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0ZGNSRqwf8VfxICy8qcUq2,IfcBeam,TimberBeam:StructuralTimber:669438,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0ZGNSRqwf8VfxICy8qcUpQ,IfcBeam,TimberBeam:StructuralTimber:669478,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0ZGNSRqwf8VfxICy8qcUoW,IfcBeam,TimberBeam:StructuralTimber:669532,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0ZGNSRqwf8VfxICy8qcUo3,IfcBeam,TimberBeam:StructuralTimber:669567,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0ZGNSRqwf8VfxICy8qcUnZ,IfcBeam,TimberBeam:StructuralTimber:669599,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+04KskVY0fFv8cWQfrnA2uw,IfcBeam,TimberBeam:StructuralTimber:670982,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+2IonTK$sX1z9M527$2kQ76,IfcBeam,TimberBeam:StructuralTimber:688023,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2IonTK$sX1z9M527$2kQ79,IfcBeam,TimberBeam:StructuralTimber:688024,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2IonTK$sX1z9M527$2kQ78,IfcBeam,TimberBeam:StructuralTimber:688025,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2IonTK$sX1z9M527$2kQ7B,IfcBeam,TimberBeam:StructuralTimber:688026,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2IonTK$sX1z9M527$2kQ7A,IfcBeam,TimberBeam:StructuralTimber:688027,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2IonTK$sX1z9M527$2kQ7D,IfcBeam,TimberBeam:StructuralTimber:688028,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2IonTK$sX1z9M527$2kQ7C,IfcBeam,TimberBeam:StructuralTimber:688029,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2IonTK$sX1z9M527$2kQ7F,IfcBeam,TimberBeam:StructuralTimber:688030,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2IonTK$sX1z9M527$2kQ7E,IfcBeam,TimberBeam:StructuralTimber:688031,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2IonTK$sX1z9M527$2kQ7n,IfcBeam,TimberBeam:StructuralTimber:688032,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2jYjxzUYb1ihdUoPgx6ppX,IfcBeam,TimberBeam:StructuralTimber18x12:688921,TimberBeam:StructuralTimber18x12,StructuralTimber,True,Level 3,8000.000000000001,True
+2jYjxzUYb1ihdUoPgx6ppY,IfcBeam,TimberBeam:StructuralTimber:688922,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2jYjxzUYb1ihdUoPgx6ppZ,IfcBeam,TimberBeam:StructuralTimber:688923,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2jYjxzUYb1ihdUoPgx6ppa,IfcBeam,TimberBeam:StructuralTimber:688924,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2jYjxzUYb1ihdUoPgx6ppb,IfcBeam,TimberBeam:StructuralTimber:688925,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2jYjxzUYb1ihdUoPgx6ppc,IfcBeam,TimberBeam:StructuralTimber:688926,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2jYjxzUYb1ihdUoPgx6ppd,IfcBeam,TimberBeam:StructuralTimber:688927,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2jYjxzUYb1ihdUoPgx6ppO,IfcBeam,TimberBeam:StructuralTimber:688928,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2jYjxzUYb1ihdUoPgx6ppP,IfcBeam,TimberBeam:StructuralTimber:688929,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2jYjxzUYb1ihdUoPgx6ppS,IfcBeam,TimberBeam:StructuralTimber:688932,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2jYjxzUYb1ihdUoPgx6ppT,IfcBeam,TimberBeam:StructuralTimber:688933,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2jYjxzUYb1ihdUoPgx6ppU,IfcBeam,TimberBeam:StructuralTimber:688934,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2jYjxzUYb1ihdUoPgx6ppV,IfcBeam,TimberBeam:StructuralTimber:688935,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2jYjxzUYb1ihdUoPgx6ppG,IfcBeam,TimberBeam:StructuralTimber:688936,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2jYjxzUYb1ihdUoPgx6ppH,IfcBeam,TimberBeam:StructuralTimber:688937,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3erq1LE5z0q9Q37XJaP8MU,IfcBeam,TimberBeam:StructuralTimber:689097,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3erq1LE5z0q9Q37XJaP8MT,IfcBeam,TimberBeam:StructuralTimber:689098,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3erq1LE5z0q9Q37XJaP8MS,IfcBeam,TimberBeam:StructuralTimber:689099,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3erq1LE5z0q9Q37XJaP8MR,IfcBeam,TimberBeam:StructuralTimber:689100,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3erq1LE5z0q9Q37XJaP8MQ,IfcBeam,TimberBeam:StructuralTimber:689101,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3erq1LE5z0q9Q37XJaP8MP,IfcBeam,TimberBeam:StructuralTimber:689102,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3erq1LE5z0q9Q37XJaP8MO,IfcBeam,TimberBeam:StructuralTimber:689103,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2F5uAsmGbFTOK32XfH1qW9,IfcBeam,TimberBeam:StructuralTimber:689794,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+1qXe4EPen3lAWHnc4sWTk7,IfcBeam,TimberBeam:StructuralTimber18x12:697407,TimberBeam:StructuralTimber18x12,StructuralTimber,True,Level 3,8000.000000000001,True
+3f2m6CdmPEnfeGRj3dBuCf,IfcBeam,TimberBeam:StructuralTimber18x12:699181,TimberBeam:StructuralTimber18x12,StructuralTimber,True,Level 4,11000.0,True
+3f2m6CdmPEnfeGRj3dBuIe,IfcBeam,TimberBeam:StructuralTimber18x12:699564,TimberBeam:StructuralTimber18x12,StructuralTimber,True,Level 4,11000.0,True
+16kpxkZ_XFhwrejoOFRBaI,IfcBeam,TimberBeam:StructuralTimber18x12:703401,TimberBeam:StructuralTimber18x12,StructuralTimber,True,Level 4,11000.0,True
+2Nlb1iYc59$BQyDbGucRJe,IfcBeam,TimberBeam:StructuralTimber:734183,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2Nlb1iYc59$BQyDbGucRJv,IfcBeam,TimberBeam:StructuralTimber:734198,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2ENX5PXKH519wdK0PtXLH7,IfcBeam,TimberBeam:StructuralTimber18x12:738708,TimberBeam:StructuralTimber18x12,StructuralTimber,True,Level 4,11000.0,True
+3s24vlRJT6o8k5PWYy$IN0,IfcBeam,TimberBeam:StructuralTimber:799142,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$IN1,IfcBeam,TimberBeam:StructuralTimber:799143,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$INE,IfcBeam,TimberBeam:StructuralTimber:799144,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$INF,IfcBeam,TimberBeam:StructuralTimber:799145,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$INC,IfcBeam,TimberBeam:StructuralTimber:799146,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$IND,IfcBeam,TimberBeam:StructuralTimber:799147,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$INA,IfcBeam,TimberBeam:StructuralTimber:799148,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$INB,IfcBeam,TimberBeam:StructuralTimber:799149,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$IN8,IfcBeam,TimberBeam:StructuralTimber:799150,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$IN9,IfcBeam,TimberBeam:StructuralTimber:799151,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$INM,IfcBeam,TimberBeam:StructuralTimber:799152,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$INN,IfcBeam,TimberBeam:StructuralTimber:799153,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$INK,IfcBeam,TimberBeam:StructuralTimber:799154,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$INL,IfcBeam,TimberBeam:StructuralTimber:799155,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$INI,IfcBeam,TimberBeam:StructuralTimber:799156,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$INJ,IfcBeam,TimberBeam:StructuralTimber:799157,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$IOr,IfcBeam,TimberBeam:StructuralTimber:799315,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$IOo,IfcBeam,TimberBeam:StructuralTimber:799316,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$IOp,IfcBeam,TimberBeam:StructuralTimber:799317,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$IOm,IfcBeam,TimberBeam:StructuralTimber:799318,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$IOn,IfcBeam,TimberBeam:StructuralTimber:799319,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$IO_,IfcBeam,TimberBeam:StructuralTimber:799320,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$IO$,IfcBeam,TimberBeam:StructuralTimber:799321,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3s24vlRJT6o8k5PWYy$IRd,IfcBeam,TimberBeam:StructuralTimber:799361,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3$2eVRk2TCwBzTQZhdJaPg,IfcBeam,TimberBeam:StructuralTimber:801766,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3$2eVRk2TCwBzTQZhdJaPh,IfcBeam,TimberBeam:StructuralTimber:801767,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3$2eVRk2TCwBzTQZhdJaPa,IfcBeam,TimberBeam:StructuralTimber:801768,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3$2eVRk2TCwBzTQZhdJaPb,IfcBeam,TimberBeam:StructuralTimber:801769,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3$2eVRk2TCwBzTQZhdJaPc,IfcBeam,TimberBeam:StructuralTimber:801770,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3$2eVRk2TCwBzTQZhdJa7i,IfcBeam,TimberBeam:StructuralTimber:801888,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3$2eVRk2TCwBzTQZhdJa7j,IfcBeam,TimberBeam:StructuralTimber:801889,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3$2eVRk2TCwBzTQZhdJa7k,IfcBeam,TimberBeam:StructuralTimber:801890,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2EMZxuIKn8ABmaWlWC4j4u,IfcBeam,TimberBeam:StructuralTimber:801975,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2EMZxuIKn8ABmaWlWC4j4t,IfcBeam,TimberBeam:StructuralTimber:801976,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+2EMZxuIKn8ABmaWlWC4j4s,IfcBeam,TimberBeam:StructuralTimber:801977,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3QsZlgCOrF$RQvu0xyGvdX,IfcBeam,TimberBeam:StructuralTimber18x12:805752,TimberBeam:StructuralTimber18x12,StructuralTimber,True,Level 3,8000.000000000001,True
+3Nb6bTrATElPEPDNpUFUgW,IfcBeam,TimberBeam:StructuralTimber18x12:818921,TimberBeam:StructuralTimber18x12,StructuralTimber,True,Level 4,11000.0,True
+0wnklOigL2CxYxYa24OXRK,IfcBeam,SpecialRoofBeam:StructuralTimber:875896,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+0wnklOigL2CxYxYa24OYbC,IfcBeam,SpecialRoofBeam:StructuralTimber:877280,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+0wnklOigL2CxYxYa24OYb4,IfcBeam,SpecialRoofBeam:StructuralTimber:877288,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+0wnklOigL2CxYxYa24OYbU,IfcBeam,SpecialRoofBeam:StructuralTimber:877298,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+0wnklOigL2CxYxYa24OYbM,IfcBeam,SpecialRoofBeam:StructuralTimber:877306,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+0wnklOigL2CxYxYa24OYYk,IfcBeam,SpecialRoofBeam:StructuralTimber:877314,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+0wnklOigL2CxYxYa24OYYc,IfcBeam,SpecialRoofBeam:StructuralTimber:877322,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+0wnklOigL2CxYxYa24OYY_,IfcBeam,SpecialRoofBeam:StructuralTimber:877330,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+1JnLXFwcLEZujkwHirpSTz,IfcBeam,SpecialRoofBeam:StructuralTimber:878500,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+32UO1bMNHASR0o1YJtm1ou,IfcBeam,SpecialRoofBeam:StructuralTimber:880454,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+32UO1bMNHASR0o1YJtm03y,IfcBeam,SpecialRoofBeam:StructuralTimber:881410,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+32UO1bMNHASR0o1YJtm03q,IfcBeam,SpecialRoofBeam:StructuralTimber:881418,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+32UO1bMNHASR0o1YJtm0Vp,IfcBeam,SpecialRoofBeam:StructuralTimber:881677,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+32UO1bMNHASR0o1YJtm0L3,IfcBeam,SpecialRoofBeam:StructuralTimber:882365,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+32UO1bMNHASR0o1YJtm0Kx,IfcBeam,SpecialRoofBeam:StructuralTimber:882373,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+32UO1bMNHASR0o1YJtm0Kn,IfcBeam,SpecialRoofBeam:StructuralTimber:882383,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+32UO1bMNHASR0o1YJtm0Kd,IfcBeam,SpecialRoofBeam:StructuralTimber:882393,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+1AywppwnDDKgY09ulT81U9,IfcBeam,SpecialRoofBeam:StructuralTimber:882703,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3t6UlmJB59tgzGBwNJK92i,IfcBeam,SpecialRoofBeam:StructuralTimber:885374,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3t6UlmJB59tgzGBwNJK973,IfcBeam,SpecialRoofBeam:StructuralTimber:885521,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3t6UlmJB59tgzGBwNJK95R,IfcBeam,SpecialRoofBeam:StructuralTimber:885641,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3t6UlmJB59tgzGBwNJK951,IfcBeam,SpecialRoofBeam:StructuralTimber:885651,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3t6UlmJB59tgzGBwNJK959,IfcBeam,SpecialRoofBeam:StructuralTimber:885659,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3t6UlmJB59tgzGBwNJK9Rm,IfcBeam,SpecialRoofBeam:StructuralTimber:885794,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3t6UlmJB59tgzGBwNJK9Ru,IfcBeam,SpecialRoofBeam:StructuralTimber:885802,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+3t6UlmJB59tgzGBwNJK9RW,IfcBeam,SpecialRoofBeam:StructuralTimber:885810,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+27bLuIyPj6PP6490iO33sb,IfcBeam,SpecialRoofBeam:StructuralTimber:889977,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 4,11000.0,True
+2J8DSjM3P1nRwQNEaPanDu,IfcBeam,SpecialRoofBeam:StructuralTimber:890844,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 4,11000.0,True
+2J8DSjM3P1nRwQNEaPanDC,IfcBeam,SpecialRoofBeam:StructuralTimber:890856,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 4,11000.0,True
+2J8DSjM3P1nRwQNEaPanDM,IfcBeam,SpecialRoofBeam:StructuralTimber:890866,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 4,11000.0,True
+2J8DSjM3P1nRwQNEaPanDU,IfcBeam,SpecialRoofBeam:StructuralTimber:890874,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 4,11000.0,True
+2J8DSjM3P1nRwQNEaPanoc,IfcBeam,SpecialRoofBeam:StructuralTimber:890882,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 4,11000.0,True
+2J8DSjM3P1nRwQNEaPanok,IfcBeam,SpecialRoofBeam:StructuralTimber:890890,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 4,11000.0,True
+28JCVkHR1EYgpcTMFayz_7,IfcBeam,SpecialRoofBeam:StructuralTimber:934669,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+28JCVkHR1EYgpcTMFayz7m,IfcBeam,SpecialRoofBeam:StructuralTimber:937338,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+28JCVkHR1EYgpcTMFayz4C,IfcBeam,SpecialRoofBeam:StructuralTimber:937350,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+28JCVkHR1EYgpcTMFayz4Q,IfcBeam,SpecialRoofBeam:StructuralTimber:937360,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+28JCVkHR1EYgpcTMFayyKj,IfcBeam,TimberBeam:StructuralTimber:940455,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+28JCVkHR1EYgpcTMFayyKx,IfcBeam,TimberBeam:StructuralTimber:940465,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+28JCVkHR1EYgpcTMFayyKp,IfcBeam,TimberBeam:StructuralTimber:940473,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+28JCVkHR1EYgpcTMFayyLB,IfcBeam,TimberBeam:StructuralTimber:940481,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+28JCVkHR1EYgpcTMFayyL3,IfcBeam,TimberBeam:StructuralTimber:940489,TimberBeam:StructuralTimber,StructuralTimber,True,Level 3,8000.000000000001,True
+16PaHY1pv1_AsiFvyqZ6FD,IfcBeam,TimberBeam:StructuralTimber:941474,TimberBeam:StructuralTimber,StructuralTimber,True,Level 4,11000.0,True
+16PaHY1pv1_AsiFvyqZ60_,IfcBeam,TimberBeam:StructuralTimber:941649,TimberBeam:StructuralTimber,StructuralTimber,True,Level 4,11000.0,True
+16PaHY1pv1_AsiFvyqZ60s,IfcBeam,TimberBeam:StructuralTimber:941657,TimberBeam:StructuralTimber,StructuralTimber,True,Level 4,11000.0,True
+16PaHY1pv1_AsiFvyqZ5qU,IfcBeam,TimberBeam:StructuralTimber:942961,TimberBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+16PaHY1pv1_AsiFvyqZ5fN,IfcBeam,TimberBeam:StructuralTimber:943160,TimberBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+16PaHY1pv1_AsiFvyqZ5el,IfcBeam,TimberBeam:StructuralTimber:943168,TimberBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+16PaHY1pv1_AsiFvyqZ5ed,IfcBeam,TimberBeam:StructuralTimber:943176,TimberBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+16PaHY1pv1_AsiFvyqZ5ez,IfcBeam,TimberBeam:StructuralTimber:943186,TimberBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+25$OKD7Qv3mRV0ZBaPXfuV,IfcSlab,Floor:TimberBoard:946025,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$TKv,IfcSlab,Floor:TimberBoard:946564,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$TOY,IfcSlab,Floor:TimberBoard:946847,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$T2n,IfcSlab,Floor:TimberBoard:947212,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$T6J,IfcSlab,Floor:TimberBoard:947502,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$TBB,IfcSlab,Floor:TimberBoard:947830,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$TCU,IfcSlab,Floor:TimberBoard:948131,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$Tsb,IfcSlab,Floor:TimberBoard:948504,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$Tug,IfcSlab,Floor:TimberBoard:948887,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$TYb,IfcSlab,Floor:TimberBoard:949272,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$Tdn,IfcSlab,Floor:TimberBoard:949580,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$Tes,IfcSlab,Floor:TimberBoard:949899,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$III,IfcSlab,Floor:TimberBoard:950319,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$ITW,IfcSlab,Floor:TimberBoard:951261,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$I7h,IfcSlab,Floor:TimberBoard:951638,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$IBA,IfcSlab,Floor:TimberBoard:951927,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$ICB,IfcSlab,Floor:TimberBoard:952246,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$IsG,IfcSlab,Floor:TimberBoard:952621,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0VCUOOH0nEuRxc28jG$Ix5,IfcSlab,Floor:TimberBoard:952952,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+33c2gVWn139fqfogXKDXWH,IfcSlab,Floor:TimberBoard:953661,Floor:TimberBoard,TimberBoard,True,Level 3,8000.000000000001,True
+33c2gVWn139fqfogXKDXXe,IfcSlab,Floor:TimberBoard:953668,Floor:TimberBoard,TimberBoard,True,Level 3,8000.000000000001,True
+33c2gVWn139fqfogXKDXXd,IfcSlab,Floor:TimberBoard:953675,Floor:TimberBoard,TimberBoard,True,Level 3,8000.000000000001,True
+33c2gVWn139fqfogXKDXX_,IfcSlab,Floor:TimberBoard:953682,Floor:TimberBoard,TimberBoard,True,Level 3,8000.000000000001,True
+33c2gVWn139fqfogXKDXXr,IfcSlab,Floor:TimberBoard:953689,Floor:TimberBoard,TimberBoard,True,Level 3,8000.000000000001,True
+0G0FR7IBT1mO5rkd3ATgwb,IfcSlab,Floor:TimberBoard:954036,Floor:TimberBoard,TimberBoard,True,Level 3,8000.000000000001,True
+21Fxvx5N12TQ5eusd5fPxs,IfcSlab,Floor:TimberBoard:954366,Floor:TimberBoard,TimberBoard,True,Level 3,8000.000000000001,True
+169fKzLN96sw6FkhblYD2f,IfcSlab,Floor:TimberBoard:954928,Floor:TimberBoard,TimberBoard,True,Level 3,8000.000000000001,True
+169fKzLN96sw6FkhblYD2k,IfcSlab,Floor:TimberBoard:954935,Floor:TimberBoard,TimberBoard,True,Level 3,8000.000000000001,True
+2FFTe1oaz7jPRBiHGsNKw4,IfcSlab,Floor:TimberBoard:955235,Floor:TimberBoard,TimberBoard,True,Level 3,8000.000000000001,True
+25hIAFYwL3kPdt8xNocPCU,IfcSlab,Floor:TimberBoard:955713,Floor:TimberBoard,TimberBoard,True,Level 3,8000.000000000001,True
+0Az7bD7Uv048xO2TbcrSSq,IfcBeam,TimberBeam:StructuralTimber:957421,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0Az7bD7Uv048xO2TbcrS0K,IfcBeam,TimberBeam:StructuralTimber:957645,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0Az7bD7Uv048xO2TbcrS0E,IfcBeam,TimberBeam:StructuralTimber:957655,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+0lxaxed8H6RwELRbXsA_O9,IfcDoor,empty door:StoneDoor:958913,empty door:StoneDoor,Stone,True,Level 3,8000.000000000001,True
+0lxaxed8H6RwELRbXsA_OA,IfcWall,Basic Wall:StructuralMasonry5_50:958914,Basic Wall:StructuralMasonry5_50,StructuralMasonry5,True,Level 3,8000.000000000001,True
+2swyPtGrXESO$4tHwHoUk2,IfcBeam,SpecialRoofBeam:StructuralTimber:971674,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+2swyPtGrXESO$4tHwHoUm7,IfcBeam,SpecialRoofBeam:StructuralTimber:971807,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+2swyPtGrXESO$4tHwHoUpk,IfcBeam,SpecialRoofBeam:StructuralTimber:972022,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+2swyPtGrXESO$4tHwHoUry,IfcBeam,SpecialRoofBeam:StructuralTimber:972132,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+0$aGe3zOTFoBbOeqDJ2o_1,IfcWall,Basic Wall:StructuralMasonry4_50:975354,Basic Wall:StructuralMasonry4_50,StructuralMasonry4,True,Level 1,0.0,True
+0$aGe3zOTFoBbOeqDJ2o_0,IfcFooting,Wall Foundation:MasonryFooting:975355,Wall Foundation:MasonryFooting,MasonryFooting,True,Level 1,0.0,True
+0ohHAjJvvDnPsXyWtu5RmG,IfcSlab,Floor:TimberBoard:976688,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+0ohHAjJvvDnPsXyWtu5Rnl,IfcSlab,Floor:TimberBoard:976719,Floor:TimberBoard,TimberBoard,True,Level 2,4000.0000000000005,True
+2hS4SjCvvBygRNOuhC8cFH,IfcSlab,Floor:ConcreteRoof:980638,Floor:ConcreteRoof,ConcreteRoof,True,Level 4,11000.0,True
+2hS4SjCvvBygRNOuhC8co9,IfcSlab,Floor:ConcreteRoof:981446,Floor:ConcreteRoof,ConcreteRoof,True,Level 3,8000.000000000001,True
+19qdW9f2rEEv0ZjxikkeNh,IfcSlab,Floor:ConcreteRoof:982106,Floor:ConcreteRoof,ConcreteRoof,True,Level 2,4000.0000000000005,True
+19qdW9f2rEEv0ZjxikkeGA,IfcSlab,Floor:ConcreteRoof:982459,Floor:ConcreteRoof,ConcreteRoof,True,Level 3,8000.000000000001,True
+2IYhWCZpnD5wqMu72xaOP8,IfcSlab,Floor:ConcreteRoof:982914,Floor:ConcreteRoof,ConcreteRoof,True,Level 4,11000.0,True
+1pCenbpND8sx4akFlWCLvR,IfcSlab,Floor:ConcreteRoof:984014,Floor:ConcreteRoof,ConcreteRoof,True,Level 3,8000.000000000001,True
+1pCenbpND8sx4akFlWCLc7,IfcSlab,Floor:ConcreteRoof:984082,Floor:ConcreteRoof,ConcreteRoof,True,Level 3,8000.000000000001,True
+3E6TtpVor1_fqxgOEQnpFF,IfcSlab,Floor:ConcreteRoof:984494,Floor:ConcreteRoof,ConcreteRoof,True,Level 4,11000.0,True
+3E6TtpVor1_fqxgOEQnp1L,IfcSlab,Floor:ConcreteRoof:984628,Floor:ConcreteRoof,ConcreteRoof,True,Level 5,12200.0,True
+0zZJ3CtDjFjxkcYnaroNkc,IfcBeam,SpecialRoofBeam:StructuralTimber:986263,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+0zZJ3CtDjFjxkcYnaroNf$,IfcBeam,SpecialRoofBeam:StructuralTimber:986446,SpecialRoofBeam:StructuralTimber,StructuralTimber,True,Level 5,12200.0,True
+1G0qXjV9T99OvRjDqWfUKI,IfcWall,Basic Wall:StructuralMasonry6_20:987571,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 1,0.0,True
+1G0qXjV9T99OvRjDqWfULk,IfcWall,Basic Wall:StructuralMasonry6_20:987599,Basic Wall:StructuralMasonry6_20,StructuralMasonry6,True,Level 2,4000.0000000000005,True
+10v57jmjj5SQ76ZHNI9Kus,IfcBeam,TimberBeam:StructuralTimber:988424,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True
+10v57jmjj5SQ76ZHNI9KuE,IfcBeam,TimberBeam:StructuralTimber:988464,TimberBeam:StructuralTimber,StructuralTimber,True,Level 2,4000.0000000000005,True

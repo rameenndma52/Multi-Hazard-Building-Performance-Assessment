@@ -1,0 +1,1 @@
+﻿CONDA_LIST_EXIT=0

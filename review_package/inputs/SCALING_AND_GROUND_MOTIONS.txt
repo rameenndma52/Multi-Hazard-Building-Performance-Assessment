@@ -1,0 +1,20 @@
+Example 4 DDM executed script (inputs/executed/Example4/Example4_Frame3D_DDM.tcl):
+  set g 9.8
+  timeSeries Path 101 -filePath tabasFN.txt -dt 0.02 -factor 
+  timeSeries Path 102 -filePath tabasFP.txt -dt 0.02 -factor 
+  pattern UniformExcitation 2 1 -accel 101
+  pattern UniformExcitation 3 2 -accel 102
+  analysis: analyze 2500 0.01
+  static setup: analyze 3
+
+Ground-motion files copied verbatim:
+  inputs/executed/Example4/tabasfn.txt
+  inputs/executed/Example4/tabasfp.txt
+  SHA-256 tabasfn.txt = 7690F89A02BDCA480A7A2FCDA4778B892ED890D312F185CFA6413B699E86EFE4
+  SHA-256 tabasfp.txt = 8DD83565B48B7D64E517ACD20F275F73572EAF769E010C6C574D3E1145324197
+
+IFC diagnostic (inputs/executed/IFC_to_Earthquake/test_acceleration_mm_s2.txt):
+  dt = 0.02 s
+  scale factor = 1.0
+  synthetic six-sample pulse: 0, +1, 0, -1, 0, 0 mm/s^2
+  steps = 5 (numerical procedure check only; not engineering demand data)

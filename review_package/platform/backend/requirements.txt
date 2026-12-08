@@ -1,0 +1,15 @@
+# Backend runtime requirements.
+# Installed into _tools/Miniconda/envs/pyoccenv (Python 3.8.20).
+# Versions are pinned to the last releases that support Python 3.8.
+
+fastapi==0.115.6
+starlette==0.41.3
+uvicorn==0.32.1
+python-multipart==0.0.12
+pydantic==2.10.4
+numpy>=1.21,<2
+
+# Solvers / conversion (already present in pyoccenv)
+ifcopenshell==0.7.0
+openseespy
+gmsh==4.15.2

@@ -1,0 +1,11 @@
+COMMAND (fixed by server): C:\Rameen\Multi-Hazard Building Performance Assessment\_tools\Miniconda\envs\pyoccenv\python.exe C:\Rameen\Multi-Hazard Building Performance Assessment\03_RESULTS\IFC_to_Earthquake\ifc_to_earthquake.py run --config C:\Rameen\Multi-Hazard Building Performance Assessment\04_WEB_APP\runs\jobs\job_20261201_102146_1cbad152\workflow_config.json --out C:\Rameen\Multi-Hazard Building Performance Assessment\04_WEB_APP\runs\jobs\job_20261201_102146_1cbad152\outputs --nsteps 5
+CWD: C:\Rameen\Multi-Hazard Building Performance Assessment\04_WEB_APP\runs\jobs\job_20261201_102146_1cbad152
+----------------------------------------------------------------------
+{
+  "status": "completed",
+  "completed_steps": 5,
+  "requested_steps": 5,
+  "node_count": 22079,
+  "element_count": 84523,
+  "summary_path": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\jobs\\job_20261201_102146_1cbad152\\outputs\\dynamic_summary.json"
+}

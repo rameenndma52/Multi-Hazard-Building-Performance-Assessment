@@ -1,0 +1,31 @@
+﻿diff --git "a/Example4\\Example4_Frame3D_FFDE.tcl" "b/05_FFD_RESULTS\\Example4\\Example4_Frame3D_FFDE.tcl"
+index 3c7425e..6adf001 100644
+--- "a/Example4\\Example4_Frame3D_FFDE.tcl"
++++ "b/05_FFD_RESULTS\\Example4\\Example4_Frame3D_FFDE.tcl"
+@@ -213,7 +213,8 @@ mass 14  $m $m  0  0  0 $i
+ mass 19  $m $m  0  0  0 $i
+ # Define gravity loads
+ #pattern Plain 1 Constant {
+-pattern Plain 1 {Series -time {0.0 2.0 100000.0} -values {0.0 1.0 1.0} } {
++timeSeries Path 100 -time {0.0 2.0 100000.0} -values {0.0 1.0 1.0}
++pattern Plain 1 100 {
+    foreach node {5 6 7 8  10 11 12 13  15 16 17 18} {
+       load $node 0.0 0.0 -$p 0.0 0.0 0.0
+    }
+@@ -227,12 +228,12 @@ pattern Plain 1 {Series -time {0.0 2.0 100000.0} -values {0.0 1.0 1.0} } {
+ 
+ # ---------------------- Define earthquake excitation ------------
+ # Set up the acceleration records for Tabas fault normal and fault parallel
+-set tabasFN "Path -filePath tabasFN.txt -dt 0.02 -factor $g"
+-set tabasFP "Path -filePath tabasFP.txt -dt 0.02 -factor $g"
++timeSeries Path 101 -filePath tabasFN.txt -dt 0.02 -factor $g
++timeSeries Path 102 -filePath tabasFP.txt -dt 0.02 -factor $g
+  
+ #                         tag dir         accel series args
+-pattern UniformExcitation  2   1  -accel      $tabasFN
+-pattern UniformExcitation  3   2  -accel      $tabasFP
++pattern UniformExcitation  2   1  -accel      101
++pattern UniformExcitation  3   2  -accel      102
+ 
+ 
+ 

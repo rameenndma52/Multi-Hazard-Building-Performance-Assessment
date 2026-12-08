@@ -1,0 +1,9 @@
+﻿python.exe : WARNING - PathSeries::PathSeries() - could not open file 
+C:\Rameen\Multi-HazardBuildingPerformanceAssessment\03_RESULTS\IFC_to_Earthquake\test_acceleration_mm_s2.txt
+At line:6 char:1
++ & $py -u $script run --config 'C:\Rameen\Multi-Hazard Building Perfor ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING - PathS...ation_mm_s2.txt:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+EXIT_CODE=-1073741819

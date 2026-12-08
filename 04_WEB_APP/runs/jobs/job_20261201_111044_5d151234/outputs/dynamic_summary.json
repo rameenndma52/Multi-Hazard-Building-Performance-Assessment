@@ -1,0 +1,214 @@
+{
+  "status": "completed",
+  "method_note": "Experimental workflow. Material-group-level IFC mapping only. No reinforcement, section, connection or damping properties are inferred.",
+  "config": {
+    "ifc_file": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\uploads\\ifc_5625fea1357d\\model.ifc",
+    "step_file": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\02_RESULTS\\OpenBIMtoFEM\\Facade.step",
+    "ground_motion_file": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\03_RESULTS\\IFC_to_Earthquake\\test_acceleration_mm_s2.txt",
+    "ground_motion_units": "mm/s^2",
+    "ground_motion_dt_s": 0.02,
+    "ground_motion_factor": 1.0,
+    "excitation_direction": 1,
+    "nsteps": 5,
+    "time_step_s": 0.02,
+    "damping": {
+      "model": "none",
+      "note": "No damping ratio is available from the IFC. This is an undamped numerical procedure test, not an engineering damping assumption."
+    },
+    "solver": "UmfPack",
+    "constraints": "Plain",
+    "numberer": "Plain",
+    "algorithm": "Linear",
+    "test": {
+      "type": "NormDispIncr",
+      "tolerance": 1e-06,
+      "max_iterations": 50
+    },
+    "newmark": {
+      "gamma": 0.5,
+      "beta": 0.25
+    },
+    "recorders": {
+      "node_count": 20,
+      "element_count": 20,
+      "reaction_node_count": 20
+    },
+    "mesh": {
+      "mesh_size_max": 2500.0,
+      "note": "Diagnostic mesh size only; a numerical setting, not a change to IFC engineering properties."
+    },
+    "diagnostic_notes": [
+      "Synthetic acceleration input is a numerical verification pulse, not a recorded earthquake.",
+      "Results from this configuration must not be used as engineering demand estimates.",
+      "Damping is explicitly disabled because no damping property exists in the IFC."
+    ]
+  },
+  "ground_motion": {
+    "rows": 6,
+    "first_time": 0.0,
+    "last_time": 0.1,
+    "dt_s": 0.02,
+    "max_dt_error_s": 3.469446951953614e-18,
+    "peak_acceleration": 1.0,
+    "path": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\03_RESULTS\\IFC_to_Earthquake\\test_acceleration_mm_s2.txt",
+    "runtime_path": "C:\\Users\\PC\\AppData\\Local\\Temp\\ifc_to_earthquake_gm\\acceleration.txt",
+    "runtime_path_reason": "Space-free path required by OpenSees PathSeries parser"
+  },
+  "mesh": {
+    "mesh_size_max": 2500.0,
+    "node_count": 22079,
+    "fix_surface_count": 72
+  },
+  "model": {
+    "element_count": 84523,
+    "node_count": 22079,
+    "fixed_node_count": 468
+  },
+  "dynamic_setup": {
+    "time_series_tag": 100,
+    "pattern_tag": 1,
+    "ground_motion_path_original": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\03_RESULTS\\IFC_to_Earthquake\\test_acceleration_mm_s2.txt",
+    "ground_motion_path_runtime": "C:\\Users\\PC\\AppData\\Local\\Temp\\ifc_to_earthquake_gm\\acceleration.txt",
+    "integrator": "Newmark 0.5 0.25",
+    "solver": "UmfPack",
+    "algorithm": "Linear",
+    "test": {
+      "type": "NormDispIncr",
+      "tolerance": 1e-06,
+      "max_iterations": 50
+    },
+    "damping": {
+      "model": "none",
+      "note": "No damping ratio is available from the IFC. This is an undamped numerical procedure test, not an engineering damping assumption."
+    },
+    "excitation_direction": 1
+  },
+  "recorders": {
+    "recorded_nodes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "recorded_elements": [
+      644,
+      645,
+      646,
+      647,
+      648,
+      649,
+      650,
+      651,
+      652,
+      653,
+      654,
+      655,
+      656,
+      657,
+      658,
+      659,
+      660,
+      661,
+      662,
+      663
+    ],
+    "recorded_reaction_nodes": [
+      469,
+      472,
+      473,
+      510,
+      514,
+      604,
+      617,
+      1079,
+      1083,
+      1084,
+      1119,
+      1133,
+      1218,
+      1250,
+      1882,
+      1885,
+      2516,
+      2517,
+      2518,
+      2522
+    ],
+    "paths": {
+      "displacement": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\jobs\\job_20261201_111044_5d151234\\outputs\\node_displacement.out",
+      "acceleration": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\jobs\\job_20261201_111044_5d151234\\outputs\\node_acceleration.out",
+      "stress": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\jobs\\job_20261201_111044_5d151234\\outputs\\element_stress.out",
+      "strain": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\jobs\\job_20261201_111044_5d151234\\outputs\\element_strain.out",
+      "reaction": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\jobs\\job_20261201_111044_5d151234\\outputs\\base_reaction.out"
+    },
+    "runtime_paths": {
+      "displacement": "C:\\Users\\PC\\AppData\\Local\\Temp\\ifc_to_earthquake_recorders\\node_displacement.out",
+      "acceleration": "C:\\Users\\PC\\AppData\\Local\\Temp\\ifc_to_earthquake_recorders\\node_acceleration.out",
+      "stress": "C:\\Users\\PC\\AppData\\Local\\Temp\\ifc_to_earthquake_recorders\\element_stress.out",
+      "strain": "C:\\Users\\PC\\AppData\\Local\\Temp\\ifc_to_earthquake_recorders\\element_strain.out",
+      "reaction": "C:\\Users\\PC\\AppData\\Local\\Temp\\ifc_to_earthquake_recorders\\base_reaction.out"
+    },
+    "copied_files": {
+      "displacement": {
+        "path": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\jobs\\job_20261201_111044_5d151234\\outputs\\node_displacement.out",
+        "bytes": 3167
+      },
+      "acceleration": {
+        "path": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\jobs\\job_20261201_111044_5d151234\\outputs\\node_acceleration.out",
+        "bytes": 2772
+      },
+      "stress": {
+        "path": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\jobs\\job_20261201_111044_5d151234\\outputs\\element_stress.out",
+        "bytes": 6240
+      },
+      "strain": {
+        "path": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\jobs\\job_20261201_111044_5d151234\\outputs\\element_strain.out",
+        "bytes": 6238
+      },
+      "reaction": {
+        "path": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\jobs\\job_20261201_111044_5d151234\\outputs\\base_reaction.out",
+        "bytes": 2305
+      }
+    }
+  },
+  "mapping": {
+    "global_id_candidates": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\jobs\\job_20261201_111044_5d151234\\outputs\\ifc_global_id_candidates.csv",
+    "element_map": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\jobs\\job_20261201_111044_5d151234\\outputs\\element_to_ifc_map.csv",
+    "node_map": "C:\\Rameen\\Multi-Hazard Building Performance Assessment\\04_WEB_APP\\runs\\jobs\\job_20261201_111044_5d151234\\outputs\\node_to_ifc_material_map.csv",
+    "mapping_level": "material-group-level"
+  },
+  "convergence": {
+    "requested_steps": 5,
+    "completed_steps": 5,
+    "failures": []
+  },
+  "results": {
+    "max_displacement_sample_mm": 0.0005375368186471656,
+    "max_acceleration_sample_mm_s2": 0.8989418748357935,
+    "max_base_shear": 2611.348743951869,
+    "storey_drift_method": "Direction 1; geometric z-binning within 500 mm of IFC storey elevations; average displacement of up to 100 nodes per level; recorded after each successful analysis step."
+  },
+  "limitations": [
+    "IFC-derived dynamic results are not comparable with Example 4.",
+    "The model uses linear-elastic FourNodeTetrahedron solids only.",
+    "No reinforcement, section, connection, diaphragm or damping properties were inferred from IFC.",
+    "Mapping is material-group-level because the supplied STEP labels use material names.",
+    "Damping setting is taken from the configuration, not from the IFC."
+  ]
+}

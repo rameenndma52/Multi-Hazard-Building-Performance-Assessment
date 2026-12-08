@@ -1,0 +1,6 @@
+2026-12-01T05:21:46Z  Job created: model=ifc_verified_reference ground_motion=ifc_diagnostic_pulse ifc=ifc_5625fea1357d
+2026-12-01T05:21:46Z  [preparing 2%] Validating job inputs.
+2026-12-01T05:21:46Z  [executing 10%] Starting OpenSeesPy IFC-derived diagnostic (22k-node mesh; this may take several minutes).
+2026-12-01T05:26:40Z  [processing 85%] IFC workflow finished; parsing outputs.
+2026-12-01T05:26:40Z  [finalizing 95%] IFC-derived results parsed and written.
+2026-12-01T05:26:40Z  COMPLETED with result status 'completed' in 294.4 s.

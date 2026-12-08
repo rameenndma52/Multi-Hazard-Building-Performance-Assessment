@@ -1,0 +1,176 @@
+{
+  "app": "http://127.0.0.1:8000/",
+  "checks": {
+    "initial": {
+      "title": "Seismic Performance Studio · NDMA",
+      "viewer": "Viewer ready",
+      "models": [
+        "StructuralModel.ifc"
+      ],
+      "jobs": [
+        "Example 4 — 3D RC Frame (DDM benchmark)",
+        "Example 4 — 3D RC Frame (DDM benchmark)",
+        "IFC-derived reference — masonry/timber façade",
+        "Example 4 — 3D RC Frame (DDM benchmark)",
+        "Example 4 — 3D RC Frame (DDM benchmark)"
+      ],
+      "heartbeats": false
+    },
+    "sample": {
+      "activeModel": "StructuralModel.ifc",
+      "viewer": "IFC loaded",
+      "viewerBadge": "ORIGINAL IFC\nStructuralModel.ifc\nUnmodified uploaded geometry · selection by GlobalId",
+      "summary": "1,194\nELEMENTS\n5\nSTOREYS\n9\nMATERIALS\n1,194\nINDEXED",
+      "elements": 120,
+      "elementCaption": "1,194 matches · showing first 120",
+      "warnings": 1,
+      "missing": 6,
+      "conversion": [
+        "Verified IFC-derived workflow available\n\nThe uploaded IFC matches the verified reference byte-for-byte. The verified STEP geometry and material-group mapping will be used."
+      ],
+      "canvas": true
+    },
+    "element": {
+      "hero": "WALL\nBasic Wall:StructuralMasonry4_50:313937\n0cneyOu3fFBv9VTmum2iWA",
+      "rows": 9,
+      "groups": 3,
+      "propertySetsLabel": [
+        "Property sets · 3"
+      ],
+      "note": "The benchmark has no IFC element mapping. IFC element result colouring is disabled; only selection highlighting is enabled."
+    },
+    "benchmark": {
+      "job": "COMPLETED\njob_20261201_105655_0f4a4276",
+      "phase": "Completed\nSimulation completed.",
+      "subtitle": "Example 4 — 3D RC Frame (DDM benchmark)\n·\nTabas 1978 — fault normal + fault parallel (validated pair)\n·\njob_20261201_105655_0f4a4276",
+      "metrics": [
+        "MAX DISPLACEMENT\n4.2454 mm\nt = 10.53 s\nnode 19 · Level 3",
+        "PEAK STOREY DRIFT\n5.343e-4 (0.05343%)\nt = 11.09 s\nstorey 1",
+        "PEAK ACCELERATION\nDERIVED\n523.935 mm/s²\nt = 11.03 s\nnode 19 · Level 3",
+        "BASE REACTION / SHEAR\nUNAVAILABLE\nNot reported\nNot recorded\nThe validated Example 4 Tcl records nodal displacement and DDM sensitivities only. No reaction recorder is defined, so base shear and base reactions are not reported."
+      ],
+      "provenance": "Independent validated Example 4 benchmark (OpenSees 3.8.0). This result is NOT generated from the uploaded IFC and is not comparable with the IFC-derived reference model.",
+      "assumptionsTab": [
+        "Overview",
+        "Time histories",
+        "Assumptions",
+        "Artifacts",
+        "Logs"
+      ]
+    },
+    "charts": {
+      "charts": [
+        "Nodal displacement\nDownsampled to ≤ 1200 points for display",
+        "Nodal acceleration\nDerived by central second difference of recorded displacement; not a direct recorder.",
+        "Storey drift ratio\nCentre-column relative displacement divided by 3.6576 m storey height."
+      ],
+      "paths": 9,
+      "legends": [
+        "Node 9 · Level 1\nNode 14 · Level 2\nNode 19 · Level 3",
+        "Node 9 · Level 1\nNode 14 · Level 2\nNode 19 · Level 3",
+        "Storey 1\nStorey 2\nStorey 3"
+      ]
+    },
+    "assumptions": {
+      "cards": [
+        "ASSUMPTIONS\n6\nThe validated Tcl is executed unchanged inside an isolated run directory.\nThe static gravity steps (pseudo-time 1-3) are excluded from demand metrics.\nNodal displacement is recorded in inches at nodes 9, 14 and 19 (centre column, floors 1-3) and converted to mm with 1 in = 25.4 mm.\nAcceleration is derived from the recorded displacement by central second difference, not recorded directly.\nStorey drift is computed along excitation direction 1 using a 3.6576 m storey height from the validated Tcl.\nThe web application does not add or change damping, mass, sections, or ground-motion s",
+        "MISSING DATA\n4\nBase reactions and base shear: not recorded by the validated Tcl.\nElement-level stress, strain and damage: not computed by this benchmark.\nIFC element mapping: not available for the benchmark; element result colouring is disabled.\nRoof/floor absolute acceleration: not directly recorded; values shown are derived.",
+        "LIMITATIONS\n3\nExample 4 validates the dynamic solution procedure only. Its RC-frame response is not a demand estimate for the uploaded IFC building.\nThe Tcl header states kip, in, s, while comments mention a possible unit change. The validated input is retained unchanged; unit consistency is not re-derived by the web app.\nGround-motion scale factor g = 9.8 is retained exactly as defined in the validated Tcl.",
+        "USE RESTRICTION\n\nThese results support workflow verification and numerical inspection. They do not constitute a design check, code acceptance decision, or authoritative seismic assessment unless the missing engineering data listed here is documented and the model is revalidated."
+      ]
+    },
+    "artifacts": {
+      "rows": 53,
+      "first": [
+        "ddm14BeamE.out\tOUT\t120.7 KB\t",
+        "ddm14BeamG.out\tOUT\t121.7 KB\t",
+        "ddm14GJ.out\tOUT\t120.8 KB\t",
+        "ddm19BeamE.out\tOUT\t120.7 KB\t",
+        "ddm19BeamG.out\tOUT\t121.8 KB\t"
+      ],
+      "csvHref": "/api/jobs/job_20261201_105655_0f4a4276/results/csv"
+    },
+    "logs": {
+      "blocks": 1,
+      "pre": "CTestEnergyIncr::test() - iteration: 3 last EnergyIncr: 5.85662e-19 (max: 1e-16 norm x: 4.15768e-08 norm b: 3.527e-06)\n\nCTestEnergyIncr::test() - iteration: 3 last EnergyIncr: 7.65114e-21 (max: 1e-16 norm x: 5.03678e-09 norm b: 3.23891e-06)\n\nCTestEnergyIncr::test() - iteration: 3 last EnergyIncr: 4.28869e-21 (max: 1e-16 norm x: 6.90973e-09 norm b: 3.05304e-06)\n\nCTestEnergyIncr::test() - iteration: 3 last EnergyIncr: 2.50052e-20 (max: 1e-16 norm x: 1.20228e-08 norm b: 3.97631e-06)\n\nCTestEnergyInc"
+    },
+    "analytical": {
+      "badge": "ANALYTICAL SCHEMATIC\nExample 4 frame\nSchematic frame from the validated benchmark, independent of the uploaded IFC",
+      "hint": "Schematic view only · no element selection · not result colouring",
+      "active": "Analytical",
+      "canvas": true
+    },
+    "ifcRun": {
+      "subtitle": "IFC-derived reference — masonry/timber façade\n·\nDiagnostic verification pulse (synthetic, not an earthquake)\n·\njob_20261201_102146_1cbad152",
+      "metrics": [
+        "MAX DISPLACEMENT\n5.375e-4 mm\nmaximum among 20 recorded nodes; not a global model maximum",
+        "PEAK STOREY DRIFT\n8.600e-8 (9.000e-6%)\nt = 0.1 s\nstorey Level 1 → Level 2",
+        "PEAK ACCELERATION\n0.899 mm/s²\nmaximum among 20 recorded nodes; not a global model maximum",
+        "BASE REACTION / SHEAR\n2,611.3487 model force units\nCalculated\nsum of recorded base reactions over 20 reaction nodes"
+      ],
+      "mapping": "IFC RESULT MAPPING\nMATERIAL-GROUP-LEVEL\n\nElement-level result colouring is disabled because mapping is material-group-level.\n\nElement-level result colouring is disabled in the viewer.",
+      "provenance": "Experimental IFC-derived workflow from 03_RESULTS/IFC_to_Earthquake. Results are non-authoritative and are not comparable with Example 4.",
+      "convergence": "CONVERGENCE\nNO FAILURES\nREQUESTED STEPS\n5\nCOMPLETED STEPS\n5",
+      "job": "COMPLETED\njob_20261201_102146_1cbad152"
+    },
+    "ifcCharts": {
+      "charts": [
+        "Maximum recorded nodal displacement\nSampled at 20 nodes; not a global model maximum.",
+        "Maximum recorded nodal acceleration\nDirect acceleration recorder; sampled at 20 nodes.",
+        "Base shear\nSum of recorded base reactions in model force units.",
+        "Storey drift ratio\nGeometric z-binning estimate from the verified workflow."
+      ],
+      "paths": 10
+    },
+    "final": {
+      "bodyHasErrorToast": false,
+      "bodyTextHasViewerFailure": false,
+      "activeModel": "StructuralModel.ifc"
+    }
+  },
+  "screenshots": [
+    "C:\\Users\\PC\\AppData\\Local\\Temp\\ndma_cdp_after_sample.png",
+    "C:\\Users\\PC\\AppData\\Local\\Temp\\ndma_cdp_benchmark_results.png",
+    "C:\\Users\\PC\\AppData\\Local\\Temp\\ndma_cdp_analytical_benchmark.png",
+    "C:\\Users\\PC\\AppData\\Local\\Temp\\ndma_cdp_ifc_results.png"
+  ],
+  "exceptions": [],
+  "logs": [
+    {
+      "level": "warning",
+      "text": "[.WebGL-0x648c00339400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "source": "rendering"
+    },
+    {
+      "level": "warning",
+      "text": "[.WebGL-0x648c00339400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "source": "rendering"
+    },
+    {
+      "level": "warning",
+      "text": "[.WebGL-0x648c00339400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "source": "rendering"
+    },
+    {
+      "level": "warning",
+      "text": "[.WebGL-0x648c00339400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+      "source": "rendering"
+    },
+    {
+      "level": "warning",
+      "text": "Fragments: model \"ifc_5625fea1357d\" is being rendered before useCamera() has been called. Frustum culling is disabled until a camera is set.",
+      "source": "console"
+    },
+    {
+      "level": "warning",
+      "text": "[.WebGL-0x648c00339400] GL_INVALID_OPERATION: glBlitFramebuffer: Blit feedback loop: the read and draw framebuffers are the same.",
+      "source": "rendering"
+    },
+    {
+      "level": "warning",
+      "text": "[.WebGL-0x648c00339400] GL_INVALID_OPERATION: glBlitFramebuffer: Blit feedback loop: the read and draw framebuffers are the same.",
+      "source": "rendering"
+    }
+  ],
+  "failedRequests": []
+}

@@ -1,0 +1,14 @@
+FFD recorder outputs were NOT generated and are NOT present in this package.
+
+Requested but absent from the entire workspace:
+  node1.out
+  node2.out
+  node3.out
+  node4.out
+  nodeE1.out
+  nodeE2.out
+  nodeE3.out
+  nodeE4.out
+
+No FFD Tcl script was executed. No values were synthesised, copied from figures, or inferred.
+Evidence: see platform/notes/00_ACTIVITY_LOG.md and platform/notes/01_EXAMPLE4_RUN_REPORT.md.

@@ -1,0 +1,33 @@
+diff --git "a/C:\\Rameen\\Multi-Hazard Building Performance Assessment\\Example4\\Example4_Frame3D_DDM.tcl" "b/C:\\Rameen\\Multi-Hazard Building Performance Assessment\\01_RESULTS\\Example4\\Example4_Frame3D_DDM.tcl"
+index 0e9d133..265b77e 100644
+--- "a/C:\\Rameen\\Multi-Hazard Building Performance Assessment\\Example4\\Example4_Frame3D_DDM.tcl"	
++++ "b/C:\\Rameen\\Multi-Hazard Building Performance Assessment\\01_RESULTS\\Example4\\Example4_Frame3D_DDM.tcl"	
+@@ -198,7 +198,8 @@ mass 14  $m $m  0  0  0 $i
+ mass 19  $m $m  0  0  0 $i
+ # Define gravity loads
+ #pattern Plain 1 Constant {
+-pattern Plain 1 {Series -time {0.0 2.0 100000.0} -values {0.0 1.0 1.0} } {
++timeSeries Path 100 -time {0.0 2.0 100000.0} -values {0.0 1.0 1.0}
++pattern Plain 1 100 {
+    foreach node {5 6 7 8  10 11 12 13  15 16 17 18} {
+       load $node 0.0 0.0 -$p 0.0 0.0 0.0
+    }
+@@ -525,12 +526,12 @@ recorder Node -file ddm19BeamG.out -time -node 19 -dof 1 2 3 4 5 6 "sensitivity
+ 
+ # ---------------------- Define earthquake excitation ------------
+ # Set up the acceleration records for Tabas fault normal and fault parallel
+-set tabasFN "Path -filePath tabasFN.txt -dt 0.02 -factor $g"
+-set tabasFP "Path -filePath tabasFP.txt -dt 0.02 -factor $g"
+- 
+-#                         tag dir         accel series args
+-pattern UniformExcitation  2   1  -accel      $tabasFN
+-pattern UniformExcitation  3   2  -accel      $tabasFP
++timeSeries Path 101 -filePath tabasFN.txt -dt 0.02 -factor $g
++timeSeries Path 102 -filePath tabasFP.txt -dt 0.02 -factor $g
++  
++#                         tag dir         accel series tag
++pattern UniformExcitation  2   1  -accel      101
++pattern UniformExcitation  3   2  -accel      102
+ 
+ recorder Node -file node.out -time -node 9 14 19 -dof 1 2 3 4 5 6 -precision 16 disp
+ 
